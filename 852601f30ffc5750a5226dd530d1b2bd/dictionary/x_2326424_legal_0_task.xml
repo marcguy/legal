@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="cbdd1f0141534504915056b98343336c" extends="task" label="Legal Task" name="x_2326424_legal_0_task" type="collection">
+        <element label="Task Type" name="task_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Client Communication" sequence="3" value="client_communication"/>
+                <element inactive_on_update="false" label="Deposition Preparation" sequence="6" value="deposition_prep"/>
+                <element inactive_on_update="false" label="Trial Preparation" sequence="7" value="trial_prep"/>
+                <element inactive_on_update="false" label="Administrative" sequence="9" value="administrative"/>
+                <element inactive_on_update="false" label="Other" sequence="10" value="other"/>
+                <element inactive_on_update="false" label="Review" sequence="8" value="review"/>
+                <element inactive_on_update="false" label="Discovery" sequence="5" value="discovery"/>
+                <element inactive_on_update="false" label="Legal Research" sequence="2" value="research"/>
+                <element inactive_on_update="false" label="Document Preparation" sequence="1" value="document_preparation"/>
+                <element inactive_on_update="false" label="Court Filing" sequence="4" value="court_filing"/>
+            </choice>
+        </element>
+        <element label="Estimated Hours" name="estimated_hours" type="decimal"/>
+        <element label="Task Due Date" name="due_date_task" type="glide_date"/>
+        <element label="Total Cost" name="total_cost" type="decimal"/>
+        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Hourly Rate" name="hourly_rate" type="decimal"/>
+        <element label="Actual Hours" name="actual_hours" type="decimal"/>
+        <element default="true" label="Billable" name="billable" type="boolean"/>
+    </element>
+</database>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:05:00</sys_created_on>
+        <sys_id>f3c903c338d44e23bbc3c8a1d92949f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2326424_legal_0_hearing.x_2326424_legal_0.legal_team_member</sys_name>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_security_acl display_value="x_2326424_legal_0_hearing">6e5b36c6b9794c49a158d469c716286b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_f3c903c338d44e23bbc3c8a1d92949f5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:05:00</sys_updated_on>
+        <sys_user_role display_value="x_2326424_legal_0.legal_team_member" name="x_2326424_legal_0.legal_team_member">6c1947aaae804473903eae48724e42c4</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

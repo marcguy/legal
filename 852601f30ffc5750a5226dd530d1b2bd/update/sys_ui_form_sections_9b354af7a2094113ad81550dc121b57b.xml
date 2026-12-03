@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="9b354af7a2094113ad81550dc121b57b" sys_domain="global" table="x_2326424_legal_0_evidence" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>653c0bcce9214736b446a20b94cf4183</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_evidence" name="x_2326424_legal_0_evidence" sys_domain="global" view="Default view">9b354af7a2094113ad81550dc121b57b</sys_ui_form>
+            <sys_ui_section caption="Evidence Details" display_value="Evidence Details" name="x_2326424_legal_0_evidence" sys_domain="global" view="Default view">fc23651cb7694bdcb312896cec9d6fb0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0a60e0d1bd2140ff87629028572a8ba3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_evidence" name="x_2326424_legal_0_evidence" sys_domain="global" view="Default view">9b354af7a2094113ad81550dc121b57b</sys_ui_form>
+            <sys_ui_section caption="Description &amp; Notes" display_value="Description &amp; Notes" name="x_2326424_legal_0_evidence" sys_domain="global" view="Default view">932bd935d981449582c98dc5e6547812</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_2326424_legal_0_evidence</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:05:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9b354af7a2094113ad81550dc121b57b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_evidence</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_form_sections_9b354af7a2094113ad81550dc121b57b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:05:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

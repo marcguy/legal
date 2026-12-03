@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c036c37d8674430faf8205fb198c8aa8" label="Hearing Attendee" name="x_2326424_legal_0_attendee" type="collection">
+        <element label="Response Date" name="response_date" type="glide_date_time"/>
+        <element display="true" label="Attendee" mandatory="true" name="attendee" reference="sys_user" type="reference"/>
+        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
+        <element label="Available" name="is_available" type="boolean"/>
+        <element default="pending" label="Request Status" name="request_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Rejection Reason" max_length="1000" name="rejection_reason" type="multi_two_lines"/>
+        <element label="Availability Checked" name="availability_checked" type="boolean"/>
+        <element label="Hearing" mandatory="true" name="hearing" reference="x_2326424_legal_0_hearing" type="reference"/>
+        <element label="Notification Sent" name="notification_sent" type="boolean"/>
+        <element label="Role" name="role_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="7" value="other"/>
+                <element inactive_on_update="false" label="Lead Attorney" sequence="1" value="lead_attorney"/>
+                <element inactive_on_update="false" label="Client" sequence="6" value="client"/>
+                <element inactive_on_update="false" label="Associate Attorney" sequence="2" value="associate"/>
+                <element inactive_on_update="false" label="Paralegal" sequence="3" value="paralegal"/>
+                <element inactive_on_update="false" label="Witness" sequence="4" value="witness"/>
+                <element inactive_on_update="false" label="Expert Witness" sequence="5" value="expert_witness"/>
+            </choice>
+        </element>
+        <element default="true" label="Attendance Required" name="attendance_required" type="boolean"/>
+        <index name="index">
+            <element name="attendee"/>
+        </index>
+        <index name="index2">
+            <element name="hearing"/>
+        </index>
+    </element>
+</database>

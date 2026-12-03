@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c71c8a0dceec433590a1c19c9a09800a" label="Evidence Request" name="x_2326424_legal_0_evidence" type="collection">
+        <element default="javascript:global.getNextObjNumberPadded();" label="Evidence Number" name="number" type="string"/>
+        <element label="Source/Origin" max_length="300" name="source" type="string"/>
+        <element label="Evidence Notes" name="notes" type="journal_input"/>
+        <element label="Chain of Custody" max_length="4000" name="chain_of_custody" type="multi_two_lines"/>
+        <element label="Evidence Type" name="evidence_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Photographic" sequence="6" value="photographic"/>
+                <element inactive_on_update="false" label="Forensic" sequence="5" value="forensic"/>
+                <element inactive_on_update="false" label="Expert Report" sequence="7" value="expert_report"/>
+                <element inactive_on_update="false" label="Other" sequence="8" value="other"/>
+                <element inactive_on_update="false" label="Documentary" sequence="1" value="documentary"/>
+                <element inactive_on_update="false" label="Physical" sequence="2" value="physical"/>
+                <element inactive_on_update="false" label="Testimonial" sequence="4" value="testimonial"/>
+                <element inactive_on_update="false" label="Digital" sequence="3" value="digital"/>
+            </choice>
+        </element>
+        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Due Date" name="due_date" type="glide_date"/>
+        <element label="Request Date" name="request_date" type="glide_date"/>
+        <element label="Date Received" name="received_date" type="glide_date"/>
+        <element default="requested" label="Status" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="6" value="rejected"/>
+                <element inactive_on_update="false" label="Under Review" sequence="4" value="under_review"/>
+                <element inactive_on_update="false" label="Submitted to Court" sequence="7" value="submitted_to_court"/>
+                <element inactive_on_update="false" label="Received" sequence="3" value="received"/>
+                <element inactive_on_update="false" label="In Collection" sequence="2" value="in_collection"/>
+                <element inactive_on_update="false" label="Accepted" sequence="5" value="accepted"/>
+                <element inactive_on_update="false" label="Requested" sequence="1" value="requested"/>
+            </choice>
+        </element>
+        <element label="Assigned To" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Requested By" name="requested_by" reference="sys_user" type="reference"/>
+        <element display="true" label="Evidence Title" mandatory="true" max_length="200" name="evidence_title" type="string"/>
+        <element label="Description" max_length="4000" name="description" type="multi_two_lines"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="legal_case"/>
+        </index>
+        <index name="index3">
+            <element name="requested_by"/>
+        </index>
+    </element>
+</database>

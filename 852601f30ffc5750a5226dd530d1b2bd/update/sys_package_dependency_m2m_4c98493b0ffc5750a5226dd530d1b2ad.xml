@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">c916cfd690501310493a380252eb0e2b</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:04:47</sys_created_on>
+        <sys_id>4c98493b0ffc5750a5226dd530d1b2ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:04:47</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

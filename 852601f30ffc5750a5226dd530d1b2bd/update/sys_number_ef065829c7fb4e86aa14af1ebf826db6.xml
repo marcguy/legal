@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_2326424_legal_0_case">x_2326424_legal_0_case</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>LGL</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:04:55</sys_created_on>
+        <sys_id>ef065829c7fb4e86aa14af1ebf826db6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>LGL</sys_name>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_update_name>sys_number_ef065829c7fb4e86aa14af1ebf826db6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:04:55</sys_updated_on>
+    </sys_number>
+</record_update>

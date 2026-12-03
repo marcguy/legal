@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Invoice Details" section_id="854f8c2034844e37a6a02ce31057933b" sys_domain="global" table="x_2326424_legal_0_invoice" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>78f60163343a48ae8e105cb70024c2a8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>invoice_number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>bf9514dedc0d4c8587c66b4e4bad38bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>legal_case</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>e11ab33f0c1b465eba6cb9201b104adf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>client</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>6ceeaabedbbb4f8b82d60333e8b1816e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>invoice_date</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>30b6379fe3fb42ae935871956993d4df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>6c8031a570b04934ba1486083245579d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>due_date</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>30e3f4e8a7424405b39243b466946708</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>billing_period_start</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>04047fdb49814850b1b55724b1ef219b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>billing_period_end</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>7f469940a550428695b9e7545663f357</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>45dbd9cd403d4780b38635b976abde8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_id>05a81c08aac6412ca6611125a0c0c073</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Invoice Details" display_value="Invoice Details" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">854f8c2034844e37a6a02ce31057933b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Invoice Details</caption>
+            <header>false</header>
+            <name>x_2326424_legal_0_invoice</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:05:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>854f8c2034844e37a6a02ce31057933b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_invoice</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_section_854f8c2034844e37a6a02ce31057933b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:05:04</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

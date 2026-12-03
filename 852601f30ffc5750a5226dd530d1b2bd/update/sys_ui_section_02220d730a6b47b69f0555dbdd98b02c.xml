@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Estimate Details" section_id="02220d730a6b47b69f0555dbdd98b02c" sys_domain="global" table="x_2326424_legal_0_estimate" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>bebf8bb9498c497bba4da0fad49d9634</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>d94d0a58cc5c415ab440c22ed15de582</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>estimate_title</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>abbb449bcbe643b1ae96ec622bdb68b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>legal_case</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>db1bab1a333f45b4b533cbe962d70d00</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>estimate_date</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>d0a1a2648883461a8670d40ad9324130</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>bd50e230e4eb4c5a90d52fa175ba0930</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>estimated_hours</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>3016e4b77a44421d8c6609623a727536</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>hourly_rate</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>30158c6cdffe4807a54652c72cc15f82</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>estimated_expenses</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>a89ad41d9dd844df98bf57300f31a77e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>total_estimate</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>2b223bc3e286499e94502d36514c25a0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>4cd9ec0049424be2803421af960f8df9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>valid_until</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>762e6e1d319141e18f936d32b12b866a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>c5509267521f473e91126209566a5a22</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>prepared_by</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:31</sys_created_on>
+            <sys_id>969ed4d57d5e41ecaea3a9cd95704b52</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Estimate Details" display_value="Estimate Details" name="x_2326424_legal_0_estimate" sys_domain="global" view="Default view">02220d730a6b47b69f0555dbdd98b02c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Estimate Details</caption>
+            <header>false</header>
+            <name>x_2326424_legal_0_estimate</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:05:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>02220d730a6b47b69f0555dbdd98b02c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_estimate</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_section_02220d730a6b47b69f0555dbdd98b02c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:05:02</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

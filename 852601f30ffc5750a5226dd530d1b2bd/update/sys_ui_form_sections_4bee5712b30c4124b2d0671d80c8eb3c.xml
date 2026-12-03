@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="4bee5712b30c4124b2d0671d80c8eb3c" sys_domain="global" table="x_2326424_legal_0_case" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5d1b337980b445fe9d4c51479a627f4b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_case" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">4bee5712b30c4124b2d0671d80c8eb3c</sys_ui_form>
+            <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2a8174408f344ed48ca8066cb17b982f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_case" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">4bee5712b30c4124b2d0671d80c8eb3c</sys_ui_form>
+            <sys_ui_section caption="Court Details" display_value="Court Details" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">557d7a25c1d943e080a22ed03b2c7d79</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f948b690d46e411fbc2c243fd3ae1e9b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_case" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">4bee5712b30c4124b2d0671d80c8eb3c</sys_ui_form>
+            <sys_ui_section caption="Case Notes" display_value="Case Notes" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">40179583f4c84ac29d3d1681d239c068</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_2326424_legal_0_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-03 13:05:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4bee5712b30c4124b2d0671d80c8eb3c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_form_sections_4bee5712b30c4124b2d0671d80c8eb3c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-03 13:05:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

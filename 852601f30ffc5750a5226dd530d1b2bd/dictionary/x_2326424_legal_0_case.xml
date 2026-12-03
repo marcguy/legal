@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="497c6038fc7942f78862b7b008028c36" label="Legal Case" name="x_2326424_legal_0_case" text_index="true" type="collection">
+        <element label="Date Closed" name="date_closed" type="glide_date"/>
+        <element label="Opposing Counsel" max_length="200" name="opposing_counsel" type="string"/>
+        <element default="medium" label="Priority" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="3" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Low" sequence="4" value="low"/>
+                <element inactive_on_update="false" label="Critical" sequence="1" value="critical"/>
+            </choice>
+        </element>
+        <element label="Case Notes" name="case_notes" type="journal_input"/>
+        <element label="Client" mandatory="true" name="client" reference="x_2326424_legal_0_client" type="reference"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Case Number" name="number" type="string"/>
+        <element label="Judge" max_length="200" name="judge" type="string"/>
+        <element label="Case Outcome" max_length="4000" name="outcome" type="multi_two_lines"/>
+        <element display="true" label="Case Title" mandatory="true" max_length="200" name="case_title" type="string"/>
+        <element label="Lead Attorney" name="lead_attorney" reference="sys_user" type="reference"/>
+        <element default="confidential" label="Confidentiality Level" name="confidentiality" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Highly Confidential" sequence="4" value="highly_confidential"/>
+                <element inactive_on_update="false" label="Attorney-Client Privilege" sequence="5" value="attorney_client_privilege"/>
+                <element inactive_on_update="false" label="Confidential" sequence="3" value="confidential"/>
+                <element inactive_on_update="false" label="Internal" sequence="2" value="internal"/>
+                <element inactive_on_update="false" label="Public" sequence="1" value="public"/>
+            </choice>
+        </element>
+        <element label="Jurisdiction" max_length="200" name="jurisdiction" type="string"/>
+        <element label="Date Opened" name="date_opened" type="glide_date"/>
+        <element default="new" label="Case Status" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed" sequence="7" value="closed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="3" value="in_progress"/>
+                <element inactive_on_update="false" label="New" sequence="1" value="new"/>
+                <element inactive_on_update="false" label="Open" sequence="2" value="open"/>
+                <element inactive_on_update="false" label="Appealed" sequence="9" value="appealed"/>
+                <element inactive_on_update="false" label="Pending Hearing" sequence="4" value="pending_hearing"/>
+                <element inactive_on_update="false" label="Settled" sequence="6" value="settled"/>
+                <element inactive_on_update="false" label="On Hold" sequence="8" value="on_hold"/>
+                <element inactive_on_update="false" label="Awaiting Judgment" sequence="5" value="awaiting_judgment"/>
+            </choice>
+        </element>
+        <element label="Case Description" max_length="4000" name="description" type="multi_two_lines"/>
+        <element label="Assigned Team" name="assigned_team" reference="sys_user_group" type="reference"/>
+        <element label="Opposing Party" max_length="200" name="opposing_party" type="string"/>
+        <element label="External Case/Court Number" max_length="100" name="case_number_external" type="string"/>
+        <element label="Case Type" name="case_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Civil" sequence="1" value="civil"/>
+                <element inactive_on_update="false" label="Employment" sequence="6" value="employment"/>
+                <element inactive_on_update="false" label="Tax" sequence="9" value="tax"/>
+                <element inactive_on_update="false" label="Other" sequence="10" value="other"/>
+                <element inactive_on_update="false" label="Family Law" sequence="4" value="family"/>
+                <element inactive_on_update="false" label="Immigration" sequence="8" value="immigration"/>
+                <element inactive_on_update="false" label="Real Estate" sequence="5" value="real_estate"/>
+                <element inactive_on_update="false" label="Corporate" sequence="3" value="corporate"/>
+                <element inactive_on_update="false" label="Criminal" sequence="2" value="criminal"/>
+                <element inactive_on_update="false" label="Intellectual Property" sequence="7" value="intellectual_property"/>
+            </choice>
+        </element>
+        <element label="Court Name" max_length="200" name="court_name" type="string"/>
+        <index name="index">
+            <element name="assigned_team"/>
+        </index>
+        <index name="index2">
+            <element name="client"/>
+        </index>
+        <index name="index3">
+            <element name="lead_attorney"/>
+        </index>
+    </element>
+</database>

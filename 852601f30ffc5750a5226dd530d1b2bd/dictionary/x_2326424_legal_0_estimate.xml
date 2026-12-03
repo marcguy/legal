@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bd33e2d0345d4448b4a0baafe804e31c" label="Cost Estimate" name="x_2326424_legal_0_estimate" type="collection">
+        <element default="javascript:global.getNextObjNumberPadded();" label="Estimate Number" name="number" type="string"/>
+        <element label="Hourly Rate" name="hourly_rate" type="decimal"/>
+        <element label="Estimated Hours" name="estimated_hours" type="decimal"/>
+        <element default="draft" label="Status" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved by Client" sequence="3" value="approved_by_client"/>
+                <element inactive_on_update="false" label="Revised" sequence="5" value="revised"/>
+                <element inactive_on_update="false" label="Rejected by Client" sequence="4" value="rejected_by_client"/>
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
+            </choice>
+        </element>
+        <element label="Estimated Expenses" name="estimated_expenses" type="decimal"/>
+        <element label="Prepared By" name="prepared_by" reference="sys_user" type="reference"/>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element display="true" label="Estimate Title" mandatory="true" max_length="200" name="estimate_title" type="string"/>
+        <element label="Estimate Date" name="estimate_date" type="glide_date"/>
+        <element label="Total Estimate" name="total_estimate" type="decimal"/>
+        <element label="Valid Until" name="valid_until" type="glide_date"/>
+        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <index name="index">
+            <element name="legal_case"/>
+        </index>
+        <index name="index2">
+            <element name="prepared_by"/>
+        </index>
+    </element>
+</database>

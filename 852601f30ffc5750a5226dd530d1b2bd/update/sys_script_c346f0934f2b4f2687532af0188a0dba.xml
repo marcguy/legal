@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2326424_legal_0_hearing</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Update Case Status on Hearing Scheduled</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[var status = current.getValue('status');
+if (status === 'scheduled') {
+    var caseId = current.getValue('legal_case');
+    if (caseId) {
+        var legalCase = new GlideRecord('x_2326424_legal_0_case');
+        if (legalCase.get(caseId)) {
+            var caseStatus = legalCase.getValue('status');
+            if (caseStatus === 'open' || caseStatus === 'in_progress') {
+                legalCase.setValue('status', 'pending_hearing');
+                legalCase.update();
+            }
+        }
+    }
+}
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:04:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c346f0934f2b4f2687532af0188a0dba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Case Status on Hearing Scheduled</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_update_name>sys_script_c346f0934f2b4f2687532af0188a0dba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:04:56</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=c346f0934f2b4f2687532af0188a0dba"/>
+</record_update>
