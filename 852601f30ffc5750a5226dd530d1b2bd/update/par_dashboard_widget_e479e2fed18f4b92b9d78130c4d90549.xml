@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">5f0f2bc29c864db8b685b53e1280f64b</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"headerTitle":"Today's Hearings","showZero":true,"dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_hearing","filterQuery":"hearing_dateONToday@javascript:gs.beginningOfToday()@javascript:gs.endOfToday()^statusINscheduled,confirmed","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"COUNT","axisId":"primary"}]}</component_props>
+        <h>7</h>
+        <name/>
+        <required_translations/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:43:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e479e2fed18f4b92b9d78130c4d90549</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_update_name>par_dashboard_widget_e479e2fed18f4b92b9d78130c4d90549</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:43:20</sys_updated_on>
+        <visualization/>
+        <w>16</w>
+        <widget_props/>
+        <x>0</x>
+        <y>3</y>
+    </par_dashboard_widget>
+</record_update>

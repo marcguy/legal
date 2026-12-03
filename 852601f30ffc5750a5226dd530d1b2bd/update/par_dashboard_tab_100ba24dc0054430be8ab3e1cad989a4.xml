@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Legal Management Dashboard">203d1edacafd4880bb39708e02ea6a50</dashboard>
+        <name>Financial Overview</name>
+        <order>1</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 13:43:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>100ba24dc0054430be8ab3e1cad989a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Financial Overview</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_update_name>par_dashboard_tab_100ba24dc0054430be8ab3e1cad989a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 13:43:18</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>
