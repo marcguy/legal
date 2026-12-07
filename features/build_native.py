@@ -78,6 +78,10 @@ def build():
             child=next((e for e in node.findall('sys_ui_element') if e.findtext('sys_id')==r['sys_id']),None)
             if child is None:child=ET.SubElement(node,'sys_ui_element',{'action':'INSERT_OR_UPDATE'})
             set_values(child,{k:v for k,v in r.items() if k not in ['sys_scope','sys_package']})
+        section_record=node.find('sys_ui_section')
+        if section_record is None:
+            section_record=ET.SubElement(node,'sys_ui_section',{'action':'INSERT_OR_UPDATE'})
+            set_values(section_record,{'sys_id':sid,'name':section['name'],'caption':section.get('caption','Practice Management'),'sys_scope':APP,'sys_package':APP,'sys_class_name':'sys_ui_section','sys_update_name':'sys_ui_section_'+sid,'view':'Default view','sys_domain':'global','sys_domain_path':'/'})
         save(path,root)
         existing=next((r for r in all_records.get('sys_ui_form',[]) if r.get('name')==section['name']),None)
         if existing is None:

@@ -25,7 +25,12 @@ def main():
     failures = []
     for path in files:
         try:
-            ET.parse(path)
+            root = ET.parse(path).getroot()
+            section = root.find('sys_ui_section')
+            if section is not None and section.get('section_id'):
+                record = section.find('sys_ui_section')
+                if record is None or record.findtext('sys_id') != section.get('section_id'):
+                    failures.append(f'{path.relative_to(ROOT)}: missing or mismatched form section record')
         except (ET.ParseError, OSError) as exc:
             failures.append(f"{path.relative_to(ROOT)}: {exc}")
     identity = app / f"sys_app_{EXPECTED_ID}.xml"
