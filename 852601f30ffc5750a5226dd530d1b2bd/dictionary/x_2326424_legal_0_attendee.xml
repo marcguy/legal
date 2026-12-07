@@ -1,40 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="c036c37d8674430faf8205fb198c8aa8" label="Hearing Attendee" name="x_2326424_legal_0_attendee" type="collection">
-        <element label="Response Date" max_length="40" name="response_date" type="glide_date_time" mandatory="false" read_only="false" display="false" unique="false" />
-        <element display="true" label="Attendee" mandatory="true" max_length="32" name="attendee" reference="sys_user" type="reference" read_only="false" unique="false" />
-        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Available" name="is_available" type="boolean" mandatory="false" read_only="false" default="false" display="false" unique="false" />
-        <element default="pending" label="Request Status" max_length="40" name="request_status" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+    <element audit="true" db_object_id="c036c37d8674430faf8205fb198c8aa8" label="attendee" name="x_2326424_legal_0_attendee" type="collection">
+        <element label="Response Date" max_length="40" name="response_date" type="glide_date_time"/>
+        <element display="true" label="Attendee" mandatory="true" max_length="32" name="attendee" reference="sys_user" type="reference"/>
+        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
+        <element label="Available" name="is_available" type="boolean"/>
+        <element default="pending" label="Request Status" max_length="40" name="request_status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Approved" sequence="2" value="approved" />
-                <element inactive_on_update="false" label="Pending" sequence="1" value="pending" />
-                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected" />
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
             </choice>
         </element>
-        <element label="Rejection Reason" max_length="1000" name="rejection_reason" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Availability Checked" name="availability_checked" type="boolean" mandatory="false" read_only="false" default="false" display="false" unique="false" />
-        <element label="Hearing" mandatory="true" max_length="32" name="hearing" reference="x_2326424_legal_0_hearing" type="reference" read_only="false" display="false" unique="false" />
-        <element label="Notification Sent" name="notification_sent" type="boolean" mandatory="false" read_only="false" default="false" display="false" unique="false" />
-        <element label="Role" max_length="40" name="role_type" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+        <element label="Rejection Reason" max_length="1000" name="rejection_reason" type="multi_two_lines"/>
+        <element label="Availability Checked" name="availability_checked" type="boolean"/>
+        <element label="Hearing" mandatory="true" max_length="32" name="hearing" reference="x_2326424_legal_0_hearing" type="reference"/>
+        <element label="Notification Sent" name="notification_sent" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Attendance Key" max_length="255" name="attendance_key" read_only="true" read_only_option="instance_configured" type="string" unique="true"/>
+        <element attributes="edge_encryption_enabled=true" label="Reminder Sent for Hearing Date" max_length="40" name="reminder_for" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element label="Role" max_length="40" name="role_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Other" sequence="7" value="other" />
-                <element inactive_on_update="false" label="Lead Attorney" sequence="1" value="lead_attorney" />
-                <element inactive_on_update="false" label="Client" sequence="6" value="client" />
-                <element inactive_on_update="false" label="Associate Attorney" sequence="2" value="associate" />
-                <element inactive_on_update="false" label="Paralegal" sequence="3" value="paralegal" />
-                <element inactive_on_update="false" label="Witness" sequence="4" value="witness" />
-                <element inactive_on_update="false" label="Expert Witness" sequence="5" value="expert_witness" />
+                <element inactive_on_update="false" label="Witness" sequence="4" value="witness"/>
+                <element inactive_on_update="false" label="Other" sequence="7" value="other"/>
+                <element inactive_on_update="false" label="Paralegal" sequence="3" value="paralegal"/>
+                <element inactive_on_update="false" label="Associate Attorney" sequence="2" value="associate"/>
+                <element inactive_on_update="false" label="Client" sequence="6" value="client"/>
+                <element inactive_on_update="false" label="Expert Witness" sequence="5" value="expert_witness"/>
+                <element inactive_on_update="false" label="Lead Attorney" sequence="1" value="lead_attorney"/>
             </choice>
         </element>
-        <element default="true" label="Attendance Required" name="attendance_required" type="boolean" mandatory="false" read_only="false" display="false" unique="false" />
+        <element default="true" label="Attendance Required" name="attendance_required" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Availability Check" max_length="255" name="availability_details" read_only="true" read_only_option="instance_configured" type="string"/>
         <index name="index">
-            <element name="attendee" />
+            <element name="attendee"/>
         </index>
-        <index name="index2">
-            <element name="hearing" />
+        <index name="index2" unique="true">
+            <element name="attendance_key"/>
         </index>
-        <element name="attendance_key" type="string" label="Attendance Key" max_length="255" read_only="true" unique="true" />
-        <element name="availability_details" type="string" label="Availability Check" max_length="255" read_only="true" />
-        <element name="reminder_for" type="glide_date_time" label="Reminder Sent for Hearing Date" read_only="true" />
+        <index name="index3">
+            <element name="hearing"/>
+        </index>
     </element>
 </database>

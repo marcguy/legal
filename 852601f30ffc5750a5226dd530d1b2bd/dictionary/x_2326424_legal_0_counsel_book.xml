@@ -1,21 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_counsel_book" label="Counsel Booking" type="collection" db_object_id="513be5050fc1df50a5226dd530d1b2e6">
-        <element name="instruction" type="reference" label="Counsel Instruction" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
-        <element name="barrister" type="reference" label="Barrister" read_only="true" reference="x_2326424_legal_0_barrister" />
-        <element name="hearing" type="reference" label="Hearing" read_only="true" reference="x_2326424_legal_0_hearing" />
-        <element name="starts_at" type="glide_date_time" label="Booking Start" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="ends_at" type="glide_date_time" label="Booking End" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" reference="x_2326424_legal_0_hearing" />
-        <element name="notes" type="string" label="Booking / Cancellation Notes" max_length="4000" />
-        <element name="booking_key" type="string" label="Unique Booking Key" max_length="255" read_only="true" unique="true" />
-        <element name="status" type="choice" label="status" default="provisional">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="513be5050fc1df50a5226dd530d1b2e6" label="Counsel Booking" max_length="40" name="x_2326424_legal_0_counsel_book" type="collection">
+        <element attributes="encode_utf8=false" label="Barrister" max_length="32" name="barrister" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_barrister" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Venue Time Zone" max_length="255" name="time_zone" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_hearing" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Booking / Cancellation Notes" max_length="4000" name="notes" type="string"/>
+        <element attributes="encode_utf8=false" label="Hearing" max_length="32" name="hearing" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_hearing" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Booking Start" mandatory="true" max_length="40" name="starts_at" reference="x_2326424_legal_0_instruction" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Unique Booking Key" max_length="255" name="booking_key" read_only="true" read_only_option="instance_configured" type="string" unique="true"/>
+        <element attributes="encode_utf8=false" label="Counsel Instruction" mandatory="true" max_length="32" name="instruction" reference="x_2326424_legal_0_instruction" type="reference"/>
+        <element attributes="encode_utf8=false" label="Legal Case" max_length="32" name="legal_case" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_case" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Booking End" mandatory="true" max_length="40" name="ends_at" reference="x_2326424_legal_0_instruction" type="glide_date_time"/>
+        <element choice="1" default="provisional" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Provisional" value="provisional" sequence="10" inactive_on_update="false" />
-                <element label="Confirmed" value="confirmed" sequence="20" inactive_on_update="false" />
-                <element label="Cancelled" value="cancelled" sequence="30" inactive_on_update="false" />
-                <element label="Completed" value="completed" sequence="40" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Cancelled" sequence="30" value="cancelled"/>
+                <element inactive_on_update="false" label="Completed" sequence="40" value="completed"/>
+                <element inactive_on_update="false" label="Provisional" sequence="10" value="provisional"/>
+                <element inactive_on_update="false" label="Confirmed" sequence="20" value="confirmed"/>
             </choice>
         </element>
+        <index name="index">
+            <element name="barrister"/>
+        </index>
+        <index name="index2" unique="true">
+            <element name="booking_key"/>
+        </index>
+        <index name="index3">
+            <element name="hearing"/>
+        </index>
+        <index name="index4">
+            <element name="instruction"/>
+        </index>
+        <index name="index5">
+            <element name="legal_case"/>
+        </index>
     </element>
 </database>

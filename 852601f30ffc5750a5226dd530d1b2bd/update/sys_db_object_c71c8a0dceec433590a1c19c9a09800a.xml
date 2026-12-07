@@ -27,9 +27,9 @@
         <sys_id>c71c8a0dceec433590a1c19c9a09800a</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Evidence Request</sys_name>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_db_object_c71c8a0dceec433590a1c19c9a09800a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:04:03</sys_updated_on>

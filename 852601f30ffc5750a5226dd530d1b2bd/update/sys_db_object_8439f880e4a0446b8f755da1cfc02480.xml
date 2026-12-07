@@ -27,9 +27,9 @@
         <sys_id>8439f880e4a0446b8f755da1cfc02480</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Court Hearing</sys_name>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_db_object_8439f880e4a0446b8f755da1cfc02480</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:04:02</sys_updated_on>

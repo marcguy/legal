@@ -1,79 +1,160 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>hourly</value>
-        <language>en</language>
-        <label>Hourly</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>953be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>daily</value>
-        <language>en</language>
-        <label>Daily</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>d53be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>brief</value>
-        <language>en</language>
-        <label>Brief</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>193be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>refresher</value>
-        <language>en</language>
-        <label>Refresher</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>593be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>fixed_fee</value>
-        <language>en</language>
-        <label>Fixed Fee</label>
-        <sequence>50</sequence>
-        <inactive>false</inactive>
-        <sys_id>993be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>travel</value>
-        <language>en</language>
-        <label>Travel</label>
-        <sequence>60</sequence>
-        <inactive>false</inactive>
-        <sys_id>d93be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_bar_rate</name>
-        <element>fee_type</element>
-        <value>cancellation</value>
-        <language>en</language>
-        <label>Cancellation</label>
-        <sequence>70</sequence>
-        <inactive>false</inactive>
-        <sys_id>1d3be5050fc1df50a5226dd530d1b2ea</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="fee_type" table="x_2326424_legal_0_bar_rate" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>fee_type</element>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_id>09f382050f85df50a5226dd530d1b231</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>fee_type</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_bar_rate_fee_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Hourly</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c9f382050f85df50a5226dd530d1b230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>hourly</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Daily</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0df382050f85df50a5226dd530d1b230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>daily</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Brief</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4df382050f85df50a5226dd530d1b230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>brief</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Refresher</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8df382050f85df50a5226dd530d1b230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>refresher</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Fixed Fee</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>50</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cdf382050f85df50a5226dd530d1b230</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>fixed_fee</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Travel</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>60</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>01f382050f85df50a5226dd530d1b231</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>travel</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>fee_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cancellation</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <sequence>70</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>41f382050f85df50a5226dd530d1b231</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:41</sys_updated_on>
+            <value>cancellation</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

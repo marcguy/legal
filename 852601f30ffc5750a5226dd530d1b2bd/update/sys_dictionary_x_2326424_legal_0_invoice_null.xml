@@ -1,61 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+<?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_dictionary action="INSERT_OR_UPDATE" element="" table="x_2326424_legal_0_invoice">
         <active>true</active>
         <array>false</array>
-        <attributes />
+        <attributes/>
         <audit>true</audit>
-        <calculation>(function calculatedFieldValue(current) {
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
 
 	// Add your code here
 	return '';  // return the calculated value
 
-})(current);</calculation>
-        <choice />
-        <choice_field />
-        <choice_table />
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
         <column_label>invoice</column_label>
-        <comments />
-        <create_roles />
-        <default_value />
-        <defaultsort />
-        <delete_roles />
-        <dependent />
-        <dependent_on_field />
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
         <display>false</display>
         <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script />
-        <dynamic_default_value />
-        <dynamic_ref_qual />
-        <element />
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element/>
         <element_reference>false</element_reference>
-        <foreign_database />
-        <formula />
-        <function_definition />
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
         <function_field>false</function_field>
         <internal_type display_value="Collection">collection</internal_type>
         <mandatory>false</mandatory>
-        <max_length />
+        <max_length/>
         <name>x_2326424_legal_0_invoice</name>
-        <next_element />
+        <next_element/>
         <primary>false</primary>
         <read_only>false</read_only>
-        <read_only_option />
-        <read_roles />
-        <reference />
-        <reference_cascade_rule />
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
         <reference_floats>false</reference_floats>
-        <reference_key />
-        <reference_qual />
-        <reference_qual_condition />
-        <reference_type />
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
         <spell_check>false</spell_check>
         <staged>false</staged>
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-03 13:04:43</sys_created_on>
-        <sys_name>x_2326424_legal_0_invoice</sys_name>
+        <sys_id>9707838de908415282c92fe97a7402e3</sys_id>
+        <sys_name>invoice</sys_name>
         <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <sys_policy />
+        <sys_policy/>
         <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_dictionary_x_2326424_legal_0_invoice_NULL</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
@@ -68,8 +69,8 @@
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
         <virtual_type>script</virtual_type>
-        <widget />
-        <write_roles />
+        <widget/>
+        <write_roles/>
         <xml_view>false</xml_view>
     </sys_dictionary>
 </record_update>

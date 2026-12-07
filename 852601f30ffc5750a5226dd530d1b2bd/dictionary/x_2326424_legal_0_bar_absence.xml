@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_bar_absence" label="Counsel Unavailability" type="collection" db_object_id="d13be5050fc1df50a5226dd530d1b2e6">
-        <element name="barrister" type="reference" label="Barrister" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="starts_at" type="glide_date_time" label="Unavailable From" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="ends_at" type="glide_date_time" label="Unavailable Until" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="reason" type="string" label="Availability Note" max_length="255" />
-        <element name="active" type="boolean" label="Active" default="true" />
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="d13be5050fc1df50a5226dd530d1b2e6" label="Counsel Unavailability" max_length="40" name="x_2326424_legal_0_bar_absence" type="collection">
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Barrister" mandatory="true" max_length="32" name="barrister" reference="x_2326424_legal_0_barrister" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Unavailable Until" mandatory="true" max_length="40" name="ends_at" reference="x_2326424_legal_0_barrister" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Unavailable From" mandatory="true" max_length="40" name="starts_at" reference="x_2326424_legal_0_barrister" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Availability Note" max_length="255" name="reason" type="string"/>
+        <index name="index">
+            <element name="barrister"/>
+        </index>
     </element>
 </database>

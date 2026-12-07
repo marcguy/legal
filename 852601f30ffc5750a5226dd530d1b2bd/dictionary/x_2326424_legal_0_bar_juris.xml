@@ -1,18 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_bar_juris" label="Barrister Qualification" type="collection" db_object_id="5d3be5050fc1df50a5226dd530d1b2e5">
-        <element name="barrister" type="reference" label="Barrister" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="jurisdiction" type="reference" label="Jurisdiction" mandatory="true" reference="x_2326424_legal_0_jurisdiction" />
-        <element name="registration_reference" type="string" label="Verification / Registration Reference" max_length="4000" />
-        <element name="valid_until" type="glide_date" label="Verified Until (optional)" />
-        <element name="verified_by" type="reference" label="Verified By" read_only="true" reference="sys_user" />
-        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" reference="sys_user" />
-        <element name="qualification_key" type="string" label="Unique Qualification Key" max_length="255" read_only="true" unique="true" />
-        <element name="verification_status" type="choice" label="verification status" default="to_review">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="5d3be5050fc1df50a5226dd530d1b2e5" label="Barrister Qualification" max_length="40" name="x_2326424_legal_0_bar_juris" type="collection">
+        <element attributes="encode_utf8=false" label="Verified By" max_length="32" name="verified_by" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Verified On" max_length="40" name="verified_on" read_only="true" read_only_option="instance_configured" reference="sys_user" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Verification / Registration Reference" max_length="4000" name="registration_reference" type="string"/>
+        <element choice="1" default="to_review" label="verification status" max_length="40" name="verification_status" type="choice">
             <choice>
-                <element label="To Review" value="to_review" sequence="10" inactive_on_update="false" />
-                <element label="Verified" value="verified" sequence="20" inactive_on_update="false" />
-                <element label="Expired" value="expired" sequence="30" inactive_on_update="false" />
+                <element inactive_on_update="false" label="To Review" sequence="10" value="to_review"/>
+                <element inactive_on_update="false" label="Verified" sequence="20" value="verified"/>
+                <element inactive_on_update="false" label="Expired" sequence="30" value="expired"/>
             </choice>
         </element>
+        <element attributes="edge_encryption_enabled=true" label="Unique Qualification Key" max_length="255" name="qualification_key" read_only="true" read_only_option="instance_configured" type="string" unique="true"/>
+        <element attributes="encode_utf8=false" label="Barrister" mandatory="true" max_length="32" name="barrister" reference="x_2326424_legal_0_barrister" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Verified Until (optional)" max_length="40" name="valid_until" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Jurisdiction" mandatory="true" max_length="32" name="jurisdiction" reference="x_2326424_legal_0_jurisdiction" type="reference"/>
+        <index name="index">
+            <element name="barrister"/>
+        </index>
+        <index name="index2">
+            <element name="jurisdiction"/>
+        </index>
+        <index name="index3" unique="true">
+            <element name="qualification_key"/>
+        </index>
+        <index name="index4">
+            <element name="verified_by"/>
+        </index>
     </element>
 </database>

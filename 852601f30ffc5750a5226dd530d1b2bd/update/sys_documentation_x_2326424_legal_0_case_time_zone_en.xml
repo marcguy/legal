@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="time_zone" label="Venue Time Zone (IANA)" language="en" table="x_2326424_legal_0_case">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>time_zone</element>
+            <help/>
+            <hint/>
+            <label>Venue Time Zone (IANA)</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_case</name>
+            <plural>Venue Time Zone (IANA)</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:50</sys_created_on>
+            <sys_id>17f30a050f85df50a5226dd530d1b217</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Venue Time Zone (IANA)</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_documentation_x_2326424_legal_0_case_time_zone_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:50</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

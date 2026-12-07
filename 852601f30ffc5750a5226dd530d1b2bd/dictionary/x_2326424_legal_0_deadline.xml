@@ -1,37 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_deadline" label="Case Deadline" type="collection" db_object_id="513be5050fc1df50a5226dd530d1b2c6">
-        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
-        <element name="title" type="string" label="Deadline" mandatory="true" max_length="255" display="true" />
-        <element name="assigned_to" type="reference" label="Assigned To" mandatory="true" reference="sys_user" />
-        <element name="due_date" type="glide_date_time" label="Due Date" mandatory="true" />
-        <element name="notes" type="string" label="Notes" max_length="4000" />
-        <element name="completed_on" type="glide_date_time" label="Completed On" read_only="true" />
-        <element name="reminded_on" type="glide_date" label="Last Reminder Date" read_only="true" />
-        <element name="status" type="choice" label="status" default="open">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="513be5050fc1df50a5226dd530d1b2c6" label="Case Deadline" max_length="40" name="x_2326424_legal_0_deadline" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Due Date" mandatory="true" max_length="40" name="due_date" type="glide_date_time"/>
+        <element choice="1" default="open" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Open" value="open" sequence="10" inactive_on_update="false" />
-                <element label="Completed" value="completed" sequence="20" inactive_on_update="false" />
-                <element label="Cancelled" value="cancelled" sequence="30" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Completed" sequence="20" value="completed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="30" value="cancelled"/>
+                <element inactive_on_update="false" label="Open" sequence="10" value="open"/>
             </choice>
         </element>
-        <element name="deadline_type" type="choice" label="deadline type" default="filing">
+        <element attributes="edge_encryption_enabled=true" label="Deadline Source / Reviewer Reference" max_length="4000" name="deadline_source" type="string"/>
+        <element choice="1" default="unverified" label="verification status" max_length="40" name="verification_status" type="choice">
             <choice>
-                <element label="Filing" value="filing" sequence="10" inactive_on_update="false" />
-                <element label="Evidence" value="evidence" sequence="20" inactive_on_update="false" />
-                <element label="Hearing Preparation" value="hearing_preparation" sequence="30" inactive_on_update="false" />
-                <element label="Client Action" value="client_action" sequence="40" inactive_on_update="false" />
-                <element label="Other" value="other" sequence="50" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Unverified" sequence="10" value="unverified"/>
+                <element inactive_on_update="false" label="Verified" sequence="20" value="verified"/>
             </choice>
         </element>
-        <element name="jurisdiction" type="reference" label="Matter Jurisdiction" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
-        <element name="deadline_source" type="string" label="Deadline Source / Reviewer Reference" max_length="4000" />
-        <element name="verified_by" type="reference" label="Verified By" read_only="true" reference="sys_user" />
-        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" reference="sys_user" />
-        <element name="verification_status" type="choice" label="verification status" default="unverified">
+        <element attributes="encode_utf8=false" label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="4000" name="notes" type="string"/>
+        <element choice="1" default="filing" label="deadline type" max_length="40" name="deadline_type" type="choice">
             <choice>
-                <element label="Unverified" value="unverified" sequence="10" inactive_on_update="false" />
-                <element label="Verified" value="verified" sequence="20" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Client Action" sequence="40" value="client_action"/>
+                <element inactive_on_update="false" label="Filing" sequence="10" value="filing"/>
+                <element inactive_on_update="false" label="Other" sequence="50" value="other"/>
+                <element inactive_on_update="false" label="Evidence" sequence="20" value="evidence"/>
+                <element inactive_on_update="false" label="Hearing Preparation" sequence="30" value="hearing_preparation"/>
             </choice>
         </element>
+        <element attributes="edge_encryption_enabled=true" label="Verified On" max_length="40" name="verified_on" read_only="true" read_only_option="instance_configured" reference="sys_user" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Deadline" mandatory="true" max_length="255" name="title" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Completed On" max_length="40" name="completed_on" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Matter Jurisdiction" max_length="32" name="jurisdiction" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_jurisdiction" type="reference"/>
+        <element attributes="encode_utf8=false" label="Verified By" max_length="32" name="verified_by" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Last Reminder Date" max_length="40" name="reminded_on" read_only="true" read_only_option="instance_configured" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Assigned To" mandatory="true" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="legal_case"/>
+        </index>
+        <index name="index3">
+            <element name="jurisdiction"/>
+        </index>
+        <index name="index4">
+            <element name="verified_by"/>
+        </index>
     </element>
 </database>

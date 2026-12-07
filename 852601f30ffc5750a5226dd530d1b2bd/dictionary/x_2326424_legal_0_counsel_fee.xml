@@ -1,58 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_counsel_fee" label="Instruction Fee" type="collection" db_object_id="913be5050fc1df50a5226dd530d1b2e6">
-        <element name="instruction" type="reference" label="Counsel Instruction" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
-        <element name="description" type="string" label="Fee Description" mandatory="true" max_length="255" display="true" />
-        <element name="quantity" type="decimal" label="Quantity (hours / days / items)" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
-        <element name="cost_rate" type="decimal" label="Barrister Cost per Unit" max_length="20" attributes="scale=2" />
-        <element name="client_rate" type="decimal" label="Client Charge per Unit" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
-        <element name="cost_total" type="decimal" label="Total Barrister Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
-        <element name="client_total" type="decimal" label="Total Client Charge" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
-        <element name="rate_agreement" type="reference" label="Rate Agreement Snapshot Source" read_only="true" reference="x_2326424_legal_0_bar_rate" />
-        <element name="terms_snapshot" type="string" label="Agreed Rate Terms Snapshot" max_length="4000" read_only="true" />
-        <element name="override_reason" type="string" label="Negotiated Rate Override Reason" max_length="4000" />
-        <element name="agreement_reference" type="string" label="Fee Acceptance Reference" max_length="4000" />
-        <element name="agreed_by" type="reference" label="Agreed By" read_only="true" reference="sys_user" />
-        <element name="agreed_on" type="glide_date_time" label="Agreed On" read_only="true" reference="sys_user" />
-        <element name="fee_type" type="choice" label="fee type" default="hourly">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="913be5050fc1df50a5226dd530d1b2e6" label="Instruction Fee" max_length="40" name="x_2326424_legal_0_counsel_fee" type="collection">
+        <element attributes="encode_utf8=false" label="Counsel Instruction" mandatory="true" max_length="32" name="instruction" reference="x_2326424_legal_0_instruction" type="reference"/>
+        <element attributes="scale=2" label="Client Charge per Unit" mandatory="true" max_length="20" name="client_rate" reference="x_2326424_legal_0_instruction" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Negotiated Rate Override Reason" max_length="4000" name="override_reason" type="string"/>
+        <element choice="1" default="hourly" label="fee type" max_length="40" name="fee_type" type="choice">
             <choice>
-                <element label="Hourly" value="hourly" sequence="10" inactive_on_update="false" />
-                <element label="Daily" value="daily" sequence="20" inactive_on_update="false" />
-                <element label="Brief" value="brief" sequence="30" inactive_on_update="false" />
-                <element label="Refresher" value="refresher" sequence="40" inactive_on_update="false" />
-                <element label="Fixed Fee" value="fixed_fee" sequence="50" inactive_on_update="false" />
-                <element label="Travel" value="travel" sequence="60" inactive_on_update="false" />
-                <element label="Cancellation" value="cancellation" sequence="70" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Refresher" sequence="40" value="refresher"/>
+                <element inactive_on_update="false" label="Fixed Fee" sequence="50" value="fixed_fee"/>
+                <element inactive_on_update="false" label="Hourly" sequence="10" value="hourly"/>
+                <element inactive_on_update="false" label="Travel" sequence="60" value="travel"/>
+                <element inactive_on_update="false" label="Daily" sequence="20" value="daily"/>
+                <element inactive_on_update="false" label="Cancellation" sequence="70" value="cancellation"/>
+                <element inactive_on_update="false" label="Brief" sequence="30" value="brief"/>
             </choice>
         </element>
-        <element name="status" type="choice" label="status" default="estimated">
+        <element attributes="encode_utf8=false" label="Legal Case" max_length="32" name="legal_case" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_case" type="reference"/>
+        <element attributes="scale=2" label="Total Barrister Cost" max_length="20" name="cost_total" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_case" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Fee Acceptance Reference" max_length="4000" name="agreement_reference" type="string"/>
+        <element choice="1" default="estimated" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Estimated" value="estimated" sequence="10" inactive_on_update="false" />
-                <element label="Agreed" value="agreed" sequence="20" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Agreed" sequence="20" value="agreed"/>
+                <element inactive_on_update="false" label="Estimated" sequence="10" value="estimated"/>
             </choice>
         </element>
-        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
+        <element attributes="scale=2" label="Quantity (hours / days / items)" mandatory="true" max_length="20" name="quantity" reference="x_2326424_legal_0_instruction" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Fee Description" mandatory="true" max_length="255" name="description" type="string"/>
+        <element attributes="scale=2" label="Total Client Charge" max_length="20" name="client_total" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_case" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Agreed By" max_length="32" name="agreed_by" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element choice="1" default="gbp" label="billing currency" max_length="40" name="billing_currency" type="choice">
             <choice>
-                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="20" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="30" inactive_on_update="false" />
-                <element label="Chf" value="chf" sequence="40" inactive_on_update="false" />
-                <element label="Aed" value="aed" sequence="50" inactive_on_update="false" />
-                <element label="Sar" value="sar" sequence="60" inactive_on_update="false" />
-                <element label="Qar" value="qar" sequence="70" inactive_on_update="false" />
-                <element label="Zar" value="zar" sequence="80" inactive_on_update="false" />
-                <element label="Sek" value="sek" sequence="90" inactive_on_update="false" />
-                <element label="Nok" value="nok" sequence="100" inactive_on_update="false" />
-                <element label="Dkk" value="dkk" sequence="110" inactive_on_update="false" />
-                <element label="Pln" value="pln" sequence="120" inactive_on_update="false" />
-                <element label="Czk" value="czk" sequence="130" inactive_on_update="false" />
-                <element label="Huf" value="huf" sequence="140" inactive_on_update="false" />
-                <element label="Ron" value="ron" sequence="150" inactive_on_update="false" />
-                <element label="Try" value="try" sequence="160" inactive_on_update="false" />
-                <element label="Ils" value="ils" sequence="170" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="180" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="190" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Nok" sequence="100" value="nok"/>
+                <element inactive_on_update="false" label="Huf" sequence="140" value="huf"/>
+                <element inactive_on_update="false" label="Eur" sequence="20" value="eur"/>
+                <element inactive_on_update="false" label="Aud" sequence="180" value="aud"/>
+                <element inactive_on_update="false" label="Sar" sequence="60" value="sar"/>
+                <element inactive_on_update="false" label="Dkk" sequence="110" value="dkk"/>
+                <element inactive_on_update="false" label="Ron" sequence="150" value="ron"/>
+                <element inactive_on_update="false" label="Usd" sequence="30" value="usd"/>
+                <element inactive_on_update="false" label="Cad" sequence="190" value="cad"/>
+                <element inactive_on_update="false" label="Qar" sequence="70" value="qar"/>
+                <element inactive_on_update="false" label="Pln" sequence="120" value="pln"/>
+                <element inactive_on_update="false" label="Try" sequence="160" value="try"/>
+                <element inactive_on_update="false" label="Chf" sequence="40" value="chf"/>
+                <element inactive_on_update="false" label="Zar" sequence="80" value="zar"/>
+                <element inactive_on_update="false" label="Czk" sequence="130" value="czk"/>
+                <element inactive_on_update="false" label="Gbp" sequence="10" value="gbp"/>
+                <element inactive_on_update="false" label="Ils" sequence="170" value="ils"/>
+                <element inactive_on_update="false" label="Aed" sequence="50" value="aed"/>
+                <element inactive_on_update="false" label="Sek" sequence="90" value="sek"/>
             </choice>
         </element>
+        <element attributes="scale=2" label="Barrister Cost per Unit" max_length="20" name="cost_rate" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Agreed Rate Terms Snapshot" max_length="4000" name="terms_snapshot" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element attributes="encode_utf8=false" label="Rate Agreement Snapshot Source" max_length="32" name="rate_agreement" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_bar_rate" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Agreed On" max_length="40" name="agreed_on" read_only="true" read_only_option="instance_configured" reference="sys_user" type="glide_date_time"/>
+        <index name="index">
+            <element name="agreed_by"/>
+        </index>
+        <index name="index2">
+            <element name="instruction"/>
+        </index>
+        <index name="index3">
+            <element name="legal_case"/>
+        </index>
+        <index name="index4">
+            <element name="rate_agreement"/>
+        </index>
     </element>
 </database>
