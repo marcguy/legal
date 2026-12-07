@@ -23,5 +23,15 @@
                 <element label="Other" value="other" sequence="50" inactive_on_update="false" />
             </choice>
         </element>
+        <element name="jurisdiction" type="reference" label="Matter Jurisdiction" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="deadline_source" type="string" label="Deadline Source / Reviewer Reference" max_length="4000" />
+        <element name="verified_by" type="reference" label="Verified By" read_only="true" reference="sys_user" />
+        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" reference="sys_user" />
+        <element name="verification_status" type="choice" label="verification status" default="unverified">
+            <choice>
+                <element label="Unverified" value="unverified" sequence="10" inactive_on_update="false" />
+                <element label="Verified" value="verified" sequence="20" inactive_on_update="false" />
+            </choice>
+        </element>
     </element>
 </database>

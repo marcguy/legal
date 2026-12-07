@@ -72,10 +72,24 @@
         <element name="billing_currency" type="choice" label="billing currency" default="gbp">
             <choice>
                 <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
+                <element label="Eur" value="eur" sequence="20" inactive_on_update="false" />
+                <element label="Usd" value="usd" sequence="30" inactive_on_update="false" />
+                <element label="Chf" value="chf" sequence="40" inactive_on_update="false" />
+                <element label="Aed" value="aed" sequence="50" inactive_on_update="false" />
+                <element label="Sar" value="sar" sequence="60" inactive_on_update="false" />
+                <element label="Qar" value="qar" sequence="70" inactive_on_update="false" />
+                <element label="Zar" value="zar" sequence="80" inactive_on_update="false" />
+                <element label="Sek" value="sek" sequence="90" inactive_on_update="false" />
+                <element label="Nok" value="nok" sequence="100" inactive_on_update="false" />
+                <element label="Dkk" value="dkk" sequence="110" inactive_on_update="false" />
+                <element label="Pln" value="pln" sequence="120" inactive_on_update="false" />
+                <element label="Czk" value="czk" sequence="130" inactive_on_update="false" />
+                <element label="Huf" value="huf" sequence="140" inactive_on_update="false" />
+                <element label="Ron" value="ron" sequence="150" inactive_on_update="false" />
+                <element label="Try" value="try" sequence="160" inactive_on_update="false" />
+                <element label="Ils" value="ils" sequence="170" inactive_on_update="false" />
+                <element label="Aud" value="aud" sequence="180" inactive_on_update="false" />
+                <element label="Cad" value="cad" sequence="190" inactive_on_update="false" />
             </choice>
         </element>
         <element name="budget_amount" type="decimal" label="Agreed Budget" max_length="20" attributes="scale=2" />
@@ -85,5 +99,22 @@
         <element name="payments_received" type="decimal" label="Payments Received" max_length="20" read_only="true" attributes="scale=2" />
         <element name="unbilled_amount" type="decimal" label="Approved Unbilled Work" max_length="20" read_only="true" attributes="scale=2" />
         <element name="budget_remaining" type="decimal" label="Budget Remaining (ex tax)" max_length="20" read_only="true" attributes="scale=2" />
+        <element name="jurisdiction_ref" type="reference" label="Jurisdiction and Forum" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="country_code" type="string" label="Country Code" max_length="2" read_only="true" />
+        <element name="forum" type="string" label="Tribunal / Court / Forum" max_length="255" />
+        <element name="time_zone" type="string" label="Venue Time Zone (IANA)" max_length="255" />
+        <element name="claimant_name" type="string" label="Claimant" max_length="255" />
+        <element name="respondent_name" type="string" label="Respondent / Employer" max_length="255" />
+        <element name="employment_start" type="glide_date" label="Employment Start" />
+        <element name="employment_end" type="glide_date" label="Employment End" />
+        <element name="incident_date" type="glide_date" label="Relevant Incident / Dismissal Date" />
+        <element name="conciliation_reference" type="string" label="Conciliation Reference (where applicable)" max_length="255" />
+        <element name="conciliation_start" type="glide_date" label="Conciliation Start" />
+        <element name="conciliation_end" type="glide_date" label="Conciliation End" />
+        <element name="remedy_sought" type="string" label="Remedy / Outcome Sought" max_length="4000" />
+        <element name="counsel_estimate" type="decimal" label="Estimated Counsel Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="counsel_committed" type="decimal" label="Agreed Counsel Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="counsel_client_fees" type="decimal" label="Agreed Counsel Client Charges" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="claim_types" type="glide_list" label="Employment Claim Types" reference="x_2326424_legal_0_specialism" />
     </element>
 </database>

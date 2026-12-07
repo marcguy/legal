@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const P='x_2326424_legal_0_';
-let db, roles, user, groups, sequence, legal, context;
+let db, roles, user, groups, sequence, legal, counsel, context;
 function value(v){return v===null||v===undefined?'':String(v);}
 class Record {
     constructor(table){this.table=table;this.data={};this.filters=[];this.rows=[];this.position=-1;this.sort=[];}
@@ -37,7 +37,7 @@ class Aggregate extends Record{
 }
 class DateTime{
     constructor(s){this.date=new Date(s?value(s).replace(' ','T')+'Z':'2026-12-07T10:00:00Z');}
-    getValue(){return this.date.toISOString().slice(0,19).replace('T',' ');}getNumericValue(){return this.date.getTime();}addDaysUTC(n){this.date.setUTCDate(this.date.getUTCDate()+n);}
+    getValue(){return this.date.toISOString().slice(0,19).replace('T',' ');}getNumericValue(){return this.date.getTime();}addDaysUTC(n){this.date.setUTCDate(this.date.getUTCDate()+n);}addSeconds(n){this.date.setTime(this.date.getTime()+n*1000);}
 }
 function row(t,data){const r=new Record(P+t);r.data={sys_id:'test-'+(++sequence),...data};(db[P+t]||=[]).push({...r.data});return r;}
 function clone(r){const n=new Record(r.table);n.data={...r.data};return n;}
@@ -45,6 +45,8 @@ beforeEach(()=>{
     db={};roles=new Set(['x_2326424_legal_0.legal_team_member']);groups=new Set();user='alice';sequence=0;
     context=vm.createContext({Class:{create:()=>function(){this.initialize();}},GlideRecord:Record,GlideAggregate:Aggregate,GlideDateTime:DateTime,GlideSysAttachment:function(){this.copy=()=>[];},gs:{hasRole:r=>roles.has(r),getUserID:()=>user,getUser:()=>({isMemberOf:g=>groups.has(g)}),nowDate:()=> '2026-12-07',eventQueue:()=>{},info:()=>{}}});
     vm.runInContext(fs.readFileSync('features/server/LegalPractice.js','utf8'),context);legal=new context.LegalPractice();
+    vm.runInContext('Object.extendsObject=function(parent,properties){return Object.assign(Object.create(parent.prototype),properties);};',context);
+    vm.runInContext(fs.readFileSync('features/server/LegalCounsel.js','utf8'),context);counsel=new context.LegalCounsel();
 });
 function matter(){row('rate_card',{active:'true',billing_currency:'gbp',valid_from:'2026-01-01',hourly_rate:'150'});return row('case',{client:'client1',lead_attorney:'alice',billing_currency:'gbp',budget_amount:'1000',status:'open'});}
 function time(c,extra={}){return row('time_entry',{legal_case:c.getUniqueValue(),team_member:'alice',work_date:'2026-12-07',work_description:'Research',hours_worked:'2',hourly_rate:'150',billing_currency:'gbp',billable:'true',status:'draft',...extra});}
@@ -109,9 +111,77 @@ test('document approval requires independent reviewer and an unchanged frozen sn
 test('installer is repeatable and confines records to Legal scope',()=>{
     db.sys_scope=[{sys_id:'852601f30ffc5750a5226dd530d1b2bd',scope:'x_2326424_legal_0'}];roles.add('admin');
     // Fixture metadata types reflect fields declared by this installer. Real platform validation is a separate deployment gate.
-    const source=fs.readFileSync('features/server/install.js','utf8').replace("'__LEGAL_SERVICE_SOURCE__'",JSON.stringify(fs.readFileSync('features/server/LegalPractice.js','utf8')));
+    const source=require('../plan_source')();
     vm.runInContext(source,context);const first=Object.fromEntries(Object.entries(db).map(([t,rows])=>[t,rows.length]));vm.runInContext(source,context);assert.deepEqual(Object.fromEntries(Object.entries(db).map(([t,rows])=>[t,rows.length])),first);
     for(const [t,rows]of Object.entries(db)){if(t==='sys_scope')continue;for(const r of rows)assert.equal(r.sys_scope,'852601f30ffc5750a5226dd530d1b2bd');}
     assert.equal((db.sys_user_has_role||[]).length,0);
     for(const r of db.sys_db_object)assert.ok(r.name.length<=30);
+});
+
+function counselMatter(){
+    const jurisdiction=row('jurisdiction',{name:'England and Wales - employment forum',country_code:'GB',forum:'Configured employment forum',time_zone:'Europe/London',currency:'gbp',active:'true'});
+    const c=matter();c.setValue('jurisdiction_ref',jurisdiction.getUniqueValue());c.setValue('time_zone','Europe/London');c.update();
+    const skill=row('specialism',{name:'Whistleblowing',code:'whistleblowing',active:'true'});
+    const bar=row('barrister',{name:'Test Counsel',languages:'en,fr',active:'true'});
+    row('bar_juris',{barrister:bar.getUniqueValue(),jurisdiction:jurisdiction.getUniqueValue(),verification_status:'verified',valid_until:'2027-12-31'});
+    row('bar_skill',{barrister:bar.getUniqueValue(),specialism:skill.getUniqueValue(),experience_level:'specialist',active:'true'});
+    row('case_need',{legal_case:c.getUniqueValue(),specialism:skill.getUniqueValue(),minimum_level:'experienced',required:'true'});
+    const i=row('instruction',{title:'Employment hearing',legal_case:c.getUniqueValue(),barrister:bar.getUniqueValue(),specialism:skill.getUniqueValue(),language_required:'en',requested_start:'2026-12-08 10:00:00',requested_end:'2026-12-08 12:00:00',status:'draft',conflict_status:'not_checked'});
+    return {c,bar,skill,jurisdiction,i};
+}
+test('external barrister can qualify and match without a ServiceNow login',()=>{
+    const {c,bar,skill}=counselMatter();assert.equal(bar.getValue('linked_user'),'');assert.equal(counsel.suitability(c,bar.getUniqueValue(),'2026-12-08',skill.getUniqueValue(),'en').length,0);
+    assert.ok(counsel.suitability(c,bar.getUniqueValue(),'2026-12-08',skill.getUniqueValue(),'de').length);
+});
+test('expired qualifications and insufficient skill levels exclude counsel',()=>{
+    const {c,bar,skill}=counselMatter();assert.ok(counsel.suitability(c,bar.getUniqueValue(),'2028-01-01',skill.getUniqueValue(),'en').length);
+    db[P+'bar_skill'][0].experience_level='developing';assert.ok(counsel.suitability(c,bar.getUniqueValue(),'2026-12-08','','en').length);
+});
+test('counsel rates use matter over client over general agreements, without mixing units',()=>{
+    const {c,bar,i}=counselMatter();
+    const rate=(v,extra={})=>row('bar_rate',{barrister:bar.getUniqueValue(),fee_type:'hourly',billing_currency:'gbp',active:'true',valid_from:'2026-01-01',rate:v,...extra});
+    rate('150');rate('200',{client:'client1'});rate('250',{legal_case:c.getUniqueValue()});rate('999',{fee_type:'daily',legal_case:c.getUniqueValue()});
+    assert.equal(counsel.findCounselRate(i,'hourly','2026-12-08').rate,'250');assert.equal(counsel.findCounselRate(i,'daily','2026-12-08').rate,'999');
+    rate('300',{legal_case:c.getUniqueValue()});assert.throws(()=>counsel.findCounselRate(i,'hourly','2026-12-08'),/overlap/);
+});
+test('fee snapshots keep barrister costs separate from client charges and lock agreed fees',()=>{
+    roles.add('x_2326424_legal_0.legal_finance');const {c,bar,i}=counselMatter();
+    row('bar_rate',{barrister:bar.getUniqueValue(),fee_type:'hourly',billing_currency:'gbp',active:'true',valid_from:'2026-01-01',rate:'200',terms:'Agreed terms'});
+    const f=row('counsel_fee',{instruction:i.getUniqueValue(),description:'Hearing preparation',quantity:'3',client_rate:'300',fee_type:'hourly',billing_currency:'gbp',status:'estimated'});
+    counsel.validateFee(f,null);assert.equal(f.getValue('cost_total'),'600.00');assert.equal(f.getValue('client_total'),'900.00');assert.equal(f.getValue('terms_snapshot'),'Agreed terms');
+    const p=clone(f);f.setValue('status','agreed');f.setValue('agreement_reference','Test acceptance reference');counsel.validateFee(f,p);assert.equal(f.getValue('agreed_by'),'alice');assert.equal(f.getValue('legal_case'),c.getUniqueValue());assert.throws(()=>counsel.validateFee(f,clone(f)),/immutable/);
+});
+test('negotiated fees require an override reason and retain case currency',()=>{
+    roles.add('x_2326424_legal_0.legal_finance');const {i}=counselMatter(),f=row('counsel_fee',{instruction:i.getUniqueValue(),quantity:'1',cost_rate:'500',client_rate:'700',fee_type:'brief',billing_currency:'gbp',status:'estimated'});
+    assert.throws(()=>counsel.validateFee(f,null),/reason/);f.setValue('override_reason','One-off brief agreed with clerk');counsel.validateFee(f,null);f.setValue('billing_currency','eur');assert.throws(()=>counsel.validateFee(f,null),/Currency/);
+});
+test('instruction acceptance requires conflict clearance and an evidence reference',()=>{
+    const {i}=counselMatter();i.setValue('status','requested');const p=clone(i);i.setValue('status','accepted');assert.throws(()=>counsel.validateInstruction(i,p),/conflict/);
+    i.setValue('conflict_status','cleared');i.setValue('conflict_reference','Clerk clearance');assert.throws(()=>counsel.validateInstruction(i,p),/reference/);i.setValue('response_reference','Acceptance recorded');counsel.validateInstruction(i,p);assert.equal(i.getValue('decision_by'),'alice');
+    const accepted=clone(i);i.setValue('barrister','different');assert.throws(()=>counsel.validateInstruction(i,accepted),/locked/);
+});
+test('provisional reservations detect collisions across matters without disclosing case details',()=>{
+    const {i,bar}=counselMatter(),b=row('counsel_book',{instruction:i.getUniqueValue(),starts_at:'2026-12-08 10:00:00',ends_at:'2026-12-08 11:00:00',status:'provisional'});counsel.validateBooking(b,null);b.update();
+    const clash=row('counsel_book',{barrister:bar.getUniqueValue(),instruction:'other-matter-instruction',starts_at:'2026-12-08 10:30:00',ends_at:'2026-12-08 12:00:00',status:'confirmed'});
+    assert.throws(()=>counsel.validateBooking(b,null),/Overlapping counsel booking/);clash.setValue('starts_at','2026-12-08 11:00:00');clash.update();counsel.validateBooking(b,null);
+});
+test('booking confirmation requires accepted instructions and agreed fees',()=>{
+    const {i}=counselMatter(),b=row('counsel_book',{instruction:i.getUniqueValue(),starts_at:'2026-12-08 10:00:00',ends_at:'2026-12-08 11:00:00',status:'confirmed'});
+    assert.throws(()=>counsel.validateBooking(b,null),/accept/);i.setValue('status','accepted');i.update();assert.throws(()=>counsel.validateBooking(b,null),/agree/);
+    row('counsel_fee',{instruction:i.getUniqueValue(),status:'agreed'});counsel.validateBooking(b,null);
+});
+test('shortlist excludes recorded absence and never selects a barrister automatically',()=>{
+    const {i,bar}=counselMatter();assert.equal(counsel.shortlist(i).length,1);row('bar_absence',{barrister:bar.getUniqueValue(),starts_at:'2026-12-08 09:00:00',ends_at:'2026-12-08 17:00:00',active:'true'});assert.equal(counsel.shortlist(i).length,0);assert.equal(i.getValue('status'),'draft');
+});
+test('counsel attendance records an external person without sys_user attendance',()=>{
+    const {c,i,bar}=counselMatter(),b=row('counsel_book',{instruction:i.getUniqueValue(),legal_case:c.getUniqueValue(),barrister:bar.getUniqueValue(),status:'confirmed'}),a=row('bar_attend',{booking:b.getUniqueValue(),attended:'true',check_in:'2026-12-08 10:00:00',check_out:'2026-12-08 11:30:00'});
+    counsel.validateAttendance(a,null);assert.equal(a.getValue('actual_hours'),'1.50');assert.equal(a.getValue('barrister'),bar.getUniqueValue());assert.equal(a.getValue('attendee'),'');
+});
+test('client-charge conversion is repeatable and uses sell price, never counsel cost',()=>{
+    roles.add('x_2326424_legal_0.legal_finance');const {c,i}=counselMatter(),f=row('counsel_fee',{instruction:i.getUniqueValue(),legal_case:c.getUniqueValue(),status:'agreed',billing_currency:'gbp',description:'Brief fee',cost_total:'500',client_total:'750'});
+    const first=counsel.clientCharge(f),again=counsel.clientCharge(f);assert.equal(first,again);const e=legal.record('expense',first);assert.equal(e.getValue('amount'),'750');assert.equal(e.getValue('status'),'draft');assert.equal(e.getValue('counsel_fee'),f.getUniqueValue());
+});
+test('jurisdiction and deadline changes require renewed review',()=>{
+    const {c,i}=counselMatter();i.setValue('status','accepted');i.update();const prev=clone(c);c.setValue('jurisdiction_ref','new-jurisdiction');assert.throws(()=>counsel.validateMatterContext(c,prev),/active counsel/);
+    const d=row('deadline',{legal_case:prev.getUniqueValue(),due_date:'2026-12-10 10:00:00',deadline_source:'Human-reviewed source',verification_status:'verified',verified_by:'reviewer'}),p=clone(d);d.setValue('due_date','2026-12-11 10:00:00');counsel.validateDeadline(d,p);assert.equal(d.getValue('verification_status'),'unverified');assert.equal(d.getValue('verified_by'),'');
 });

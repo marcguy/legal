@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_bar_juris</name>
+        <element>verification_status</element>
+        <value>to_review</value>
+        <language>en</language>
+        <label>To Review</label>
+        <sequence>10</sequence>
+        <inactive>false</inactive>
+        <sys_id>153be5050fc1df50a5226dd530d1b2e9</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_bar_juris</name>
+        <element>verification_status</element>
+        <value>verified</value>
+        <language>en</language>
+        <label>Verified</label>
+        <sequence>20</sequence>
+        <inactive>false</inactive>
+        <sys_id>553be5050fc1df50a5226dd530d1b2e9</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_bar_juris</name>
+        <element>verification_status</element>
+        <value>expired</value>
+        <language>en</language>
+        <label>Expired</label>
+        <sequence>30</sequence>
+        <inactive>false</inactive>
+        <sys_id>953be5050fc1df50a5226dd530d1b2e9</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+</record_update>

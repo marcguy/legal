@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_counsel_book" label="Counsel Booking" type="collection" db_object_id="513be5050fc1df50a5226dd530d1b2e6">
+        <element name="instruction" type="reference" label="Counsel Instruction" mandatory="true" reference="x_2326424_legal_0_instruction" />
+        <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
+        <element name="barrister" type="reference" label="Barrister" read_only="true" reference="x_2326424_legal_0_barrister" />
+        <element name="hearing" type="reference" label="Hearing" read_only="true" reference="x_2326424_legal_0_hearing" />
+        <element name="starts_at" type="glide_date_time" label="Booking Start" mandatory="true" reference="x_2326424_legal_0_instruction" />
+        <element name="ends_at" type="glide_date_time" label="Booking End" mandatory="true" reference="x_2326424_legal_0_instruction" />
+        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" reference="x_2326424_legal_0_hearing" />
+        <element name="notes" type="string" label="Booking / Cancellation Notes" max_length="4000" />
+        <element name="booking_key" type="string" label="Unique Booking Key" max_length="255" read_only="true" unique="true" />
+        <element name="status" type="choice" label="status" default="provisional">
+            <choice>
+                <element label="Provisional" value="provisional" sequence="10" inactive_on_update="false" />
+                <element label="Confirmed" value="confirmed" sequence="20" inactive_on_update="false" />
+                <element label="Cancelled" value="cancelled" sequence="30" inactive_on_update="false" />
+                <element label="Completed" value="completed" sequence="40" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

@@ -15,7 +15,7 @@ class Record{
  next(){if(++this.i>=this.rows.length)return false;this.r={...this.rows[this.i]};return true;}hasNext(){return this.i+1<this.rows.length;}
  get(id){const r=(db[this.t]||[]).find(r=>r.sys_id===id);if(!r)return false;this.r={...r};return true;}
  initialize(){this.r={};}getValue(f){return val(this.r[f]);}getUniqueValue(){return this.r.sys_id;}
- isValidField(f){return f==='sys_scope'||f==='sys_package'||(input.schema[this.t]||[]).includes(f);}
+ isValidField(f){return (input.schema[this.t]||[]).includes(f);}
  setValue(f,v){this.r[f]=val(v);}save(){
   const key=this.t+':'+JSON.stringify(this.filters);
   if(!this.r.sys_id)this.r.sys_id=identity(key);
@@ -27,7 +27,6 @@ class Record{
 class Aggregate extends Record{
  addAggregate(op,f){this.agg=[op,f];}query(){super.query();this.result=Math.max(0,...this.rows.map(r=>Number(r[this.agg[1]]||0)));this.rows=[{}];this.i=-1;}getAggregate(){return String(this.result);}
 }
-const service=fs.readFileSync('features/server/LegalPractice.js','utf8');
-const source=fs.readFileSync('features/server/install.js','utf8').replace("'__LEGAL_SERVICE_SOURCE__'",JSON.stringify(service));
+const source=require('./plan_source')();
 vm.runInNewContext(source,{GlideRecord:Record,GlideAggregate:Aggregate,gs:{hasRole:()=>true,info:()=>{}}});
 fs.writeFileSync(process.argv[3],JSON.stringify({touched,id_map:idMap,records:db},null,2));

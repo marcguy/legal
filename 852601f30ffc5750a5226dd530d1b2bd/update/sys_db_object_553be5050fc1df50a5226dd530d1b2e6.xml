@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_bar_attend</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Counsel Attendance</label>
+        <access>package_private</access>
+        <is_extendable>false</is_extendable>
+        <create_access_controls>false</create_access_controls>
+        <ws_access>true</ws_access>
+        <sys_id>553be5050fc1df50a5226dd530d1b2e6</sys_id>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_update_name>sys_db_object_553be5050fc1df50a5226dd530d1b2e6</sys_update_name>
+    </sys_db_object>
+</record_update>

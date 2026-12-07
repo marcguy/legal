@@ -38,5 +38,7 @@
         <index name="index">
             <element name="legal_case" />
         </index>
+        <element name="jurisdiction" type="reference" label="Jurisdiction and Forum" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="time_zone" type="string" label="Venue Time Zone (IANA)" max_length="255" />
     </element>
 </database>

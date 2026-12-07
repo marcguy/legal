@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_counsel_book</name>
+        <element>status</element>
+        <value>provisional</value>
+        <language>en</language>
+        <label>Provisional</label>
+        <sequence>10</sequence>
+        <inactive>false</inactive>
+        <sys_id>d13be5050fc1df50a5226dd530d1b2ee</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_counsel_book</name>
+        <element>status</element>
+        <value>confirmed</value>
+        <language>en</language>
+        <label>Confirmed</label>
+        <sequence>20</sequence>
+        <inactive>false</inactive>
+        <sys_id>153be5050fc1df50a5226dd530d1b2ee</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_counsel_book</name>
+        <element>status</element>
+        <value>cancelled</value>
+        <language>en</language>
+        <label>Cancelled</label>
+        <sequence>30</sequence>
+        <inactive>false</inactive>
+        <sys_id>553be5050fc1df50a5226dd530d1b2ee</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_counsel_book</name>
+        <element>status</element>
+        <value>completed</value>
+        <language>en</language>
+        <label>Completed</label>
+        <sequence>40</sequence>
+        <inactive>false</inactive>
+        <sys_id>953be5050fc1df50a5226dd530d1b2ee</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+</record_update>

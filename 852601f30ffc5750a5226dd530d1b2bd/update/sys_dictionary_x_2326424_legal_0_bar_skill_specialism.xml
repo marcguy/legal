@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_bar_skill" element="specialism">
+        <name>x_2326424_legal_0_bar_skill</name>
+        <element>specialism</element>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Specialism</column_label>
+        <internal_type>reference</internal_type>
+        <active>true</active>
+        <mandatory>true</mandatory>
+        <reference>x_2326424_legal_0_specialism</reference>
+        <sys_id>153be5050fc1df50a5226dd530d1b2e8</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_bar_skill_specialism</sys_update_name>
+    </sys_dictionary>
+</record_update>

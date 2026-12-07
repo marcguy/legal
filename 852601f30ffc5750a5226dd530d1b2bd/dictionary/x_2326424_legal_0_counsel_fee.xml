@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_counsel_fee" label="Instruction Fee" type="collection" db_object_id="913be5050fc1df50a5226dd530d1b2e6">
+        <element name="instruction" type="reference" label="Counsel Instruction" mandatory="true" reference="x_2326424_legal_0_instruction" />
+        <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
+        <element name="description" type="string" label="Fee Description" mandatory="true" max_length="255" display="true" />
+        <element name="quantity" type="decimal" label="Quantity (hours / days / items)" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
+        <element name="cost_rate" type="decimal" label="Barrister Cost per Unit" max_length="20" attributes="scale=2" />
+        <element name="client_rate" type="decimal" label="Client Charge per Unit" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
+        <element name="cost_total" type="decimal" label="Total Barrister Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
+        <element name="client_total" type="decimal" label="Total Client Charge" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
+        <element name="rate_agreement" type="reference" label="Rate Agreement Snapshot Source" read_only="true" reference="x_2326424_legal_0_bar_rate" />
+        <element name="terms_snapshot" type="string" label="Agreed Rate Terms Snapshot" max_length="4000" read_only="true" />
+        <element name="override_reason" type="string" label="Negotiated Rate Override Reason" max_length="4000" />
+        <element name="agreement_reference" type="string" label="Fee Acceptance Reference" max_length="4000" />
+        <element name="agreed_by" type="reference" label="Agreed By" read_only="true" reference="sys_user" />
+        <element name="agreed_on" type="glide_date_time" label="Agreed On" read_only="true" reference="sys_user" />
+        <element name="fee_type" type="choice" label="fee type" default="hourly">
+            <choice>
+                <element label="Hourly" value="hourly" sequence="10" inactive_on_update="false" />
+                <element label="Daily" value="daily" sequence="20" inactive_on_update="false" />
+                <element label="Brief" value="brief" sequence="30" inactive_on_update="false" />
+                <element label="Refresher" value="refresher" sequence="40" inactive_on_update="false" />
+                <element label="Fixed Fee" value="fixed_fee" sequence="50" inactive_on_update="false" />
+                <element label="Travel" value="travel" sequence="60" inactive_on_update="false" />
+                <element label="Cancellation" value="cancellation" sequence="70" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="status" type="choice" label="status" default="estimated">
+            <choice>
+                <element label="Estimated" value="estimated" sequence="10" inactive_on_update="false" />
+                <element label="Agreed" value="agreed" sequence="20" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
+            <choice>
+                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
+                <element label="Eur" value="eur" sequence="20" inactive_on_update="false" />
+                <element label="Usd" value="usd" sequence="30" inactive_on_update="false" />
+                <element label="Chf" value="chf" sequence="40" inactive_on_update="false" />
+                <element label="Aed" value="aed" sequence="50" inactive_on_update="false" />
+                <element label="Sar" value="sar" sequence="60" inactive_on_update="false" />
+                <element label="Qar" value="qar" sequence="70" inactive_on_update="false" />
+                <element label="Zar" value="zar" sequence="80" inactive_on_update="false" />
+                <element label="Sek" value="sek" sequence="90" inactive_on_update="false" />
+                <element label="Nok" value="nok" sequence="100" inactive_on_update="false" />
+                <element label="Dkk" value="dkk" sequence="110" inactive_on_update="false" />
+                <element label="Pln" value="pln" sequence="120" inactive_on_update="false" />
+                <element label="Czk" value="czk" sequence="130" inactive_on_update="false" />
+                <element label="Huf" value="huf" sequence="140" inactive_on_update="false" />
+                <element label="Ron" value="ron" sequence="150" inactive_on_update="false" />
+                <element label="Try" value="try" sequence="160" inactive_on_update="false" />
+                <element label="Ils" value="ils" sequence="170" inactive_on_update="false" />
+                <element label="Aud" value="aud" sequence="180" inactive_on_update="false" />
+                <element label="Cad" value="cad" sequence="190" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

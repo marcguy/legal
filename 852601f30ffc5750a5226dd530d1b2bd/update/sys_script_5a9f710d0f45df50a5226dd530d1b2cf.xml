@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <collection>x_2326424_legal_0_hearing</collection>
+        <name>Legal: Cancel counsel reservations</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <advanced>true</advanced>
+        <when>after</when>
+        <order>50</order>
+        <action_insert>false</action_insert>
+        <action_update>true</action_update>
+        <action_delete>false</action_delete>
+        <script>(function(current,previous){new LegalCounsel().afterHearing(current,previous);})(current,previous);</script>
+        <sys_id>5a9f710d0f45df50a5226dd530d1b2cf</sys_id>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_update_name>sys_script_5a9f710d0f45df50a5226dd530d1b2cf</sys_update_name>
+    </sys_script>
+</record_update>

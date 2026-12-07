@@ -34,6 +34,9 @@ def build():
             if node.tag=='sys_ui_form_sections':
                 for e in node:records.setdefault(e.tag,[]).append(values(e))
                 continue
+            if node.tag=='sys_ui_related_list' and node.get('table'):
+                for e in node:records.setdefault(e.tag,[]).append(values(e))
+                continue
             data=values(node)
             if not data:continue
             if not data.get('sys_id'):data['sys_id']='composite:'+node.tag+':'+data.get('name','')+':'+data.get('element','')
@@ -50,7 +53,7 @@ def build():
     touched=plan['touched'];all_records=plan['records'];section_elements={}
     for row in touched.get('sys_ui_element',{}).values():section_elements.setdefault(row['sys_ui_section'],[]).append(row)
     for table,rows in touched.items():
-        if table in ['sys_ui_section','sys_ui_element']:continue
+        if table in ['sys_ui_section','sys_ui_element','sys_ui_related_list','sys_ui_related_list_entry']:continue
         for sid,data in rows.items():
             old=originals.get((table,sid));node=copy.deepcopy(old) if old is not None else ET.Element(table,{'action':'INSERT_OR_UPDATE'})
             clean={k:v for k,v in data.items() if not k.startswith('_')}
@@ -90,6 +93,14 @@ def build():
             link=ET.SubElement(group,'sys_ui_form_section',{'action':'INSERT_OR_UPDATE'});set_values(link,{'sys_id':link_id,'sys_ui_form':form_id,'sys_ui_section':sid,'position':'0'})
             form=ET.SubElement(group,'sys_ui_form',{'action':'INSERT_OR_UPDATE'});set_values(form,{'sys_id':form_id,'name':section['name'],'sys_scope':APP,'sys_package':APP,'sys_class_name':'sys_ui_form','view':'Default view','sys_update_name':'sys_ui_form_sections_'+form_id})
             save(META/'update'/f'sys_ui_form_sections_{form_id}.xml',root)
+    # Related-list configurations are grouped exports, like form sections.
+    for sid,config in touched.get('sys_ui_related_list',{}).items():
+        root=ET.Element('record_update');group=ET.SubElement(root,'sys_ui_related_list',{'table':config['name'],'sys_domain':'global','view':'','version':'3'})
+        for entry in all_records.get('sys_ui_related_list_entry',[]):
+            if entry.get('list_id')==sid:
+                node=ET.SubElement(group,'sys_ui_related_list_entry',{'action':'INSERT_OR_UPDATE'});set_values(node,entry)
+        node=ET.SubElement(group,'sys_ui_related_list',{'action':'INSERT_OR_UPDATE'});set_values(node,config)
+        save(META/'update'/f'sys_ui_related_list_{config["name"]}_null.xml',root)
     dbos={r['name']:r for r in all_records['sys_db_object']};columns={}
     for r in all_records['sys_dictionary']:
         if r.get('name','').startswith(SCOPE+'_'):columns.setdefault(r['name'],[]).append(r)

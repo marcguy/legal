@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Matter Skill Requirement" section_id="5e9f710d0f45df50a5226dd530d1b2cc" sys_domain="global" table="x_2326424_legal_0_case_need" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>legal_case</element>
+            <position>1</position>
+            <type>element</type>
+            <sys_id>9e9f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>specialism</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>de9f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>required</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>129f710d0f45df50a5226dd530d1b2cd</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>notes</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>529f710d0f45df50a5226dd530d1b2cd</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>need_key</element>
+            <position>5</position>
+            <type>element</type>
+            <sys_id>929f710d0f45df50a5226dd530d1b2cd</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5e9f710d0f45df50a5226dd530d1b2cc</sys_ui_section>
+            <element>minimum_level</element>
+            <position>6</position>
+            <type>element</type>
+            <sys_id>d29f710d0f45df50a5226dd530d1b2cd</sys_id>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <sys_id>5e9f710d0f45df50a5226dd530d1b2cc</sys_id>
+            <name>x_2326424_legal_0_case_need</name>
+            <caption>Matter Skill Requirement</caption>
+            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_update_name>sys_ui_section_5e9f710d0f45df50a5226dd530d1b2cc</sys_update_name>
+            <view>Default view</view>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

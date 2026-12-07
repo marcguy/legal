@@ -78,6 +78,7 @@
     fields('client',[['conflict_notes','Conflict Review Rationale','string',null,{max_length:4000}],['conflict_reviewed_by','Conflict Reviewed By','reference','sys_user',{read_only:true}],['conflict_reviewed_on','Conflict Reviewed On','glide_date_time',null,{read_only:true}],['billing_notes','Agreed Billing Arrangements','string',null,{max_length:4000}]]);choice('client','conflict_status',['not_reviewed','in_review','cleared','conflict_identified']);
     field('rate_card','name','Rate Card Name','string',{mandatory:true,display:true});
     [['case_member','member','Member','reference','sys_user'],['est_line','description','Description','string'],['invoice_line','description','Description','string'],['payment','payment_reference','Payment Reference','string'],['doc_version','title','Title','string'],['deadline','title','Deadline','string'],['onboarding','title','Checklist Item','string'],['approval_log','decision','Decision','string']].forEach(function(s){var extra={display:true};if(s[4])extra.reference=s[4];field(s[0],s[1],s[2],s[3],extra);});
+    /* COUNSEL_SCHEMA */
     // Audit every app table; do not rewrite historical records or default currencies.
     var all=['client','case','document','estimate','evidence','expense','hearing','invoice','task','time_entry','attendee','att_log'].concat(Object.keys(tables));
     all.forEach(function(t){field(t,'',tables[t]||t,'collection',{audit:true});});
@@ -120,7 +121,7 @@
         // Existing ACL role links remain; each existing ACL script is tightened in place.
         upsert('sys_security_acl_role',{sys_security_acl:id,sys_user_role:member},{});
     }
-    all.forEach(function(t){['read','create','write','delete'].forEach(function(op){acl(t,op,'answer = new LegalPractice().canRecord(current, "'+op+'");');});});
+    all.forEach(function(t){['read','create','write','delete'].forEach(function(op){acl(t,op,counselTables.indexOf(t)>=0?'answer = new LegalCounsel().canCounsel(current, "'+op+'");':'answer = new LegalPractice().canRecord(current, "'+op+'");');});});
     // Field-level ACLs prevent UI/API clients from supplying workflow stamps or derived totals.
     var managed={case:['approved_fees','approved_expenses','invoiced_amount','payments_received','unbilled_amount','budget_remaining'],time_entry:['total_amount','approved_by','approved_on','invoice'],expense:['approved_by','approved_on','approval_date','invoice'],estimate:['total_estimate','accepted_by','accepted_on'],invoice:['time_charges','expense_charges','subtotal','tax_amount','total_amount','payment_received','balance_due','generation_error'],task:['actual_hours','total_cost'],attendee:['response_date','availability_checked','is_available','availability_details','attendance_key','reminder_for'],att_log:['invitation','attendance_key','duration_hours'],document:['reviewed_on'],client:['conflict_reviewed_by','conflict_reviewed_on']};
     Object.keys(managed).forEach(function(t){managed[t].forEach(function(f){upsert('sys_security_acl',{name:P+t+'.'+f,operation:'write',type:'record'},{active:true,advanced:true,admin_overrides:false,script:'answer = false;',description:'Managed by Legal server workflows'});});});
@@ -153,6 +154,7 @@
         var max=new GlideAggregate('sys_ui_element');max.addQuery('sys_ui_section',sectionId);max.addAggregate('MAX','position');max.query();var position=max.next()?Number(max.getAggregate('MAX','position')||0)+1:0;
         while(columns.next()){var f=String(columns.getValue('element'));var existing=new GlideRecord('sys_ui_element');existing.addQuery('sys_ui_section.name',P+t);existing.addQuery('element',f);existing.setLimit(1);existing.query();if(!existing.hasNext())upsert('sys_ui_element',{sys_ui_section:sectionId,element:f},{position:position++,type:'element'});}
     }
+    /* COUNSEL_RULES */
     all.forEach(form);
     function event(name,tableName){upsert('sysevent_register',{event_name:SCOPE+'.'+name},{table:P+tableName,description:'Legal '+name});}
     function notification(name,eventName,tableName,subject,body){upsert('sysevent_email_action',{name:'Legal: '+name},{active:true,collection:P+tableName,generation_type:'event',event_name:SCOPE+'.'+eventName,recipient_fields:'',event_parm_1:true,content_type:'text/html',subject:subject,message_html:body});}

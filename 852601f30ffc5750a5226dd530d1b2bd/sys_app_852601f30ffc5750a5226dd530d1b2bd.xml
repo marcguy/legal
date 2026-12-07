@@ -44,7 +44,7 @@
         <user_role/>
         <vendor/>
         <vendor_prefix/>
-        <version>1.1.0</version>
+        <version>1.2.0</version>
     </sys_app>
     <sys_translated_text action="delete_multiple" query="documentkey=852601f30ffc5750a5226dd530d1b2bd"/>
 </record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <collection>x_2326424_legal_0_counsel_book</collection>
+        <name>Legal: Retain counsel history</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <advanced>true</advanced>
+        <when>before</when>
+        <order>50</order>
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <action_delete>true</action_delete>
+        <script>(function(current, previous){if(current.operation()==="insert")previous=null;try{var counsel=new LegalCounsel();counsel.fail("Counsel history is retained; cancel the record instead of deleting it.");}catch(e){gs.addErrorMessage(String(e.message||e));current.setAbortAction(true);}})(current,previous);</script>
+        <sys_id>1d3b29050fc1df50a5226dd530d1b204</sys_id>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_update_name>sys_script_1d3b29050fc1df50a5226dd530d1b204</sys_update_name>
+    </sys_script>
+</record_update>

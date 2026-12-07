@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_bar_juris" element="">
+        <name>x_2326424_legal_0_bar_juris</name>
+        <element />
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Barrister Qualification</column_label>
+        <internal_type>collection</internal_type>
+        <active>true</active>
+        <audit>true</audit>
+        <sys_id>d93be5050fc1df50a5226dd530d1b2fb</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_bar_juris_NULL</sys_update_name>
+    </sys_dictionary>
+</record_update>

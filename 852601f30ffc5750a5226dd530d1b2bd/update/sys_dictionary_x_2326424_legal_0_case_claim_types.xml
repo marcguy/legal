@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_case" element="claim_types">
+        <name>x_2326424_legal_0_case</name>
+        <element>claim_types</element>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Employment Claim Types</column_label>
+        <internal_type>glide_list</internal_type>
+        <active>true</active>
+        <reference>x_2326424_legal_0_specialism</reference>
+        <sys_id>da9f710d0f45df50a5226dd530d1b2cf</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_case_claim_types</sys_update_name>
+    </sys_dictionary>
+</record_update>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Employment Specialism" section_id="1d3b29050fc1df50a5226dd530d1b20b" sys_domain="global" table="x_2326424_legal_0_specialism" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>1d3b29050fc1df50a5226dd530d1b20b</sys_ui_section>
+            <element>name</element>
+            <position>1</position>
+            <type>element</type>
+            <sys_id>5d3b29050fc1df50a5226dd530d1b20b</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>1d3b29050fc1df50a5226dd530d1b20b</sys_ui_section>
+            <element>code</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>9d3b29050fc1df50a5226dd530d1b20b</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>1d3b29050fc1df50a5226dd530d1b20b</sys_ui_section>
+            <element>description</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>dd3b29050fc1df50a5226dd530d1b20b</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>1d3b29050fc1df50a5226dd530d1b20b</sys_ui_section>
+            <element>active</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>113b29050fc1df50a5226dd530d1b20c</sys_id>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <sys_id>1d3b29050fc1df50a5226dd530d1b20b</sys_id>
+            <name>x_2326424_legal_0_specialism</name>
+            <caption>Employment Specialism</caption>
+            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_update_name>sys_ui_section_1d3b29050fc1df50a5226dd530d1b20b</sys_update_name>
+            <view>Default view</view>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

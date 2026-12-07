@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_chambers" label="Chambers" type="collection" db_object_id="593be5050fc1df50a5226dd530d1b2e5">
+        <element name="name" type="string" label="Chambers Name" mandatory="true" max_length="255" display="true" />
+        <element name="clerk_name" type="string" label="Clerk / Booking Contact" max_length="255" />
+        <element name="email" type="email" label="Booking Email" />
+        <element name="phone" type="string" label="Phone" max_length="255" />
+        <element name="address" type="string" label="Address" max_length="4000" />
+        <element name="website" type="url" label="Website" />
+        <element name="active" type="boolean" label="Active" default="true" />
+    </element>
+</database>

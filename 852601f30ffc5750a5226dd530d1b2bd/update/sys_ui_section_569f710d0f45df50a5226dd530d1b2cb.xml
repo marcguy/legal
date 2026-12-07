@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Instruction Fee" section_id="569f710d0f45df50a5226dd530d1b2cb" sys_domain="global" table="x_2326424_legal_0_counsel_fee" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>instruction</element>
+            <position>1</position>
+            <type>element</type>
+            <sys_id>969f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>legal_case</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>d69f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>description</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>1a9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>quantity</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>5a9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>cost_rate</element>
+            <position>5</position>
+            <type>element</type>
+            <sys_id>9a9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>client_rate</element>
+            <position>6</position>
+            <type>element</type>
+            <sys_id>da9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>cost_total</element>
+            <position>7</position>
+            <type>element</type>
+            <sys_id>1e9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>client_total</element>
+            <position>8</position>
+            <type>element</type>
+            <sys_id>5e9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>rate_agreement</element>
+            <position>9</position>
+            <type>element</type>
+            <sys_id>9e9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>terms_snapshot</element>
+            <position>10</position>
+            <type>element</type>
+            <sys_id>de9f710d0f45df50a5226dd530d1b2cb</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>override_reason</element>
+            <position>11</position>
+            <type>element</type>
+            <sys_id>129f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>agreement_reference</element>
+            <position>12</position>
+            <type>element</type>
+            <sys_id>529f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>agreed_by</element>
+            <position>13</position>
+            <type>element</type>
+            <sys_id>929f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>agreed_on</element>
+            <position>14</position>
+            <type>element</type>
+            <sys_id>d29f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>fee_type</element>
+            <position>15</position>
+            <type>element</type>
+            <sys_id>169f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>status</element>
+            <position>16</position>
+            <type>element</type>
+            <sys_id>569f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>569f710d0f45df50a5226dd530d1b2cb</sys_ui_section>
+            <element>billing_currency</element>
+            <position>17</position>
+            <type>element</type>
+            <sys_id>969f710d0f45df50a5226dd530d1b2cc</sys_id>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <sys_id>569f710d0f45df50a5226dd530d1b2cb</sys_id>
+            <name>x_2326424_legal_0_counsel_fee</name>
+            <caption>Instruction Fee</caption>
+            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_update_name>sys_ui_section_569f710d0f45df50a5226dd530d1b2cb</sys_update_name>
+            <view>Default view</view>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

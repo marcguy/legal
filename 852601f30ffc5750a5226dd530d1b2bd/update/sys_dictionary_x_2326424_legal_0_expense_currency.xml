@@ -5,10 +5,10 @@
         <attributes />
         <audit>false</audit>
         <calculation />
-        <choice />
+        <choice>1</choice>
         <choice_field />
         <choice_table />
-        <column_label>Currency</column_label>
+        <column_label>currency</column_label>
         <comments />
         <create_roles />
         <default_value>gbp</default_value>

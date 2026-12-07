@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_bar_juris" label="Barrister Qualification" type="collection" db_object_id="5d3be5050fc1df50a5226dd530d1b2e5">
+        <element name="barrister" type="reference" label="Barrister" mandatory="true" reference="x_2326424_legal_0_barrister" />
+        <element name="jurisdiction" type="reference" label="Jurisdiction" mandatory="true" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="registration_reference" type="string" label="Verification / Registration Reference" max_length="4000" />
+        <element name="valid_until" type="glide_date" label="Verified Until (optional)" />
+        <element name="verified_by" type="reference" label="Verified By" read_only="true" reference="sys_user" />
+        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" reference="sys_user" />
+        <element name="qualification_key" type="string" label="Unique Qualification Key" max_length="255" read_only="true" unique="true" />
+        <element name="verification_status" type="choice" label="verification status" default="to_review">
+            <choice>
+                <element label="To Review" value="to_review" sequence="10" inactive_on_update="false" />
+                <element label="Verified" value="verified" sequence="20" inactive_on_update="false" />
+                <element label="Expired" value="expired" sequence="30" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Counsel Fee Agreement" section_id="593b29050fc1df50a5226dd530d1b20d" sys_domain="global" table="x_2326424_legal_0_bar_rate" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>name</element>
+            <position>1</position>
+            <type>element</type>
+            <sys_id>993b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>barrister</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>d93b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>legal_case</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>1d3b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>client</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>5d3b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>jurisdiction</element>
+            <position>5</position>
+            <type>element</type>
+            <sys_id>9d3b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>specialism</element>
+            <position>6</position>
+            <type>element</type>
+            <sys_id>dd3b29050fc1df50a5226dd530d1b20d</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>rate</element>
+            <position>7</position>
+            <type>element</type>
+            <sys_id>113b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>minimum_quantity</element>
+            <position>8</position>
+            <type>element</type>
+            <sys_id>513b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>valid_from</element>
+            <position>9</position>
+            <type>element</type>
+            <sys_id>913b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>valid_until</element>
+            <position>10</position>
+            <type>element</type>
+            <sys_id>d13b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>terms</element>
+            <position>11</position>
+            <type>element</type>
+            <sys_id>153b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>travel_terms</element>
+            <position>12</position>
+            <type>element</type>
+            <sys_id>553b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>cancellation_terms</element>
+            <position>13</position>
+            <type>element</type>
+            <sys_id>953b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>active</element>
+            <position>14</position>
+            <type>element</type>
+            <sys_id>d53b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>fee_type</element>
+            <position>15</position>
+            <type>element</type>
+            <sys_id>193b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>593b29050fc1df50a5226dd530d1b20d</sys_ui_section>
+            <element>billing_currency</element>
+            <position>16</position>
+            <type>element</type>
+            <sys_id>593b29050fc1df50a5226dd530d1b20e</sys_id>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <sys_id>593b29050fc1df50a5226dd530d1b20d</sys_id>
+            <name>x_2326424_legal_0_bar_rate</name>
+            <caption>Counsel Fee Agreement</caption>
+            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_update_name>sys_ui_section_593b29050fc1df50a5226dd530d1b20d</sys_update_name>
+            <view>Default view</view>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

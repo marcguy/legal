@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_barrister" label="Barrister Roster" type="collection" db_object_id="993be5050fc1df50a5226dd530d1b2e5">
+        <element name="name" type="string" label="Barrister Name" mandatory="true" max_length="255" display="true" />
+        <element name="chambers" type="reference" label="Chambers" reference="x_2326424_legal_0_chambers" />
+        <element name="email" type="email" label="Professional Email" />
+        <element name="phone" type="string" label="Professional Phone" max_length="255" />
+        <element name="linked_user" type="reference" label="Optional ServiceNow User" reference="sys_user" />
+        <element name="professional_ref" type="string" label="Professional Registration Reference" max_length="255" />
+        <element name="languages" type="string" label="Language Codes (e.g. en,fr,de)" max_length="255" />
+        <element name="profile_notes" type="string" label="Professional Experience" max_length="4000" />
+        <element name="active" type="boolean" label="Active on Roster" default="true" />
+    </element>
+</database>

@@ -35,3 +35,5 @@ Never commit credentials, tokens, client files or live case data. This repositor
 ## Practice features
 
 See [features/README.md](features/README.md) for the new workflows, deployment checks, existing-record considerations and validation commands. Run `python3 features/build_release.py` after changing feature source to render native XML with stable instance-generated identities.
+
+For the UK/EMEA employment-law barrister roster, skills, fee agreements, instructions and bookings, see [features/COUNSEL.md](features/COUNSEL.md).

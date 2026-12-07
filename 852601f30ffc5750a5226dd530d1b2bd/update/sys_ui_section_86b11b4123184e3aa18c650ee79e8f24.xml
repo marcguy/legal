@@ -74,5 +74,12 @@
             <type>element</type>
             <sys_id>dd3be5050fc1df50a5226dd530d1b2dd</sys_id>
         </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>86b11b4123184e3aa18c650ee79e8f24</sys_ui_section>
+            <element>counsel_fee</element>
+            <position>6</position>
+            <type>element</type>
+            <sys_id>913b29050fc1df50a5226dd530d1b20a</sys_id>
+        </sys_ui_element>
     </sys_ui_section>
 </record_update>

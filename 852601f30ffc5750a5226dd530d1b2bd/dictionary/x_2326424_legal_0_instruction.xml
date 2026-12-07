@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_instruction" label="Counsel Instruction" type="collection" db_object_id="113be5050fc1df50a5226dd530d1b2e6">
+        <element name="title" type="string" label="Instruction Title" mandatory="true" max_length="255" display="true" />
+        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
+        <element name="barrister" type="reference" label="Proposed Barrister" reference="x_2326424_legal_0_barrister" />
+        <element name="hearing" type="reference" label="Hearing (optional)" reference="x_2326424_legal_0_hearing" />
+        <element name="specialism" type="reference" label="Primary Specialism" reference="x_2326424_legal_0_specialism" />
+        <element name="language_required" type="string" label="Required Language Code" max_length="255" />
+        <element name="requested_start" type="glide_date_time" label="Instruction Start" />
+        <element name="requested_end" type="glide_date_time" label="Instruction End" />
+        <element name="jurisdiction" type="reference" label="Matter Jurisdiction" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="brief_document" type="reference" label="Instruction Pack Document" reference="x_2326424_legal_0_document" />
+        <element name="details" type="string" label="Instructions / Scope of Work" max_length="4000" />
+        <element name="conflict_reference" type="string" label="Counsel Conflict Clearance Reference" max_length="4000" />
+        <element name="response_reference" type="string" label="Acceptance / Decline Reference" max_length="4000" />
+        <element name="decision_notes" type="string" label="Decline / Cancellation Reason" max_length="4000" />
+        <element name="decision_by" type="reference" label="Decision Recorded By" read_only="true" reference="sys_user" />
+        <element name="decision_on" type="glide_date_time" label="Decision Recorded On" read_only="true" reference="sys_user" />
+        <element name="replaces" type="reference" label="Replaces Instruction" reference="x_2326424_legal_0_instruction" />
+        <element name="instruction_type" type="choice" label="instruction type" default="representation">
+            <choice>
+                <element label="Advisory" value="advisory" sequence="10" inactive_on_update="false" />
+                <element label="Drafting" value="drafting" sequence="20" inactive_on_update="false" />
+                <element label="Representation" value="representation" sequence="30" inactive_on_update="false" />
+                <element label="Appeal" value="appeal" sequence="40" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="status" type="choice" label="status" default="draft">
+            <choice>
+                <element label="Draft" value="draft" sequence="10" inactive_on_update="false" />
+                <element label="Requested" value="requested" sequence="20" inactive_on_update="false" />
+                <element label="Accepted" value="accepted" sequence="30" inactive_on_update="false" />
+                <element label="Declined" value="declined" sequence="40" inactive_on_update="false" />
+                <element label="Cancelled" value="cancelled" sequence="50" inactive_on_update="false" />
+                <element label="Completed" value="completed" sequence="60" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="conflict_status" type="choice" label="conflict status" default="not_checked">
+            <choice>
+                <element label="Not Checked" value="not_checked" sequence="10" inactive_on_update="false" />
+                <element label="Requested" value="requested" sequence="20" inactive_on_update="false" />
+                <element label="Cleared" value="cleared" sequence="30" inactive_on_update="false" />
+                <element label="Declined" value="declined" sequence="40" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

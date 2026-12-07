@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_jurisdiction" label="Jurisdiction and Forum" type="collection" db_object_id="9d3be5050fc1df50a5226dd530d1b2e5">
+        <element name="name" type="string" label="Jurisdiction / Forum" mandatory="true" max_length="255" display="true" />
+        <element name="country_code" type="string" label="Country Code (ISO 2 letters)" mandatory="true" max_length="2" />
+        <element name="forum" type="string" label="Tribunal / Court / Forum" mandatory="true" max_length="255" />
+        <element name="time_zone" type="string" label="Venue Time Zone (IANA)" mandatory="true" max_length="255" />
+        <element name="currency" type="string" label="Usual Currency (lowercase ISO code)" mandatory="true" max_length="3" />
+        <element name="notes" type="string" label="Practice Notes" max_length="4000" />
+        <element name="active" type="boolean" label="Active" default="true" />
+    </element>
+</database>

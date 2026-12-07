@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_counsel_book" element="barrister">
+        <name>x_2326424_legal_0_counsel_book</name>
+        <element>barrister</element>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Barrister</column_label>
+        <internal_type>reference</internal_type>
+        <active>true</active>
+        <read_only>true</read_only>
+        <reference>x_2326424_legal_0_barrister</reference>
+        <sys_id>d93be5050fc1df50a5226dd530d1b2ed</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_counsel_book_barrister</sys_update_name>
+    </sys_dictionary>
+</record_update>

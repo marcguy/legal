@@ -583,5 +583,48 @@
     "sys_package",
     "sys_created_by",
     "sys_update_name"
+  ],
+  "sys_ui_related_list": [
+    "name",
+    "filter",
+    "view",
+    "order_by",
+    "view_name",
+    "sys_domain_path",
+    "calculated_name",
+    "related_list",
+    "sys_user",
+    "sys_id",
+    "position",
+    "sys_domain"
+  ],
+  "sys_ui_related_list_entry": [
+    "filter",
+    "sys_mod_count",
+    "related_list",
+    "sys_created_by",
+    "list_id",
+    "sys_updated_by",
+    "sys_class_name",
+    "order_by",
+    "sys_created_on",
+    "position",
+    "sys_updated_on",
+    "sys_id",
+    "group_by_field"
+  ],
+  "sys_relationship": [
+    "advanced",
+    "query_from",
+    "simple_reference",
+    "related_list",
+    "apply_to",
+    "name",
+    "insert_callback",
+    "basic_query_from",
+    "sys_id",
+    "reference_field",
+    "basic_apply_to",
+    "query_with"
   ]
 }

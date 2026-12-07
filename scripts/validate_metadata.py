@@ -31,6 +31,15 @@ def main():
                 record = section.find('sys_ui_section')
                 if record is None or record.findtext('sys_id') != section.get('section_id'):
                     failures.append(f'{path.relative_to(ROOT)}: missing or mismatched form section record')
+            related = root.find('sys_ui_related_list')
+            if related is not None and related.get('table'):
+                record = related.find('sys_ui_related_list')
+                if record is None or not record.findtext('sys_id') or record.findtext('name') != related.get('table'):
+                    failures.append(f'{path.relative_to(ROOT)}: missing or mismatched related-list configuration')
+                else:
+                    for entry in related.findall('sys_ui_related_list_entry'):
+                        if entry.findtext('list_id') != record.findtext('sys_id'):
+                            failures.append(f'{path.relative_to(ROOT)}: related-list entry points at another configuration')
         except (ET.ParseError, OSError) as exc:
             failures.append(f"{path.relative_to(ROOT)}: {exc}")
     identity = app / f"sys_app_{EXPECTED_ID}.xml"

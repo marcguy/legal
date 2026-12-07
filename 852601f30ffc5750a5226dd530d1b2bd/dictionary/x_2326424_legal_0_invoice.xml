@@ -49,10 +49,24 @@
         <element name="billing_currency" type="choice" label="billing currency" default="gbp">
             <choice>
                 <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
+                <element label="Eur" value="eur" sequence="20" inactive_on_update="false" />
+                <element label="Usd" value="usd" sequence="30" inactive_on_update="false" />
+                <element label="Chf" value="chf" sequence="40" inactive_on_update="false" />
+                <element label="Aed" value="aed" sequence="50" inactive_on_update="false" />
+                <element label="Sar" value="sar" sequence="60" inactive_on_update="false" />
+                <element label="Qar" value="qar" sequence="70" inactive_on_update="false" />
+                <element label="Zar" value="zar" sequence="80" inactive_on_update="false" />
+                <element label="Sek" value="sek" sequence="90" inactive_on_update="false" />
+                <element label="Nok" value="nok" sequence="100" inactive_on_update="false" />
+                <element label="Dkk" value="dkk" sequence="110" inactive_on_update="false" />
+                <element label="Pln" value="pln" sequence="120" inactive_on_update="false" />
+                <element label="Czk" value="czk" sequence="130" inactive_on_update="false" />
+                <element label="Huf" value="huf" sequence="140" inactive_on_update="false" />
+                <element label="Ron" value="ron" sequence="150" inactive_on_update="false" />
+                <element label="Try" value="try" sequence="160" inactive_on_update="false" />
+                <element label="Ils" value="ils" sequence="170" inactive_on_update="false" />
+                <element label="Aud" value="aud" sequence="180" inactive_on_update="false" />
+                <element label="Cad" value="cad" sequence="190" inactive_on_update="false" />
             </choice>
         </element>
         <element name="generation_error" type="string" label="Generation / Reconciliation Error" max_length="4000" read_only="true" />
