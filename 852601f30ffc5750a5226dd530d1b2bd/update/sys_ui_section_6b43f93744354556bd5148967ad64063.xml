@@ -4,13 +4,13 @@
             <element>.begin_split</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>adf117f723824c1fa8cf76cfa237cdd1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>number</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>2de6e335f58e439088f5cc4fbf1fff85</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>hearing_title</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>54f94ad8866948e8a90589d4a2142091</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>legal_case</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>9534978160214547b2a9c9578ff29b10</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>hearing_type</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>00bcd1705a304bd89b1377d1b21850b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>.split</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>68f995a311ed4de2942a9738d9984091</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>hearing_date</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>007a99caae124f9eadc90350b4e474dd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>status</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>38d6d4d9d98f470e812baab4d59a30e8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>location</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>0be46b1c59c0491d8ecdf360ccaed800</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,13 +130,13 @@
             <element>judge</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>04972bc5f5c245fa937acbc07fa279d3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -144,13 +144,13 @@
             <element>.end_split</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>e3aa6f8fdd66428ab5175c3c85fb3340</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -158,13 +158,13 @@
             <element>duration_hours</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:12</sys_created_on>
             <sys_id>f6773a1dd3aa4ea3baa77fd7e67d9d64</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Hearing Details" display_value="Hearing Details" name="x_2326424_legal_0_hearing" sys_domain="global" view="Default view">6b43f93744354556bd5148967ad64063</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:12</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -182,9 +182,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_hearing</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_6b43f93744354556bd5148967ad64063</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:04</sys_updated_on>

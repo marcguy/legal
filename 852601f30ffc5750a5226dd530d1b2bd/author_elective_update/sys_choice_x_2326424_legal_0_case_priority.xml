@@ -6,11 +6,12 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:04:51</sys_created_on>
+            <sys_id>2d8bb94fa7704122a670b06024fac6d4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>priority</sys_name>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_choice_x_2326424_legal_0_case_priority</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:04:51</sys_updated_on>
@@ -29,6 +30,7 @@
             <sys_created_on>2026-12-03 13:43:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>4ba0b1010f05df50a5226dd530d1b253</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:21</sys_updated_on>
@@ -48,6 +50,7 @@
             <sys_created_on>2026-12-03 13:43:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>c7a0b1010f05df50a5226dd530d1b261</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:21</sys_updated_on>
@@ -67,6 +70,7 @@
             <sys_created_on>2026-12-03 13:43:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>8fa0b1010f05df50a5226dd530d1b262</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:21</sys_updated_on>
@@ -86,6 +90,7 @@
             <sys_created_on>2026-12-03 13:43:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>47a0b1010f05df50a5226dd530d1b264</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:21</sys_updated_on>

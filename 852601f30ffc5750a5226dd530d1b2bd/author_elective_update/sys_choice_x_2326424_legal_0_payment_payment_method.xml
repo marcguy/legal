@@ -1,67 +1,120 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_payment</name>
-        <element>payment_method</element>
-        <value>bank_transfer</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Bank Transfer</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>1d3be5050fc1df50a5226dd530d1b2c8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_payment</name>
-        <element>payment_method</element>
-        <value>cash</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Cash</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>5d3be5050fc1df50a5226dd530d1b2c8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_payment</name>
-        <element>payment_method</element>
-        <value>check</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Check</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>9d3be5050fc1df50a5226dd530d1b2c8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_payment</name>
-        <element>payment_method</element>
-        <value>credit_card</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Credit Card</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>dd3be5050fc1df50a5226dd530d1b2c8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_payment</name>
-        <element>payment_method</element>
-        <value>other</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Other</label>
-        <sequence>50</sequence>
-        <inactive>false</inactive>
-        <sys_id>113be5050fc1df50a5226dd530d1b2c9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="payment_method" table="x_2326424_legal_0_payment" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>payment_method</element>
+            <name>x_2326424_legal_0_payment</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_id>f080fd4d0fc1df50a5226dd530d1b2b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>payment_method</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_payment_payment_method</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>payment_method</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Bank Transfer</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_payment</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3880fd4d0fc1df50a5226dd530d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+            <value>bank_transfer</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>payment_method</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cash</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_payment</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7880fd4d0fc1df50a5226dd530d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+            <value>cash</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>payment_method</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Check</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_payment</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b880fd4d0fc1df50a5226dd530d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+            <value>check</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>payment_method</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Credit Card</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_payment</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f880fd4d0fc1df50a5226dd530d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+            <value>credit_card</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>payment_method</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_payment</name>
+            <sequence>50</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3c80fd4d0fc1df50a5226dd530d1b2b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:45</sys_updated_on>
+            <value>other</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

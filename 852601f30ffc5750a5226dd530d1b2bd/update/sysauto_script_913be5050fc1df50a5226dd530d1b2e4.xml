@@ -1,14 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
     <sysauto_script action="INSERT_OR_UPDATE">
-        <name>Legal: Hearing and deadline reminders</name>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <active>true</active>
-        <run_type>daily</run_type>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Legal: Hearing and deadline reminders</name>
+        <offset/>
+        <offset_type/>
+        <repeat_every/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth/>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start/>
         <run_time>1970-01-01 08:00:00</run_time>
-        <script>new LegalPractice().remind();</script>
-        <sys_id>913be5050fc1df50a5226dd530d1b2e4</sys_id>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[new LegalPractice().remind();]]></script>
         <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 13:12:24</sys_created_on>
+        <sys_id>913be5050fc1df50a5226dd530d1b2e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Legal: Hearing and deadline reminders</sys_name>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sysauto_script_913be5050fc1df50a5226dd530d1b2e4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 13:12:24</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
     </sysauto_script>
 </record_update>
