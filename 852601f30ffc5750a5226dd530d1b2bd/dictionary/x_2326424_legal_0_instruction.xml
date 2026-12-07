@@ -9,14 +9,14 @@
         <element name="requested_start" type="glide_date_time" label="Instruction Start" />
         <element name="requested_end" type="glide_date_time" label="Instruction End" />
         <element name="jurisdiction" type="reference" label="Matter Jurisdiction" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
-        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" reference="x_2326424_legal_0_jurisdiction" />
+        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" />
         <element name="brief_document" type="reference" label="Instruction Pack Document" reference="x_2326424_legal_0_document" />
         <element name="details" type="string" label="Instructions / Scope of Work" max_length="4000" />
         <element name="conflict_reference" type="string" label="Counsel Conflict Clearance Reference" max_length="4000" />
         <element name="response_reference" type="string" label="Acceptance / Decline Reference" max_length="4000" />
         <element name="decision_notes" type="string" label="Decline / Cancellation Reason" max_length="4000" />
         <element name="decision_by" type="reference" label="Decision Recorded By" read_only="true" reference="sys_user" />
-        <element name="decision_on" type="glide_date_time" label="Decision Recorded On" read_only="true" reference="sys_user" />
+        <element name="decision_on" type="glide_date_time" label="Decision Recorded On" read_only="true" />
         <element name="replaces" type="reference" label="Replaces Instruction" reference="x_2326424_legal_0_instruction" />
         <element name="instruction_type" type="choice" label="instruction type" default="representation">
             <choice>

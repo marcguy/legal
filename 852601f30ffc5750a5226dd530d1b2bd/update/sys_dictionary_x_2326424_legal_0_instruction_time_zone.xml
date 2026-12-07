@@ -8,7 +8,7 @@
         <internal_type>string</internal_type>
         <active>true</active>
         <read_only>true</read_only>
-        <reference>x_2326424_legal_0_jurisdiction</reference>
+        <reference />
         <max_length>255</max_length>
         <sys_id>dd3be5050fc1df50a5226dd530d1b2eb</sys_id>
         <sys_class_name>sys_dictionary</sys_class_name>

@@ -4,9 +4,9 @@
         <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
         <element name="barrister" type="reference" label="Barrister" read_only="true" reference="x_2326424_legal_0_barrister" />
         <element name="hearing" type="reference" label="Hearing" read_only="true" reference="x_2326424_legal_0_hearing" />
-        <element name="starts_at" type="glide_date_time" label="Booking Start" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="ends_at" type="glide_date_time" label="Booking End" mandatory="true" reference="x_2326424_legal_0_instruction" />
-        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" reference="x_2326424_legal_0_hearing" />
+        <element name="starts_at" type="glide_date_time" label="Booking Start" mandatory="true" />
+        <element name="ends_at" type="glide_date_time" label="Booking End" mandatory="true" />
+        <element name="time_zone" type="string" label="Venue Time Zone" max_length="255" read_only="true" />
         <element name="notes" type="string" label="Booking / Cancellation Notes" max_length="4000" />
         <element name="booking_key" type="string" label="Unique Booking Key" max_length="255" read_only="true" unique="true" />
         <element name="status" type="choice" label="status" default="provisional">

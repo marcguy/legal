@@ -34,7 +34,7 @@ def build():
             if node.tag=='sys_ui_form_sections':
                 for e in node:records.setdefault(e.tag,[]).append(values(e))
                 continue
-            if node.tag=='sys_ui_related_list' and node.get('table'):
+            if node.tag in ['sys_ui_related_list','sys_ui_related'] and node.get('table'):
                 for e in node:records.setdefault(e.tag,[]).append(values(e))
                 continue
             data=values(node)
@@ -95,12 +95,12 @@ def build():
             save(META/'update'/f'sys_ui_form_sections_{form_id}.xml',root)
     # Related-list configurations are grouped exports, like form sections.
     for sid,config in touched.get('sys_ui_related_list',{}).items():
-        root=ET.Element('record_update');group=ET.SubElement(root,'sys_ui_related_list',{'table':config['name'],'sys_domain':'global','view':'','version':'3'})
+        root=ET.Element('record_update');group=ET.SubElement(root,'sys_ui_related',{'table':config['name'],'sys_domain':'global','view':'','version':'2'})
         for entry in all_records.get('sys_ui_related_list_entry',[]):
             if entry.get('list_id')==sid:
                 node=ET.SubElement(group,'sys_ui_related_list_entry',{'action':'INSERT_OR_UPDATE'});set_values(node,entry)
-        node=ET.SubElement(group,'sys_ui_related_list',{'action':'INSERT_OR_UPDATE'});set_values(node,config)
-        save(META/'update'/f'sys_ui_related_list_{config["name"]}_null.xml',root)
+        node=ET.SubElement(group,'sys_ui_related_list',{'action':'INSERT_OR_UPDATE'});set_values(node,{**config,'sys_class_name':'sys_ui_related_list','sys_scope':APP,'sys_package':APP,'sys_domain_path':'/','sys_update_name':'sys_ui_related_'+config['name']+'_null'})
+        save(META/'update'/f'sys_ui_related_{config["name"]}_null.xml',root)
     dbos={r['name']:r for r in all_records['sys_db_object']};columns={}
     for r in all_records['sys_dictionary']:
         if r.get('name','').startswith(SCOPE+'_'):columns.setdefault(r['name'],[]).append(r)
@@ -114,6 +114,7 @@ def build():
             if e is None:e=ET.SubElement(collection,'element',{'name':field})
             for source,target in [('internal_type','type'),('column_label','label'),('mandatory','mandatory'),('max_length','max_length'),('read_only','read_only'),('reference','reference'),('default_value','default'),('display','display'),('unique','unique'),('attributes','attributes')]:
                 if r.get(source):e.set(target,r[source])
+                elif source=='reference':e.attrib.pop(target,None)
             choices=[c for c in all_records.get('sys_choice',[]) if c.get('name')==name and c.get('element')==field and c.get('language')=='en']
             if choices:
                 old=e.find('choice')

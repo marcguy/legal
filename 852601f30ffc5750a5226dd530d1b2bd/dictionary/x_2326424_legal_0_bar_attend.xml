@@ -6,7 +6,7 @@
         <element name="attended" type="boolean" label="Attended" />
         <element name="check_in" type="glide_date_time" label="Actual Arrival" />
         <element name="check_out" type="glide_date_time" label="Actual Departure" />
-        <element name="actual_hours" type="decimal" label="Actual Attendance Hours" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="actual_hours" type="decimal" label="Actual Attendance Hours" max_length="20" read_only="true" attributes="scale=2" />
         <element name="absence_reason" type="string" label="Absence Reason" max_length="4000" />
         <element name="notes" type="string" label="Attendance Notes" max_length="4000" />
     </element>

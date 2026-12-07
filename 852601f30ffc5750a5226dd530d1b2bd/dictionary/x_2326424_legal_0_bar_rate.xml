@@ -6,9 +6,9 @@
         <element name="client" type="reference" label="Client Override (optional)" reference="x_2326424_legal_0_client" />
         <element name="jurisdiction" type="reference" label="Jurisdiction (optional)" reference="x_2326424_legal_0_jurisdiction" />
         <element name="specialism" type="reference" label="Specialism (optional)" reference="x_2326424_legal_0_specialism" />
-        <element name="rate" type="decimal" label="Counsel Cost per Unit" mandatory="true" max_length="20" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="rate" type="decimal" label="Counsel Cost per Unit" mandatory="true" max_length="20" attributes="scale=2" />
         <element name="minimum_quantity" type="decimal" label="Minimum Billable Units" max_length="20" default="0" attributes="scale=2" />
-        <element name="valid_from" type="glide_date" label="Valid From" mandatory="true" reference="x_2326424_legal_0_barrister" />
+        <element name="valid_from" type="glide_date" label="Valid From" mandatory="true" />
         <element name="valid_until" type="glide_date" label="Valid Until" />
         <element name="terms" type="string" label="Agreed Terms / Tax Treatment" max_length="4000" />
         <element name="travel_terms" type="string" label="Travel Terms" max_length="4000" />

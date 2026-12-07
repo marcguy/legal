@@ -5,7 +5,7 @@
         <element name="registration_reference" type="string" label="Verification / Registration Reference" max_length="4000" />
         <element name="valid_until" type="glide_date" label="Verified Until (optional)" />
         <element name="verified_by" type="reference" label="Verified By" read_only="true" reference="sys_user" />
-        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" reference="sys_user" />
+        <element name="verified_on" type="glide_date_time" label="Verified On" read_only="true" />
         <element name="qualification_key" type="string" label="Unique Qualification Key" max_length="255" read_only="true" unique="true" />
         <element name="verification_status" type="choice" label="verification status" default="to_review">
             <choice>

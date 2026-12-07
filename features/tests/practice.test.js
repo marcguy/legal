@@ -116,6 +116,7 @@ test('installer is repeatable and confines records to Legal scope',()=>{
     for(const [t,rows]of Object.entries(db)){if(t==='sys_scope')continue;for(const r of rows)assert.equal(r.sys_scope,'852601f30ffc5750a5226dd530d1b2bd');}
     assert.equal((db.sys_user_has_role||[]).length,0);
     for(const r of db.sys_db_object)assert.ok(r.name.length<=30);
+    for(const r of db.sys_dictionary)if(!['reference','glide_list'].includes(r.internal_type))assert.ok(!r.reference, r.name+'.'+r.element+' must not inherit a reference target');
 });
 
 function counselMatter(){

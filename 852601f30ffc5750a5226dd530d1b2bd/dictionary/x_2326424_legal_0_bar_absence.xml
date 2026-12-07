@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element name="x_2326424_legal_0_bar_absence" label="Counsel Unavailability" type="collection" db_object_id="d13be5050fc1df50a5226dd530d1b2e6">
         <element name="barrister" type="reference" label="Barrister" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="starts_at" type="glide_date_time" label="Unavailable From" mandatory="true" reference="x_2326424_legal_0_barrister" />
-        <element name="ends_at" type="glide_date_time" label="Unavailable Until" mandatory="true" reference="x_2326424_legal_0_barrister" />
+        <element name="starts_at" type="glide_date_time" label="Unavailable From" mandatory="true" />
+        <element name="ends_at" type="glide_date_time" label="Unavailable Until" mandatory="true" />
         <element name="reason" type="string" label="Availability Note" max_length="255" />
         <element name="active" type="boolean" label="Active" default="true" />
     </element>

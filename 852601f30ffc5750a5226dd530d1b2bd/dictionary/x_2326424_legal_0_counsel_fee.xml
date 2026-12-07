@@ -3,17 +3,17 @@
         <element name="instruction" type="reference" label="Counsel Instruction" mandatory="true" reference="x_2326424_legal_0_instruction" />
         <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
         <element name="description" type="string" label="Fee Description" mandatory="true" max_length="255" display="true" />
-        <element name="quantity" type="decimal" label="Quantity (hours / days / items)" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
+        <element name="quantity" type="decimal" label="Quantity (hours / days / items)" mandatory="true" max_length="20" attributes="scale=2" />
         <element name="cost_rate" type="decimal" label="Barrister Cost per Unit" max_length="20" attributes="scale=2" />
-        <element name="client_rate" type="decimal" label="Client Charge per Unit" mandatory="true" max_length="20" reference="x_2326424_legal_0_instruction" attributes="scale=2" />
-        <element name="cost_total" type="decimal" label="Total Barrister Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
-        <element name="client_total" type="decimal" label="Total Client Charge" max_length="20" read_only="true" reference="x_2326424_legal_0_case" attributes="scale=2" />
+        <element name="client_rate" type="decimal" label="Client Charge per Unit" mandatory="true" max_length="20" attributes="scale=2" />
+        <element name="cost_total" type="decimal" label="Total Barrister Cost" max_length="20" read_only="true" attributes="scale=2" />
+        <element name="client_total" type="decimal" label="Total Client Charge" max_length="20" read_only="true" attributes="scale=2" />
         <element name="rate_agreement" type="reference" label="Rate Agreement Snapshot Source" read_only="true" reference="x_2326424_legal_0_bar_rate" />
         <element name="terms_snapshot" type="string" label="Agreed Rate Terms Snapshot" max_length="4000" read_only="true" />
         <element name="override_reason" type="string" label="Negotiated Rate Override Reason" max_length="4000" />
         <element name="agreement_reference" type="string" label="Fee Acceptance Reference" max_length="4000" />
         <element name="agreed_by" type="reference" label="Agreed By" read_only="true" reference="sys_user" />
-        <element name="agreed_on" type="glide_date_time" label="Agreed On" read_only="true" reference="sys_user" />
+        <element name="agreed_on" type="glide_date_time" label="Agreed On" read_only="true" />
         <element name="fee_type" type="choice" label="fee type" default="hourly">
             <choice>
                 <element label="Hourly" value="hourly" sequence="10" inactive_on_update="false" />

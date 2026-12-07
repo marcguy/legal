@@ -8,7 +8,7 @@
         <internal_type>decimal</internal_type>
         <active>true</active>
         <mandatory>true</mandatory>
-        <reference>x_2326424_legal_0_instruction</reference>
+        <reference />
         <max_length>20</max_length>
         <attributes>scale=2</attributes>
         <sys_id>1d3be5050fc1df50a5226dd530d1b2ee</sys_id>

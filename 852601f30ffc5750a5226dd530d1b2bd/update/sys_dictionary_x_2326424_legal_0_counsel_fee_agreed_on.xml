@@ -8,7 +8,7 @@
         <internal_type>glide_date_time</internal_type>
         <active>true</active>
         <read_only>true</read_only>
-        <reference>sys_user</reference>
+        <reference />
         <sys_id>153be5050fc1df50a5226dd530d1b2ef</sys_id>
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_update_name>sys_dictionary_x_2326424_legal_0_counsel_fee_agreed_on</sys_update_name>

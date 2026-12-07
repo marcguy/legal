@@ -40,7 +40,9 @@
     }
     function fields(t, specs) {
         specs.forEach(function(s) {
-            var extra = s[4] || {};
+            var extra = {};
+            Object.keys(s[4] || {}).forEach(function(k) { extra[k] = s[4][k]; });
+            extra.reference = '';
             if (s[3]) extra.reference = s[3].indexOf('sys_') === 0 ? s[3] : P+s[3];
             field(t,s[0],s[1],s[2],extra);
         });

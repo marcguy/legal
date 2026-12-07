@@ -112,9 +112,9 @@
         <element name="conciliation_start" type="glide_date" label="Conciliation Start" />
         <element name="conciliation_end" type="glide_date" label="Conciliation End" />
         <element name="remedy_sought" type="string" label="Remedy / Outcome Sought" max_length="4000" />
-        <element name="counsel_estimate" type="decimal" label="Estimated Counsel Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
-        <element name="counsel_committed" type="decimal" label="Agreed Counsel Cost" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
-        <element name="counsel_client_fees" type="decimal" label="Agreed Counsel Client Charges" max_length="20" read_only="true" reference="x_2326424_legal_0_barrister" attributes="scale=2" />
+        <element name="counsel_estimate" type="decimal" label="Estimated Counsel Cost" max_length="20" read_only="true" attributes="scale=2" />
+        <element name="counsel_committed" type="decimal" label="Agreed Counsel Cost" max_length="20" read_only="true" attributes="scale=2" />
+        <element name="counsel_client_fees" type="decimal" label="Agreed Counsel Client Charges" max_length="20" read_only="true" attributes="scale=2" />
         <element name="claim_types" type="glide_list" label="Employment Claim Types" reference="x_2326424_legal_0_specialism" />
     </element>
 </database>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_ui_related_list table="x_2326424_legal_0_barrister" sys_domain="global" view="" version="3">
+    <sys_ui_related table="x_2326424_legal_0_barrister" sys_domain="global" view="" version="2">
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
-            <list_id>913b29050fc1df50a5226dd530d1b208</list_id>
+            <list_id>d8faa20d0f89df50a5226dd530d1b212</list_id>
             <related_list>x_2326424_legal_0_bar_juris.barrister</related_list>
             <position>2</position>
             <sys_id>153b29050fc1df50a5226dd530d1b208</sys_id>
@@ -9,7 +9,7 @@
             <sys_update_name>sys_ui_related_list_entry_153b29050fc1df50a5226dd530d1b208</sys_update_name>
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
-            <list_id>913b29050fc1df50a5226dd530d1b208</list_id>
+            <list_id>d8faa20d0f89df50a5226dd530d1b212</list_id>
             <related_list>x_2326424_legal_0_bar_rate.barrister</related_list>
             <position>3</position>
             <sys_id>553b29050fc1df50a5226dd530d1b208</sys_id>
@@ -17,7 +17,7 @@
             <sys_update_name>sys_ui_related_list_entry_553b29050fc1df50a5226dd530d1b208</sys_update_name>
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
-            <list_id>913b29050fc1df50a5226dd530d1b208</list_id>
+            <list_id>d8faa20d0f89df50a5226dd530d1b212</list_id>
             <related_list>x_2326424_legal_0_bar_absence.barrister</related_list>
             <position>4</position>
             <sys_id>953b29050fc1df50a5226dd530d1b208</sys_id>
@@ -25,15 +25,15 @@
             <sys_update_name>sys_ui_related_list_entry_953b29050fc1df50a5226dd530d1b208</sys_update_name>
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
-            <list_id>913b29050fc1df50a5226dd530d1b208</list_id>
+            <list_id>d8faa20d0f89df50a5226dd530d1b212</list_id>
             <related_list>x_2326424_legal_0_bar_skill.barrister</related_list>
             <position>1</position>
-            <sys_id>d13b29050fc1df50a5226dd530d1b208</sys_id>
+            <sys_id>94faa20d0f89df50a5226dd530d1b214</sys_id>
             <sys_class_name>sys_ui_related_list_entry</sys_class_name>
-            <sys_update_name>sys_ui_related_list_entry_d13b29050fc1df50a5226dd530d1b208</sys_update_name>
+            <sys_update_name>sys_ui_related_list_entry_94faa20d0f89df50a5226dd530d1b214</sys_update_name>
         </sys_ui_related_list_entry>
         <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
-            <list_id>913b29050fc1df50a5226dd530d1b208</list_id>
+            <list_id>d8faa20d0f89df50a5226dd530d1b212</list_id>
             <related_list>x_2326424_legal_0_counsel_book.barrister</related_list>
             <position>5</position>
             <sys_id>d53b29050fc1df50a5226dd530d1b208</sys_id>
@@ -44,9 +44,12 @@
             <name>x_2326424_legal_0_barrister</name>
             <view>Default view</view>
             <sys_domain>global</sys_domain>
-            <sys_id>913b29050fc1df50a5226dd530d1b208</sys_id>
+            <sys_id>d8faa20d0f89df50a5226dd530d1b212</sys_id>
             <sys_class_name>sys_ui_related_list</sys_class_name>
-            <sys_update_name>sys_ui_related_list_913b29050fc1df50a5226dd530d1b208</sys_update_name>
+            <sys_update_name>sys_ui_related_x_2326424_legal_0_barrister_null</sys_update_name>
+            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_domain_path>/</sys_domain_path>
         </sys_ui_related_list>
-    </sys_ui_related_list>
+    </sys_ui_related>
 </record_update>
