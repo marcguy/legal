@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
     <sys_app_module action="INSERT_OR_UPDATE">
         <active>true</active>
-        <application display_value="Legal Case Management">edd445ea4a1747efae9951349ee659fe</application>
+        <application display_value="Legal">edd445ea4a1747efae9951349ee659fe</application>
         <assessment/>
         <device_type/>
         <filter/>
@@ -11,12 +11,12 @@
         <karuna_route/>
         <link_type>DIRECT</link_type>
         <map_page/>
-        <mobile_title/>
+        <mobile_title>Management Dashboard</mobile_title>
         <mobile_view_name>Mobile</mobile_view_name>
-        <name>$pa_dashboard.do</name>
+        <name/>
         <order>51</order>
         <override_menu_roles>false</override_menu_roles>
-        <query/>
+        <query>now/platform-analytics-workspace/dashboards/params/edit/false/sys-id/203d1edacafd4880bb39708e02ea6a50</query>
         <report/>
         <require_confirmation>true</require_confirmation>
         <roles>x_2326424_legal_0.legal_admin</roles>
@@ -28,15 +28,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>0a5f1951c9674e5eb444fbdc238c1ad5</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Management Dashboard</sys_name>
         <sys_overrides/>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_app_module_0a5f1951c9674e5eb444fbdc238c1ad5</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-03 13:43:20</sys_updated_on>
+        <sys_updated_on>2026-12-07 11:44:31</sys_updated_on>
         <timeline_page/>
         <title>Management Dashboard</title>
         <uncancelable>false</uncancelable>
