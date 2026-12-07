@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e47c5620bb2a4419af74801c165c9032" label="Legal Client" name="x_2326424_legal_0_client" text_index="true" type="collection">
+    <element db_object_id="e47c5620bb2a4419af74801c165c9032" label="Legal Client" name="x_2326424_legal_0_client" text_index="true" type="collection">
         <element label="Address" max_length="500" name="address" type="multi_two_lines"/>
-        <element label="Date Onboarded" name="date_onboarded" type="glide_date"/>
-        <element label="Client Type" name="client_type" type="choice">
+        <element label="Date Onboarded" max_length="40" name="date_onboarded" type="glide_date"/>
+        <element label="Client Type" max_length="40" name="client_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Corporate" sequence="2" value="corporate"/>
                 <element inactive_on_update="false" label="Non-Profit" sequence="4" value="nonprofit"/>
@@ -14,7 +14,7 @@
         <element label="Company/Organization Name" max_length="200" name="company_name" type="string"/>
         <element default="javascript:global.getNextObjNumberPadded();" label="Number" name="number" type="string"/>
         <element label="Tax ID/Registration Number" max_length="50" name="tax_id" type="string"/>
-        <element default="onboarding" label="Status" name="status" type="choice">
+        <element default="onboarding" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Inactive" sequence="2" value="inactive"/>
                 <element inactive_on_update="false" label="Archived" sequence="4" value="archived"/>
@@ -22,10 +22,10 @@
                 <element inactive_on_update="false" label="Onboarding" sequence="3" value="onboarding"/>
             </choice>
         </element>
-        <element label="Assigned Attorney" name="assigned_attorney" reference="sys_user" type="reference"/>
+        <element label="Assigned Attorney" max_length="32" name="assigned_attorney" reference="sys_user" type="reference"/>
         <element label="Primary Contact" max_length="100" name="primary_contact" type="string"/>
         <element display="true" label="Client Name" mandatory="true" max_length="100" name="name" type="string"/>
-        <element label="Email" name="email" type="email"/>
+        <element label="Email" max_length="40" name="email" type="email"/>
         <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
         <index name="index">
             <element name="assigned_attorney"/>

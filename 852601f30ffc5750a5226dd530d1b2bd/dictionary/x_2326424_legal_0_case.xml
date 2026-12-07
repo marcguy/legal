@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="497c6038fc7942f78862b7b008028c36" label="Legal Case" name="x_2326424_legal_0_case" text_index="true" type="collection">
-        <element label="Date Closed" name="date_closed" type="glide_date"/>
+    <element db_object_id="497c6038fc7942f78862b7b008028c36" label="Legal Case" name="x_2326424_legal_0_case" text_index="true" type="collection">
+        <element label="Date Closed" max_length="40" name="date_closed" type="glide_date"/>
         <element label="Opposing Counsel" max_length="200" name="opposing_counsel" type="string"/>
-        <element default="medium" label="Priority" name="priority" type="choice">
+        <element default="medium" label="Priority" max_length="40" name="priority" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Medium" sequence="3" value="medium"/>
                 <element inactive_on_update="false" label="High" sequence="2" value="high"/>
@@ -10,14 +10,14 @@
                 <element inactive_on_update="false" label="Critical" sequence="1" value="critical"/>
             </choice>
         </element>
-        <element label="Case Notes" name="case_notes" type="journal_input"/>
-        <element label="Client" mandatory="true" name="client" reference="x_2326424_legal_0_client" type="reference"/>
+        <element label="Case Notes" max_length="40" name="case_notes" type="journal_input"/>
+        <element label="Client" mandatory="true" max_length="32" name="client" reference="x_2326424_legal_0_client" type="reference"/>
         <element default="javascript:global.getNextObjNumberPadded();" label="Case Number" name="number" type="string"/>
         <element label="Judge" max_length="200" name="judge" type="string"/>
         <element label="Case Outcome" max_length="4000" name="outcome" type="multi_two_lines"/>
         <element display="true" label="Case Title" mandatory="true" max_length="200" name="case_title" type="string"/>
-        <element label="Lead Attorney" name="lead_attorney" reference="sys_user" type="reference"/>
-        <element default="confidential" label="Confidentiality Level" name="confidentiality" type="choice">
+        <element label="Lead Attorney" max_length="32" name="lead_attorney" reference="sys_user" type="reference"/>
+        <element default="confidential" label="Confidentiality Level" max_length="40" name="confidentiality" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Highly Confidential" sequence="4" value="highly_confidential"/>
                 <element inactive_on_update="false" label="Attorney-Client Privilege" sequence="5" value="attorney_client_privilege"/>
@@ -27,8 +27,8 @@
             </choice>
         </element>
         <element label="Jurisdiction" max_length="200" name="jurisdiction" type="string"/>
-        <element label="Date Opened" name="date_opened" type="glide_date"/>
-        <element default="new" label="Case Status" name="status" type="choice">
+        <element label="Date Opened" max_length="40" name="date_opened" type="glide_date"/>
+        <element default="new" label="Case Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Closed" sequence="7" value="closed"/>
                 <element inactive_on_update="false" label="In Progress" sequence="3" value="in_progress"/>
@@ -42,10 +42,10 @@
             </choice>
         </element>
         <element label="Case Description" max_length="4000" name="description" type="multi_two_lines"/>
-        <element label="Assigned Team" name="assigned_team" reference="sys_user_group" type="reference"/>
+        <element label="Assigned Team" max_length="32" name="assigned_team" reference="sys_user_group" type="reference"/>
         <element label="Opposing Party" max_length="200" name="opposing_party" type="string"/>
         <element label="External Case/Court Number" max_length="100" name="case_number_external" type="string"/>
-        <element label="Case Type" name="case_type" type="choice">
+        <element label="Case Type" max_length="40" name="case_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Civil" sequence="1" value="civil"/>
                 <element inactive_on_update="false" label="Employment" sequence="6" value="employment"/>

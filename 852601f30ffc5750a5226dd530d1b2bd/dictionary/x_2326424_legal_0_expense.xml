@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="770a931a4a134f99a8a77a3dc43a9327" label="Case Expense" name="x_2326424_legal_0_expense" type="collection">
-        <element default="draft" label="Status" name="status" type="choice">
+    <element db_object_id="770a931a4a134f99a8a77a3dc43a9327" label="Case Expense" name="x_2326424_legal_0_expense" type="collection">
+        <element default="draft" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
                 <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
@@ -9,9 +9,9 @@
                 <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
             </choice>
         </element>
-        <element label="Approved By" name="approved_by" reference="sys_user" type="reference"/>
-        <element label="Approval Date" name="approval_date" type="glide_date"/>
-        <element label="Expense Type" name="expense_type" type="choice">
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element label="Approval Date" max_length="40" name="approval_date" type="glide_date"/>
+        <element label="Expense Type" max_length="40" name="expense_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Other" sequence="11" value="other"/>
                 <element inactive_on_update="false" label="Copying/Printing" sequence="7" value="copying"/>
@@ -26,7 +26,7 @@
                 <element inactive_on_update="false" label="Filing Fees" sequence="4" value="filing_fees"/>
             </choice>
         </element>
-        <element default="usd" label="Currency" name="currency" type="choice">
+        <element default="usd" label="Currency" max_length="40" name="currency" type="choice">
             <choice>
                 <element inactive_on_update="false" label="AUD" sequence="5" value="aud"/>
                 <element inactive_on_update="false" label="USD" sequence="1" value="usd"/>
@@ -39,10 +39,10 @@
         <element display="true" label="Description" mandatory="true" max_length="300" name="description" type="string"/>
         <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
         <element label="Receipt Attached" name="receipt_attached" type="boolean"/>
-        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
-        <element label="Incurred By" name="incurred_by" reference="sys_user" type="reference"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Incurred By" max_length="32" name="incurred_by" reference="sys_user" type="reference"/>
         <element default="javascript:global.getNextObjNumberPadded();" label="Expense Number" name="number" type="string"/>
-        <element label="Expense Date" mandatory="true" name="expense_date" type="glide_date"/>
+        <element label="Expense Date" mandatory="true" max_length="40" name="expense_date" type="glide_date"/>
         <index name="index">
             <element name="approved_by"/>
         </index>

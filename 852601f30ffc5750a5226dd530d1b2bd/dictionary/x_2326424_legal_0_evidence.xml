@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c71c8a0dceec433590a1c19c9a09800a" label="Evidence Request" name="x_2326424_legal_0_evidence" type="collection">
+    <element db_object_id="c71c8a0dceec433590a1c19c9a09800a" label="Evidence Request" name="x_2326424_legal_0_evidence" type="collection">
         <element default="javascript:global.getNextObjNumberPadded();" label="Evidence Number" name="number" type="string"/>
         <element label="Source/Origin" max_length="300" name="source" type="string"/>
-        <element label="Evidence Notes" name="notes" type="journal_input"/>
+        <element label="Evidence Notes" max_length="40" name="notes" type="journal_input"/>
         <element label="Chain of Custody" max_length="4000" name="chain_of_custody" type="multi_two_lines"/>
-        <element label="Evidence Type" name="evidence_type" type="choice">
+        <element label="Evidence Type" max_length="40" name="evidence_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Photographic" sequence="6" value="photographic"/>
                 <element inactive_on_update="false" label="Forensic" sequence="5" value="forensic"/>
@@ -16,11 +16,11 @@
                 <element inactive_on_update="false" label="Digital" sequence="3" value="digital"/>
             </choice>
         </element>
-        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
-        <element label="Due Date" name="due_date" type="glide_date"/>
-        <element label="Request Date" name="request_date" type="glide_date"/>
-        <element label="Date Received" name="received_date" type="glide_date"/>
-        <element default="requested" label="Status" name="status" type="choice">
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Due Date" max_length="40" name="due_date" type="glide_date"/>
+        <element label="Request Date" max_length="40" name="request_date" type="glide_date"/>
+        <element label="Date Received" max_length="40" name="received_date" type="glide_date"/>
+        <element default="requested" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Rejected" sequence="6" value="rejected"/>
                 <element inactive_on_update="false" label="Under Review" sequence="4" value="under_review"/>
@@ -31,8 +31,8 @@
                 <element inactive_on_update="false" label="Requested" sequence="1" value="requested"/>
             </choice>
         </element>
-        <element label="Assigned To" name="assigned_to" reference="sys_user" type="reference"/>
-        <element label="Requested By" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
         <element display="true" label="Evidence Title" mandatory="true" max_length="200" name="evidence_title" type="string"/>
         <element label="Description" max_length="4000" name="description" type="multi_two_lines"/>
         <index name="index">

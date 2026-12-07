@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b88eca07d47e4ca58eae6d20b6bf752a" label="Attendance Log" name="x_2326424_legal_0_att_log" type="collection">
+    <element db_object_id="b88eca07d47e4ca58eae6d20b6bf752a" label="Attendance Log" name="x_2326424_legal_0_att_log" type="collection">
         <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
         <element label="Attended" name="attended" type="boolean"/>
-        <element label="Check-In Time" name="check_in_time" type="glide_date_time"/>
-        <element label="Attendee" mandatory="true" name="attendee" reference="sys_user" type="reference"/>
-        <element label="Check-Out Time" name="check_out_time" type="glide_date_time"/>
-        <element label="Hearing" mandatory="true" name="hearing" reference="x_2326424_legal_0_hearing" type="reference"/>
+        <element label="Check-In Time" max_length="40" name="check_in_time" type="glide_date_time"/>
+        <element label="Attendee" mandatory="true" max_length="32" name="attendee" reference="sys_user" type="reference"/>
+        <element label="Check-Out Time" max_length="40" name="check_out_time" type="glide_date_time"/>
+        <element label="Hearing" mandatory="true" max_length="32" name="hearing" reference="x_2326424_legal_0_hearing" type="reference"/>
         <element label="Absence Reason" max_length="1000" name="absence_reason" type="multi_two_lines"/>
         <index name="index">
             <element name="attendee"/>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8439f880e4a0446b8f755da1cfc02480" label="Court Hearing" name="x_2326424_legal_0_hearing" type="collection">
+    <element db_object_id="8439f880e4a0446b8f755da1cfc02480" label="Court Hearing" name="x_2326424_legal_0_hearing" type="collection">
         <element label="Hearing Outcome" max_length="4000" name="outcome" type="multi_two_lines"/>
-        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
         <element display="true" label="Hearing Title" mandatory="true" max_length="200" name="hearing_title" type="string"/>
         <element default="javascript:global.getNextObjNumberPadded();" label="Hearing Number" name="number" type="string"/>
         <element label="Duration (Hours)" name="duration_hours" type="decimal"/>
         <element label="Presiding Judge" max_length="200" name="judge" type="string"/>
-        <element label="Next Hearing Date" name="next_hearing_date" type="glide_date_time"/>
+        <element label="Next Hearing Date" max_length="40" name="next_hearing_date" type="glide_date_time"/>
         <element label="Location/Court Room" max_length="300" name="location" type="string"/>
-        <element label="Hearing Type" name="hearing_type" type="choice">
+        <element label="Hearing Type" max_length="40" name="hearing_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Mediation" sequence="6" value="mediation"/>
                 <element inactive_on_update="false" label="Trial" sequence="2" value="trial"/>
@@ -22,7 +22,7 @@
                 <element inactive_on_update="false" label="Arbitration" sequence="7" value="arbitration"/>
             </choice>
         </element>
-        <element default="scheduled" label="Status" name="status" type="choice">
+        <element default="scheduled" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Postponed" sequence="7" value="postponed"/>
                 <element inactive_on_update="false" label="Scheduled" sequence="1" value="scheduled"/>
@@ -33,8 +33,8 @@
                 <element inactive_on_update="false" label="Cancelled" sequence="6" value="cancelled"/>
             </choice>
         </element>
-        <element label="Hearing Date &amp; Time" mandatory="true" name="hearing_date" type="glide_date_time"/>
-        <element label="Hearing Notes" name="hearing_notes" type="journal_input"/>
+        <element label="Hearing Date &amp; Time" mandatory="true" max_length="40" name="hearing_date" type="glide_date_time"/>
+        <element label="Hearing Notes" max_length="40" name="hearing_notes" type="journal_input"/>
         <index name="index">
             <element name="legal_case"/>
         </index>

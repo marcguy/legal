@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3aff7eceb1a24af3b40c21e174721d7c" label="Legal Document" name="x_2326424_legal_0_document" type="collection">
+    <element db_object_id="3aff7eceb1a24af3b40c21e174721d7c" label="Legal Document" name="x_2326424_legal_0_document" type="collection">
         <element label="Description" max_length="2000" name="description" type="multi_two_lines"/>
         <element default="javascript:global.getNextObjNumberPadded();" label="Document Number" name="number" type="string"/>
         <element display="true" label="Document Title" mandatory="true" max_length="300" name="document_title" type="string"/>
-        <element label="Reviewer" name="reviewer" reference="sys_user" type="reference"/>
-        <element label="Author" name="author" reference="sys_user" type="reference"/>
-        <element label="Document Type" name="document_type" type="choice">
+        <element label="Reviewer" max_length="32" name="reviewer" reference="sys_user" type="reference"/>
+        <element label="Author" max_length="32" name="author" reference="sys_user" type="reference"/>
+        <element label="Document Type" max_length="40" name="document_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Court Order" sequence="8" value="court_order"/>
                 <element inactive_on_update="false" label="Contract" sequence="1" value="contract"/>
@@ -23,11 +23,11 @@
                 <element inactive_on_update="false" label="Other" sequence="14" value="other"/>
             </choice>
         </element>
-        <element label="Date Created" name="date_created_doc" type="glide_date"/>
-        <element label="Date Filed" name="date_filed" type="glide_date"/>
-        <element label="Document Notes" name="document_notes" type="journal_input"/>
-        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
-        <element default="confidential" label="Confidentiality" name="confidentiality" type="choice">
+        <element label="Date Created" max_length="40" name="date_created_doc" type="glide_date"/>
+        <element label="Date Filed" max_length="40" name="date_filed" type="glide_date"/>
+        <element label="Document Notes" max_length="40" name="document_notes" type="journal_input"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element default="confidential" label="Confidentiality" max_length="40" name="confidentiality" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Privileged" sequence="4" value="privileged"/>
                 <element inactive_on_update="false" label="Internal" sequence="2" value="internal"/>
@@ -36,7 +36,7 @@
             </choice>
         </element>
         <element default="1.0" label="Version" max_length="20" name="version" type="string"/>
-        <element default="draft" label="Status" name="status" type="choice">
+        <element default="draft" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Archived" sequence="6" value="archived"/>
                 <element inactive_on_update="false" label="In Review" sequence="2" value="in_review"/>

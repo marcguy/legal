@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bd9b66909973471ab916f36e9ba00e2c" label="Time Entry" name="x_2326424_legal_0_time_entry" type="collection">
+    <element db_object_id="bd9b66909973471ab916f36e9ba00e2c" label="Time Entry" name="x_2326424_legal_0_time_entry" type="collection">
         <element label="Total Amount" name="total_amount" type="decimal"/>
         <element label="Work Description" mandatory="true" max_length="2000" name="work_description" type="multi_two_lines"/>
         <element label="Hourly Rate" name="hourly_rate" type="decimal"/>
         <element default="true" label="Billable" name="billable" type="boolean"/>
-        <element label="Work Date" mandatory="true" name="work_date" type="glide_date"/>
-        <element label="Team Member" mandatory="true" name="team_member" reference="sys_user" type="reference"/>
-        <element label="Legal Case" mandatory="true" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element label="Work Date" mandatory="true" max_length="40" name="work_date" type="glide_date"/>
+        <element label="Team Member" mandatory="true" max_length="32" name="team_member" reference="sys_user" type="reference"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
         <element label="Hours Worked" mandatory="true" name="hours_worked" type="decimal"/>
-        <element default="draft" label="Status" name="status" type="choice">
+        <element default="draft" label="Status" max_length="40" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
                 <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
@@ -17,8 +17,8 @@
                 <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
             </choice>
         </element>
-        <element label="Approved By" name="approved_by" reference="sys_user" type="reference"/>
-        <element label="Legal Task" name="legal_task" reference="x_2326424_legal_0_task" type="reference"/>
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element label="Legal Task" max_length="32" name="legal_task" reference="x_2326424_legal_0_task" type="reference"/>
         <index name="index">
             <element name="approved_by"/>
         </index>

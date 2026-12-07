@@ -5,7 +5,7 @@
         <component_props>{"headerTitle":"Expenses by Type","showLegend":true,"legendPosition":"bottom","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_expense","filterQuery":"","id":"ds_1"}],"groupBy":[{"groupBy":[{"dataSource":"ds_1","groupByField":"expense_type","isChoice":true}],"maxNumberOfGroups":"ALL","sortBy":"value","sortByOrder":"desc"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"amount","axisId":"primary"}]}</component_props>
         <h>16</h>
         <name/>
-        <required_translations/>
+        <required_translations>[{"comment":"","message":"Expenses by Type","code":"PAR_DASHBOARD.203d1edacafd4880bb39708e02ea6a50.1512afe93d4f4f4e9c394a1324f40032"}]</required_translations>
         <stored_component/>
         <sys_class_name>par_dashboard_widget</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -16,9 +16,9 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>par_dashboard_widget_1512afe93d4f4f4e9c394a1324f40032</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:43:18</sys_updated_on>
