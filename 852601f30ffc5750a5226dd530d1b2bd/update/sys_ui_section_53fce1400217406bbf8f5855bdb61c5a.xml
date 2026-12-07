@@ -7,11 +7,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>c10a3b53fe6b48789e49219bcfb363ce</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
+            <sys_user />
             <type>.begin_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -21,12 +21,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>64a77924d00b4ef2b9d95afde2b71416</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>document_title</element>
@@ -35,12 +35,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>796d0b01425d48e9b18c11b1a48788b4</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>legal_case</element>
@@ -49,12 +49,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>99e1986ccc3c41f9a9d25bdfed15ef64</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>document_type</element>
@@ -63,12 +63,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>13a4dfc7d8184f87a4cf464c327a59ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
@@ -77,11 +77,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>a174d166d96f4bcea50d28addcb2e6b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
+            <sys_user />
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -91,12 +91,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>6e007dc9f82449399b3b146cca399ef5</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>version</element>
@@ -105,12 +105,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>f58a9839eedc49788ec7debf3bdaa71a</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>author</element>
@@ -119,12 +119,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>8b3c54dd9dc54c4db410638ada090d12</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>reviewer</element>
@@ -133,12 +133,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>f27b06b481f2432eab1b06dcc03bbbf9</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
@@ -147,11 +147,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>38e8bc7a17f8435094005c801fbb93ff</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
+            <sys_user />
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -161,12 +161,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>68648530ef804188bf9a78a7d75aba67</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>date_filed</element>
@@ -175,12 +175,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>d7433f6785854e7481dd069fc615241b</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>confidentiality</element>
@@ -189,18 +189,18 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>196f9beed7074464b96f1392f6e07d3c</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Document Details" display_value="Document Details" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Document Details</caption>
             <header>false</header>
             <name>x_2326424_legal_0_document</name>
-            <roles/>
+            <roles />
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:05:03</sys_created_on>
@@ -209,17 +209,31 @@
             <sys_id>53fce1400217406bbf8f5855bdb61c5a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_document</sys_name>
-            <sys_overrides/>
+            <sys_overrides />
             <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy/>
+            <sys_policy />
             <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_53fce1400217406bbf8f5855bdb61c5a</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:03</sys_updated_on>
-            <sys_user/>
+            <sys_user />
             <title>false</title>
             <view display_value="Default view" name="NULL">Default view</view>
-            <view_name/>
+            <view_name />
         </sys_ui_section>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
+            <element>previous_document</element>
+            <position>14</position>
+            <type>element</type>
+            <sys_id>153be5050fc1df50a5226dd530d1b2dd</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>53fce1400217406bbf8f5855bdb61c5a</sys_ui_section>
+            <element>reviewed_on</element>
+            <position>15</position>
+            <type>element</type>
+            <sys_id>553be5050fc1df50a5226dd530d1b2dd</sys_id>
+        </sys_ui_element>
     </sys_ui_section>
 </record_update>

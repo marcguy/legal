@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_payment" label="Invoice Payment" type="collection" db_object_id="dd3be5050fc1df50a5226dd530d1b2c5">
+        <element name="invoice" type="reference" label="Invoice" mandatory="true" reference="x_2326424_legal_0_invoice" />
+        <element name="amount" type="decimal" label="Amount" mandatory="true" max_length="20" attributes="scale=2" />
+        <element name="payment_date" type="glide_date" label="Payment Date" mandatory="true" />
+        <element name="payment_reference" type="string" label="Payment Reference" mandatory="true" max_length="255" unique="true" display="true" />
+        <element name="recorded_by" type="reference" label="Recorded By" read_only="true" reference="sys_user" />
+        <element name="status" type="choice" label="status" default="posted">
+            <choice>
+                <element label="Posted" value="posted" sequence="10" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="payment_method" type="choice" label="payment method" default="bank_transfer">
+            <choice>
+                <element label="Bank Transfer" value="bank_transfer" sequence="10" inactive_on_update="false" />
+                <element label="Cash" value="cash" sequence="20" inactive_on_update="false" />
+                <element label="Check" value="check" sequence="30" inactive_on_update="false" />
+                <element label="Credit Card" value="credit_card" sequence="40" inactive_on_update="false" />
+                <element label="Other" value="other" sequence="50" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
+            <choice>
+                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
+                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
+                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
+                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
+                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

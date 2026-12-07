@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <table>x_2326424_legal_0_client</table>
+        <action_name>legal_startOnboarding</action_name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <name>Start Onboarding Checklist</name>
+        <active>true</active>
+        <client>false</client>
+        <form_button>true</form_button>
+        <show_insert>false</show_insert>
+        <show_update>true</show_update>
+        <order>200</order>
+        <condition>current.canWrite()</condition>
+        <script>try { var legal=new LegalPractice(); var id=legal.startOnboarding(current); if("startOnboarding"==="reviseEstimate" &amp;&amp; id &amp;&amp; id!==current.getUniqueValue()) action.setRedirectURL("x_2326424_legal_0_client.do?sys_id="+id); else action.setRedirectURL(current); gs.addInfoMessage("Start Onboarding Checklist completed."); } catch(e){gs.addErrorMessage(String(e.message||e));action.setRedirectURL(current);}</script>
+        <sys_id>153be5050fc1df50a5226dd530d1b2db</sys_id>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_update_name>sys_ui_action_153be5050fc1df50a5226dd530d1b2db</sys_update_name>
+    </sys_ui_action>
+</record_update>

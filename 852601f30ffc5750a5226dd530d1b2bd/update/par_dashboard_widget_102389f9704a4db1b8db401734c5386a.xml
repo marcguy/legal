@@ -2,7 +2,7 @@
     <par_dashboard_widget action="INSERT_OR_UPDATE">
         <canvas display_value="">45e2daf09128435699584048467a7af7</canvas>
         <component display_value="Line">18ac962264404bcc0039359d184b15f3</component>
-        <component_props>{"headerTitle":"Revenue Trend","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_invoice","filterQuery":"","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"total_amount","axisId":"primary","id":"metric_1"}],"trendBy":{"trendByFrequency":"date","trendByFields":[{"field":"invoice_date","metric":"metric_1"}]}}</component_props>
+        <component_props>{"headerTitle":"Issued Invoice Value","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_invoice","filterQuery":"statusINsent,partially_paid,paid,overdue,disputed","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"total_amount","axisId":"primary","id":"metric_1"}],"trendBy":{"trendByFrequency":"date","trendByFields":[{"field":"invoice_date","metric":"metric_1"}]}}</component_props>
         <h>16</h>
         <name/>
         <required_translations/>

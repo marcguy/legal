@@ -2,7 +2,7 @@
     <par_dashboard_widget action="INSERT_OR_UPDATE">
         <canvas display_value="">45e2daf09128435699584048467a7af7</canvas>
         <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
-        <component_props>{"headerTitle":"Outstanding Balance","showZero":true,"dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_invoice","filterQuery":"status!=cancelled^status!=paid","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"balance_due","axisId":"primary"}]}</component_props>
+        <component_props>{"headerTitle":"Outstanding Balance","showZero":true,"dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_invoice","filterQuery":"statusINsent,partially_paid,overdue,disputed","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"balance_due","axisId":"primary"}]}</component_props>
         <h>7</h>
         <name/>
         <required_translations/>

@@ -7,7 +7,7 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name>x_2326424_legal_0_estimate.x_2326424_legal_0.legal_team_member</sys_name>
         <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <sys_policy/>
+        <sys_policy />
         <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_security_acl display_value="x_2326424_legal_0_estimate">6c25bf99ae1c4d36bcb7a7bd801f2dc2</sys_security_acl>
         <sys_update_name>sys_security_acl_role_03acd40ee57b404b88472ed8316c707f</sys_update_name>

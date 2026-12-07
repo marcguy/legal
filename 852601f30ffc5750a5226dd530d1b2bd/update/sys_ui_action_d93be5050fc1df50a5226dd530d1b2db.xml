@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <table>x_2326424_legal_0_invoice</table>
+        <action_name>legal_status_sent</action_name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <name>Issue Invoice</name>
+        <active>true</active>
+        <client>false</client>
+        <form_button>true</form_button>
+        <show_insert>false</show_insert>
+        <show_update>true</show_update>
+        <order>210</order>
+        <condition>current.canWrite() &amp;&amp; current.getValue("status")==="draft"</condition>
+        <script>current.setValue("status","sent"); if(current.update())gs.addInfoMessage("Issue Invoice completed.");action.setRedirectURL(current);</script>
+        <sys_id>d93be5050fc1df50a5226dd530d1b2db</sys_id>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_update_name>sys_ui_action_d93be5050fc1df50a5226dd530d1b2db</sys_update_name>
+    </sys_ui_action>
+</record_update>

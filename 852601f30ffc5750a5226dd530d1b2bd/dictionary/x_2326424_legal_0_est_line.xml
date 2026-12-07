@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_est_line" label="Estimate Line" type="collection" db_object_id="5d3be5050fc1df50a5226dd530d1b2c5">
+        <element name="estimate" type="reference" label="Estimate" mandatory="true" reference="x_2326424_legal_0_estimate" />
+        <element name="description" type="string" label="Description" mandatory="true" max_length="255" display="true" />
+        <element name="phase" type="string" label="Phase" max_length="255" />
+        <element name="quantity" type="decimal" label="Quantity / Hours" mandatory="true" max_length="20" attributes="scale=2" />
+        <element name="unit_rate" type="decimal" label="Rate / Unit Cost" mandatory="true" max_length="20" attributes="scale=2" />
+        <element name="line_amount" type="decimal" label="Line Amount" max_length="20" read_only="true" attributes="scale=2" />
+        <element name="line_type" type="choice" label="line type" default="time">
+            <choice>
+                <element label="Time" value="time" sequence="10" inactive_on_update="false" />
+                <element label="Expense" value="expense" sequence="20" inactive_on_update="false" />
+                <element label="Fixed Fee" value="fixed_fee" sequence="30" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

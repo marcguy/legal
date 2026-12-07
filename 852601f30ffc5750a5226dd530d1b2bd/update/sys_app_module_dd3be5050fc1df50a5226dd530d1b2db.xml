@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <application>edd445ea4a1747efae9951349ee659fe</application>
+        <title>Billing Rate Card</title>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <name>x_2326424_legal_0_rate_card</name>
+        <link_type>LIST</link_type>
+        <active>true</active>
+        <order>2210</order>
+        <roles>x_2326424_legal_0.legal_team_member</roles>
+        <sys_id>dd3be5050fc1df50a5226dd530d1b2db</sys_id>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_update_name>sys_app_module_dd3be5050fc1df50a5226dd530d1b2db</sys_update_name>
+    </sys_app_module>
+</record_update>

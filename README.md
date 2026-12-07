@@ -31,3 +31,7 @@ Official references:
 - https://www.servicenow.com/docs/r/platform-administration/r_AvailableSystemProperties.html
 
 Never commit credentials, tokens, client files or live case data. This repository is public.
+
+## Practice features
+
+See [features/README.md](features/README.md) for the new workflows, deployment checks, existing-record considerations and validation commands. Run `python3 features/build_release.py` after changing feature source to render native XML with stable instance-generated identities.

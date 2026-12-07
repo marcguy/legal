@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_invoice</name>
+        <element>billing_currency</element>
+        <value>gbp</value>
+        <language>en</language>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Gbp</label>
+        <sequence>10</sequence>
+        <inactive>false</inactive>
+        <sys_id>113be5050fc1df50a5226dd530d1b2cd</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_invoice</name>
+        <element>billing_currency</element>
+        <value>usd</value>
+        <language>en</language>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Usd</label>
+        <sequence>20</sequence>
+        <inactive>false</inactive>
+        <sys_id>513be5050fc1df50a5226dd530d1b2cd</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_invoice</name>
+        <element>billing_currency</element>
+        <value>eur</value>
+        <language>en</language>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Eur</label>
+        <sequence>30</sequence>
+        <inactive>false</inactive>
+        <sys_id>913be5050fc1df50a5226dd530d1b2cd</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_invoice</name>
+        <element>billing_currency</element>
+        <value>aud</value>
+        <language>en</language>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Aud</label>
+        <sequence>40</sequence>
+        <inactive>false</inactive>
+        <sys_id>d13be5050fc1df50a5226dd530d1b2cd</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_invoice</name>
+        <element>billing_currency</element>
+        <value>cad</value>
+        <language>en</language>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <label>Cad</label>
+        <sequence>50</sequence>
+        <inactive>false</inactive>
+        <sys_id>153be5050fc1df50a5226dd530d1b2cd</sys_id>
+        <sys_class_name>sys_choice</sys_class_name>
+    </sys_choice>
+</record_update>

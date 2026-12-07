@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <table>x_2326424_legal_0_time_entry</table>
+        <action_name>legal_status_rejected</action_name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <name>Reject</name>
+        <active>true</active>
+        <client>false</client>
+        <form_button>true</form_button>
+        <show_insert>false</show_insert>
+        <show_update>true</show_update>
+        <order>210</order>
+        <condition>current.canWrite() &amp;&amp; current.getValue("status")==="submitted" &amp;&amp; new LegalPractice().canApprove(current)</condition>
+        <script>current.setValue("status","rejected"); if(current.update())gs.addInfoMessage("Reject completed.");action.setRedirectURL(current);</script>
+        <sys_id>d53be5050fc1df50a5226dd530d1b2db</sys_id>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_update_name>sys_ui_action_d53be5050fc1df50a5226dd530d1b2db</sys_update_name>
+    </sys_ui_action>
+</record_update>

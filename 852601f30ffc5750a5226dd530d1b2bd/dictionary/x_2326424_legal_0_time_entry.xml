@@ -1,35 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="bd9b66909973471ab916f36e9ba00e2c" label="Time Entry" name="x_2326424_legal_0_time_entry" type="collection">
-        <element label="Total Amount" name="total_amount" type="decimal"/>
-        <element label="Work Description" mandatory="true" max_length="2000" name="work_description" type="multi_two_lines"/>
-        <element label="Hourly Rate" name="hourly_rate" type="decimal"/>
-        <element default="true" label="Billable" name="billable" type="boolean"/>
-        <element label="Work Date" mandatory="true" max_length="40" name="work_date" type="glide_date"/>
-        <element label="Team Member" mandatory="true" max_length="32" name="team_member" reference="sys_user" type="reference"/>
-        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
-        <element label="Hours Worked" mandatory="true" name="hours_worked" type="decimal"/>
-        <element default="draft" label="Status" max_length="40" name="status" type="choice">
+        <element label="Total Amount" name="total_amount" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Work Description" mandatory="true" max_length="2000" name="work_description" type="multi_two_lines" read_only="false" display="false" unique="false" />
+        <element label="Hourly Rate" name="hourly_rate" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
+        <element default="true" label="Billable" name="billable" type="boolean" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Work Date" mandatory="true" max_length="40" name="work_date" type="glide_date" read_only="false" display="false" unique="false" />
+        <element label="Team Member" mandatory="true" max_length="32" name="team_member" reference="sys_user" type="reference" read_only="false" display="false" unique="false" />
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference" read_only="false" display="false" unique="false" />
+        <element label="Hours Worked" mandatory="true" name="hours_worked" type="decimal" read_only="false" display="false" unique="false" />
+        <element default="draft" label="Status" max_length="40" name="status" type="choice" mandatory="false" read_only="false" display="false" unique="false">
             <choice>
-                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
-                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
-                <element inactive_on_update="false" label="Invoiced" sequence="5" value="invoiced"/>
-                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
-                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved" />
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted" />
+                <element inactive_on_update="false" label="Invoiced" sequence="5" value="invoiced" />
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft" />
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected" />
             </choice>
         </element>
-        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
-        <element label="Legal Task" max_length="32" name="legal_task" reference="x_2326424_legal_0_task" type="reference"/>
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Legal Task" max_length="32" name="legal_task" reference="x_2326424_legal_0_task" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
         <index name="index">
-            <element name="approved_by"/>
+            <element name="approved_by" />
         </index>
         <index name="index2">
-            <element name="legal_case"/>
+            <element name="legal_case" />
         </index>
         <index name="index3">
-            <element name="legal_task"/>
+            <element name="legal_task" />
         </index>
         <index name="index4">
-            <element name="team_member"/>
+            <element name="team_member" />
         </index>
+        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
+            <choice>
+                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
+                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
+                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
+                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
+                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="invoice" type="reference" label="Invoice" read_only="true" reference="x_2326424_legal_0_invoice" />
+        <element name="approved_on" type="glide_date_time" label="Decision Date" read_only="true" />
+        <element name="rejection_reason" type="string" label="Rejection Reason" max_length="2000" />
+        <element name="role_type" type="string" label="Billing Role" max_length="255" />
     </element>
 </database>

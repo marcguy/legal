@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_case_member" label="Matter Member" type="collection" db_object_id="d93be5050fc1df50a5226dd530d1b2c5">
+        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
+        <element name="member" type="reference" label="Member" mandatory="true" reference="sys_user" display="true" />
+        <element name="active" type="boolean" label="Active" default="true" />
+        <element name="membership_key" type="string" label="Membership Key" max_length="255" read_only="true" unique="true" />
+    </element>
+</database>

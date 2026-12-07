@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_approval_log" label="Approval History" type="collection" db_object_id="d13be5050fc1df50a5226dd530d1b2c6">
+        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
+        <element name="source_table" type="string" label="Source Table" max_length="255" />
+        <element name="source_id" type="string" label="Source Record" max_length="255" />
+        <element name="previous_status" type="string" label="Previous Status" max_length="255" />
+        <element name="decision" type="string" label="Decision" max_length="255" display="true" />
+        <element name="decided_by" type="reference" label="Decided By" reference="sys_user" />
+        <element name="decided_on" type="glide_date_time" label="Decided On" />
+        <element name="reason" type="string" label="Reason" max_length="2000" />
+    </element>
+</database>

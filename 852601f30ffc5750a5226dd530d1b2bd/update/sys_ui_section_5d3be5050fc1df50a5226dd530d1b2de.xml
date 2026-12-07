@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Matter Member" section_id="5d3be5050fc1df50a5226dd530d1b2de" sys_domain="global" table="x_2326424_legal_0_case_member" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <element>legal_case</element>
+            <position>1</position>
+            <type>element</type>
+            <sys_id>9d3be5050fc1df50a5226dd530d1b2de</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <element>member</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>dd3be5050fc1df50a5226dd530d1b2de</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <element>active</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>113be5050fc1df50a5226dd530d1b2df</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <element>membership_key</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>513be5050fc1df50a5226dd530d1b2df</sys_id>
+        </sys_ui_element>
+    </sys_ui_section>
+</record_update>

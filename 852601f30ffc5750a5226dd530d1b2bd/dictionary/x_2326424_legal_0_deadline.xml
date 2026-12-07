@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_deadline" label="Case Deadline" type="collection" db_object_id="513be5050fc1df50a5226dd530d1b2c6">
+        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
+        <element name="title" type="string" label="Deadline" mandatory="true" max_length="255" display="true" />
+        <element name="assigned_to" type="reference" label="Assigned To" mandatory="true" reference="sys_user" />
+        <element name="due_date" type="glide_date_time" label="Due Date" mandatory="true" />
+        <element name="notes" type="string" label="Notes" max_length="4000" />
+        <element name="completed_on" type="glide_date_time" label="Completed On" read_only="true" />
+        <element name="reminded_on" type="glide_date" label="Last Reminder Date" read_only="true" />
+        <element name="status" type="choice" label="status" default="open">
+            <choice>
+                <element label="Open" value="open" sequence="10" inactive_on_update="false" />
+                <element label="Completed" value="completed" sequence="20" inactive_on_update="false" />
+                <element label="Cancelled" value="cancelled" sequence="30" inactive_on_update="false" />
+            </choice>
+        </element>
+        <element name="deadline_type" type="choice" label="deadline type" default="filing">
+            <choice>
+                <element label="Filing" value="filing" sequence="10" inactive_on_update="false" />
+                <element label="Evidence" value="evidence" sequence="20" inactive_on_update="false" />
+                <element label="Hearing Preparation" value="hearing_preparation" sequence="30" inactive_on_update="false" />
+                <element label="Client Action" value="client_action" sequence="40" inactive_on_update="false" />
+                <element label="Other" value="other" sequence="50" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

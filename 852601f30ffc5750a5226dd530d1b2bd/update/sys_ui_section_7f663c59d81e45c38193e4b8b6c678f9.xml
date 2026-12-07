@@ -7,12 +7,12 @@
             <sys_created_on>2026-12-03 13:43:32</sys_created_on>
             <sys_id>bbb93c5ad4d6486c998f7a6d9c9c7dee</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Address &amp; Notes" display_value="Address &amp; Notes" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>notes</element>
@@ -21,18 +21,18 @@
             <sys_created_on>2026-12-03 13:43:32</sys_created_on>
             <sys_id>b18f9e7c549b4479aca3d9f432fbfc29</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
+            <sys_ui_formatter />
             <sys_ui_section caption="Address &amp; Notes" display_value="Address &amp; Notes" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
-            <sys_user/>
-            <type/>
+            <sys_user />
+            <type />
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Address &amp; Notes</caption>
             <header>false</header>
             <name>x_2326424_legal_0_client</name>
-            <roles/>
+            <roles />
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:05:04</sys_created_on>
@@ -41,17 +41,52 @@
             <sys_id>7f663c59d81e45c38193e4b8b6c678f9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_client</sys_name>
-            <sys_overrides/>
+            <sys_overrides />
             <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy/>
+            <sys_policy />
             <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_7f663c59d81e45c38193e4b8b6c678f9</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:04</sys_updated_on>
-            <sys_user/>
+            <sys_user />
             <title>false</title>
             <view display_value="Default view" name="NULL">Default view</view>
-            <view_name/>
+            <view_name />
         </sys_ui_section>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
+            <element>conflict_notes</element>
+            <position>2</position>
+            <type>element</type>
+            <sys_id>d53be5050fc1df50a5226dd530d1b2dc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
+            <element>conflict_reviewed_by</element>
+            <position>3</position>
+            <type>element</type>
+            <sys_id>193be5050fc1df50a5226dd530d1b2dc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
+            <element>conflict_reviewed_on</element>
+            <position>4</position>
+            <type>element</type>
+            <sys_id>593be5050fc1df50a5226dd530d1b2dc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
+            <element>billing_notes</element>
+            <position>5</position>
+            <type>element</type>
+            <sys_id>993be5050fc1df50a5226dd530d1b2dc</sys_id>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <sys_ui_section>7f663c59d81e45c38193e4b8b6c678f9</sys_ui_section>
+            <element>conflict_status</element>
+            <position>6</position>
+            <type>element</type>
+            <sys_id>d93be5050fc1df50a5226dd530d1b2dc</sys_id>
+        </sys_ui_element>
     </sys_ui_section>
 </record_update>

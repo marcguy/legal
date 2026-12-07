@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <name>x_2326424_legal_0_deadline</name>
+        <operation>write</operation>
+        <type>record</type>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <advanced>true</advanced>
+        <admin_overrides>true</admin_overrides>
+        <script>answer = new LegalPractice().canRecord(current, "write");</script>
+        <description>Legal matter and lifecycle access</description>
+        <sys_id>553be5050fc1df50a5226dd530d1b2d7</sys_id>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_update_name>sys_security_acl_553be5050fc1df50a5226dd530d1b2d7</sys_update_name>
+    </sys_security_acl>
+</record_update>

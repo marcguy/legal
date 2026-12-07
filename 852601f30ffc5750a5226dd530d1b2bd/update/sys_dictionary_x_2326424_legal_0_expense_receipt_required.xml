@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_expense" element="receipt_required">
+        <name>x_2326424_legal_0_expense</name>
+        <element>receipt_required</element>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Receipt Required</column_label>
+        <internal_type>boolean</internal_type>
+        <active>true</active>
+        <default_value>true</default_value>
+        <sys_id>113be5050fc1df50a5226dd530d1b2cf</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_expense_receipt_required</sys_update_name>
+    </sys_dictionary>
+</record_update>

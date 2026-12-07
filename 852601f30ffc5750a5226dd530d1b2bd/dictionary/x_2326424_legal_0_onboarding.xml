@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_onboarding" label="Client Onboarding Task" type="collection" db_object_id="913be5050fc1df50a5226dd530d1b2c6">
+        <element name="client" type="reference" label="Client" mandatory="true" reference="x_2326424_legal_0_client" />
+        <element name="title" type="string" label="Checklist Item" mandatory="true" max_length="255" display="true" />
+        <element name="assigned_to" type="reference" label="Assigned To" mandatory="true" reference="sys_user" />
+        <element name="due_date" type="glide_date" label="Due Date" />
+        <element name="checklist_key" type="string" label="Checklist Key" max_length="255" unique="true" />
+        <element name="attachment_required" type="boolean" label="Attachment Required" />
+        <element name="completed_on" type="glide_date_time" label="Completed On" read_only="true" />
+        <element name="notes" type="string" label="Notes" max_length="4000" />
+        <element name="status" type="choice" label="status" default="open">
+            <choice>
+                <element label="Open" value="open" sequence="10" inactive_on_update="false" />
+                <element label="Completed" value="completed" sequence="20" inactive_on_update="false" />
+            </choice>
+        </element>
+    </element>
+</database>

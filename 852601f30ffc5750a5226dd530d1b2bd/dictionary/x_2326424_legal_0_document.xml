@@ -1,60 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="3aff7eceb1a24af3b40c21e174721d7c" label="Legal Document" name="x_2326424_legal_0_document" type="collection">
-        <element label="Description" max_length="2000" name="description" type="multi_two_lines"/>
-        <element default="javascript:global.getNextObjNumberPadded();" label="Document Number" name="number" type="string"/>
-        <element display="true" label="Document Title" mandatory="true" max_length="300" name="document_title" type="string"/>
-        <element label="Reviewer" max_length="32" name="reviewer" reference="sys_user" type="reference"/>
-        <element label="Author" max_length="32" name="author" reference="sys_user" type="reference"/>
-        <element label="Document Type" max_length="40" name="document_type" type="choice">
+        <element label="Description" max_length="2000" name="description" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
+        <element default="javascript:global.getNextObjNumberPadded();" label="Document Number" name="number" type="string" mandatory="false" read_only="false" display="false" unique="false" />
+        <element display="true" label="Document Title" mandatory="true" max_length="300" name="document_title" type="string" read_only="false" unique="false" />
+        <element label="Reviewer" max_length="32" name="reviewer" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Author" max_length="32" name="author" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Document Type" max_length="40" name="document_type" type="choice" mandatory="false" read_only="false" display="false" unique="false">
             <choice>
-                <element inactive_on_update="false" label="Court Order" sequence="8" value="court_order"/>
-                <element inactive_on_update="false" label="Contract" sequence="1" value="contract"/>
-                <element inactive_on_update="false" label="Exhibit" sequence="13" value="exhibit"/>
-                <element inactive_on_update="false" label="Will/Trust" sequence="11" value="will"/>
-                <element inactive_on_update="false" label="Power of Attorney" sequence="10" value="power_of_attorney"/>
-                <element inactive_on_update="false" label="Discovery Document" sequence="12" value="discovery"/>
-                <element inactive_on_update="false" label="Settlement Agreement" sequence="9" value="settlement"/>
-                <element inactive_on_update="false" label="Deposition Transcript" sequence="6" value="deposition"/>
-                <element inactive_on_update="false" label="Motion" sequence="3" value="motion"/>
-                <element inactive_on_update="false" label="Pleading" sequence="2" value="pleading"/>
-                <element inactive_on_update="false" label="Affidavit" sequence="5" value="affidavit"/>
-                <element inactive_on_update="false" label="Correspondence" sequence="7" value="correspondence"/>
-                <element inactive_on_update="false" label="Brief" sequence="4" value="brief"/>
-                <element inactive_on_update="false" label="Other" sequence="14" value="other"/>
+                <element inactive_on_update="false" label="Court Order" sequence="8" value="court_order" />
+                <element inactive_on_update="false" label="Contract" sequence="1" value="contract" />
+                <element inactive_on_update="false" label="Exhibit" sequence="13" value="exhibit" />
+                <element inactive_on_update="false" label="Will/Trust" sequence="11" value="will" />
+                <element inactive_on_update="false" label="Power of Attorney" sequence="10" value="power_of_attorney" />
+                <element inactive_on_update="false" label="Discovery Document" sequence="12" value="discovery" />
+                <element inactive_on_update="false" label="Settlement Agreement" sequence="9" value="settlement" />
+                <element inactive_on_update="false" label="Deposition Transcript" sequence="6" value="deposition" />
+                <element inactive_on_update="false" label="Motion" sequence="3" value="motion" />
+                <element inactive_on_update="false" label="Pleading" sequence="2" value="pleading" />
+                <element inactive_on_update="false" label="Affidavit" sequence="5" value="affidavit" />
+                <element inactive_on_update="false" label="Correspondence" sequence="7" value="correspondence" />
+                <element inactive_on_update="false" label="Brief" sequence="4" value="brief" />
+                <element inactive_on_update="false" label="Other" sequence="14" value="other" />
             </choice>
         </element>
-        <element label="Date Created" max_length="40" name="date_created_doc" type="glide_date"/>
-        <element label="Date Filed" max_length="40" name="date_filed" type="glide_date"/>
-        <element label="Document Notes" max_length="40" name="document_notes" type="journal_input"/>
-        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
-        <element default="confidential" label="Confidentiality" max_length="40" name="confidentiality" type="choice">
+        <element label="Date Created" max_length="40" name="date_created_doc" type="glide_date" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Date Filed" max_length="40" name="date_filed" type="glide_date" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Document Notes" max_length="40" name="document_notes" type="journal_input" mandatory="false" read_only="false" display="false" unique="false" />
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference" read_only="false" display="false" unique="false" />
+        <element default="confidential" label="Confidentiality" max_length="40" name="confidentiality" type="choice" mandatory="false" read_only="false" display="false" unique="false">
             <choice>
-                <element inactive_on_update="false" label="Privileged" sequence="4" value="privileged"/>
-                <element inactive_on_update="false" label="Internal" sequence="2" value="internal"/>
-                <element inactive_on_update="false" label="Public" sequence="1" value="public"/>
-                <element inactive_on_update="false" label="Confidential" sequence="3" value="confidential"/>
+                <element inactive_on_update="false" label="Privileged" sequence="4" value="privileged" />
+                <element inactive_on_update="false" label="Internal" sequence="2" value="internal" />
+                <element inactive_on_update="false" label="Public" sequence="1" value="public" />
+                <element inactive_on_update="false" label="Confidential" sequence="3" value="confidential" />
             </choice>
         </element>
-        <element default="1.0" label="Version" max_length="20" name="version" type="string"/>
-        <element default="draft" label="Status" max_length="40" name="status" type="choice">
+        <element default="1.0" label="Version" max_length="20" name="version" type="string" mandatory="false" read_only="false" display="false" unique="false" />
+        <element default="draft" label="Status" max_length="40" name="status" type="choice" mandatory="false" read_only="false" display="false" unique="false">
             <choice>
-                <element inactive_on_update="false" label="Archived" sequence="6" value="archived"/>
-                <element inactive_on_update="false" label="In Review" sequence="2" value="in_review"/>
-                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
-                <element inactive_on_update="false" label="Filed" sequence="4" value="filed"/>
-                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
-                <element inactive_on_update="false" label="Superseded" sequence="7" value="superseded"/>
-                <element inactive_on_update="false" label="Executed" sequence="5" value="executed"/>
+                <element inactive_on_update="false" label="Archived" sequence="6" value="archived" />
+                <element inactive_on_update="false" label="In Review" sequence="2" value="in_review" />
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved" />
+                <element inactive_on_update="false" label="Filed" sequence="4" value="filed" />
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft" />
+                <element inactive_on_update="false" label="Superseded" sequence="7" value="superseded" />
+                <element inactive_on_update="false" label="Executed" sequence="5" value="executed" />
             </choice>
         </element>
         <index name="index">
-            <element name="author"/>
+            <element name="author" />
         </index>
         <index name="index2">
-            <element name="legal_case"/>
+            <element name="legal_case" />
         </index>
         <index name="index3">
-            <element name="reviewer"/>
+            <element name="reviewer" />
         </index>
+        <element name="previous_document" type="reference" label="Previous Document" reference="x_2326424_legal_0_document" />
+        <element name="reviewed_on" type="glide_date_time" label="Reviewed On" read_only="true" />
     </element>
 </database>

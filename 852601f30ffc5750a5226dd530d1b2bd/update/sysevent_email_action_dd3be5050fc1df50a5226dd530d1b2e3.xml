@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_action">
+    <sysevent_email_action action="INSERT_OR_UPDATE">
+        <name>Legal: Hearing changed</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <collection>x_2326424_legal_0_attendee</collection>
+        <generation_type>event</generation_type>
+        <event_name>x_2326424_legal_0.hearing_changed</event_name>
+        <recipient_fields />
+        <event_parm_1>true</event_parm_1>
+        <content_type>text/html</content_type>
+        <subject>Hearing changed: ${hearing.hearing_title}</subject>
+        <message_html>&lt;p&gt;The date, location or status of your hearing has changed. Open the hearing to review the latest details.&lt;/p&gt;&lt;p&gt;${URI_REF}&lt;/p&gt;</message_html>
+        <sys_id>dd3be5050fc1df50a5226dd530d1b2e3</sys_id>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_update_name>sysevent_email_action_dd3be5050fc1df50a5226dd530d1b2e3</sys_update_name>
+    </sysevent_email_action>
+</record_update>

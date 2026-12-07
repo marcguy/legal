@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <collection>x_2326424_legal_0_est_line</collection>
+        <name>Legal: Calculate estimate line</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <advanced>true</advanced>
+        <when>before</when>
+        <order>50</order>
+        <action_insert>true</action_insert>
+        <action_update>true</action_update>
+        <action_delete>true</action_delete>
+        <script>(function(current, previous){if(current.operation()==="insert")previous=null;try { var legal = new LegalPractice(); var e=legal.record("estimate",legal.value(current,"estimate"));if(!e || legal.value(e,"status")!=="draft" || !legal.canCase(legal.value(e,"legal_case")))legal.fail("Only draft estimates can be edited by their case team.");if(previous &amp;&amp; previous.getValue("estimate")!==current.getValue("estimate"))legal.fail("Cannot move estimate lines.");current.setValue("line_amount",legal.money(legal.number(legal.value(current,"quantity"),"Quantity")*legal.number(legal.value(current,"unit_rate"),"Rate"))); } catch(e){ gs.addErrorMessage(String(e.message || e)); current.setAbortAction(true); }})(current, previous);</script>
+        <sys_id>5d3be5050fc1df50a5226dd530d1b2d1</sys_id>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_update_name>sys_script_5d3be5050fc1df50a5226dd530d1b2d1</sys_update_name>
+    </sys_script>
+</record_update>

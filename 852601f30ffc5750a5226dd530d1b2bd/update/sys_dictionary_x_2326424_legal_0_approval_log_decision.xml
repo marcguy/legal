@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+    <sys_dictionary action="INSERT_OR_UPDATE" table="x_2326424_legal_0_approval_log" element="decision">
+        <name>x_2326424_legal_0_approval_log</name>
+        <element>decision</element>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <column_label>Decision</column_label>
+        <internal_type>string</internal_type>
+        <active>true</active>
+        <max_length>255</max_length>
+        <sys_id>593be5050fc1df50a5226dd530d1b2cb</sys_id>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_update_name>sys_dictionary_x_2326424_legal_0_approval_log_decision</sys_update_name>
+        <display>true</display>
+    </sys_dictionary>
+</record_update>

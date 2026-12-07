@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element name="x_2326424_legal_0_doc_version" label="Document Version" type="collection" db_object_id="113be5050fc1df50a5226dd530d1b2c6">
+        <element name="document" type="reference" label="Document" mandatory="true" reference="x_2326424_legal_0_document" />
+        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
+        <element name="version" type="string" label="Version" mandatory="true" max_length="255" />
+        <element name="version_key" type="string" label="Version Key" mandatory="true" max_length="255" unique="true" />
+        <element name="title" type="string" label="Title" max_length="255" display="true" />
+        <element name="attachment_manifest" type="string" label="Source Attachment Manifest" max_length="4000" />
+        <element name="created_by" type="reference" label="Created By" reference="sys_user" />
+        <element name="created_on" type="glide_date_time" label="Created On" />
+    </element>
+</database>

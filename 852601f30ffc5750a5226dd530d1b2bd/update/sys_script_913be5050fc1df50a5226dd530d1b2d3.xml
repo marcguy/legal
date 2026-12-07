@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <collection>x_2326424_legal_0_case_member</collection>
+        <name>Legal: Validate matter membership</name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <active>true</active>
+        <advanced>true</advanced>
+        <when>before</when>
+        <order>50</order>
+        <action_insert>true</action_insert>
+        <action_update>true</action_update>
+        <action_delete>false</action_delete>
+        <script>(function(current, previous){if(current.operation()==="insert")previous=null;try { var legal = new LegalPractice(); if(!legal.canRecord(current,"write"))legal.fail("Only the case lead or legal administrator may manage membership.");current.setValue("membership_key",legal.value(current,"legal_case")+":"+legal.value(current,"member")); } catch(e){ gs.addErrorMessage(String(e.message || e)); current.setAbortAction(true); }})(current, previous);</script>
+        <sys_id>913be5050fc1df50a5226dd530d1b2d3</sys_id>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_update_name>sys_script_913be5050fc1df50a5226dd530d1b2d3</sys_update_name>
+    </sys_script>
+</record_update>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <event_name>x_2326424_legal_0.hearing_changed</event_name>
+        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <table>x_2326424_legal_0_attendee</table>
+        <description>Legal hearing_changed</description>
+        <sys_id>1d3be5050fc1df50a5226dd530d1b2e3</sys_id>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_update_name>sysevent_register_1d3be5050fc1df50a5226dd530d1b2e3</sys_update_name>
+    </sysevent_register>
+</record_update>

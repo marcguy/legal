@@ -2,7 +2,7 @@
     <par_dashboard_widget action="INSERT_OR_UPDATE">
         <canvas display_value="">45e2daf09128435699584048467a7af7</canvas>
         <component display_value="Pie">96abe7e38d8790718022c5630a92176c</component>
-        <component_props>{"headerTitle":"Expenses by Type","showLegend":true,"legendPosition":"bottom","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_expense","filterQuery":"","id":"ds_1"}],"groupBy":[{"groupBy":[{"dataSource":"ds_1","groupByField":"expense_type","isChoice":true}],"maxNumberOfGroups":"ALL","sortBy":"value","sortByOrder":"desc"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"SUM","field":"amount","axisId":"primary"}]}</component_props>
+        <component_props>{"headerTitle":"Expenses by Type (Count)","showLegend":true,"legendPosition":"bottom","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_expense","filterQuery":"","id":"ds_1"}],"groupBy":[{"groupBy":[{"dataSource":"ds_1","groupByField":"expense_type","isChoice":true}],"maxNumberOfGroups":"ALL","sortBy":"value","sortByOrder":"desc"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"COUNT","axisId":"primary"}]}</component_props>
         <h>16</h>
         <name/>
         <required_translations>[{"comment":"","message":"Expenses by Type","code":"PAR_DASHBOARD.203d1edacafd4880bb39708e02ea6a50.1512afe93d4f4f4e9c394a1324f40032"}]</required_translations>
