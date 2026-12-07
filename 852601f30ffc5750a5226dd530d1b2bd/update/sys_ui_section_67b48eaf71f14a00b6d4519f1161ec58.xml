@@ -7,11 +7,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>dffea87a0e35412c93d0715cbdbe55be</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -21,12 +21,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>005edfbf7aec4df68bb55236c350057d</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>expense_charges</element>
@@ -35,12 +35,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>b7b02db31b2a4bf3a6ba0cc43843c7b0</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>subtotal</element>
@@ -49,12 +49,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>e45cb4c2008e4c228967a2764336d14e</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>tax_rate</element>
@@ -63,12 +63,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>3cde9507745a411bad5a6f12e61a2680</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
@@ -77,11 +77,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>2b5a00a538484a9890ab50efcc4e1cbc</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -91,12 +91,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>a9c579d14c24486d95b482ceedf7f8d3</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>total_amount</element>
@@ -105,12 +105,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>badb851b9d994cfbb81c6c4d3044c7d2</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>payment_received</element>
@@ -119,12 +119,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>af4ac09199484f10995948667ea2cacc</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>balance_due</element>
@@ -133,12 +133,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>b72fa78ba8e8478bbf5a4dd6382ec85f</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
@@ -147,11 +147,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>c62f805260074116b991fd2d4b969825</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -161,12 +161,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>f9aac2a7585e4c07a4da346e819b1fd7</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>generated_by</element>
@@ -175,18 +175,46 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>753c4f4bf8874fc99611eb4f9557043d</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>billing_currency</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:23</sys_created_on>
+            <sys_id>113be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>generation_error</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:23</sys_created_on>
+            <sys_id>513be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Financial Summary" display_value="Financial Summary" name="x_2326424_legal_0_invoice" sys_domain="global" view="Default view">67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Financial Summary</caption>
             <header>false</header>
             <name>x_2326424_legal_0_invoice</name>
-            <roles />
+            <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:05:04</sys_created_on>
@@ -195,31 +223,17 @@
             <sys_id>67b48eaf71f14a00b6d4519f1161ec58</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_invoice</sys_name>
-            <sys_overrides />
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy />
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_67b48eaf71f14a00b6d4519f1161ec58</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:04</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <title>false</title>
             <view display_value="Default view" name="NULL">Default view</view>
-            <view_name />
+            <view_name/>
         </sys_ui_section>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
-            <element>billing_currency</element>
-            <position>13</position>
-            <type>element</type>
-            <sys_id>113be5050fc1df50a5226dd530d1b2de</sys_id>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>67b48eaf71f14a00b6d4519f1161ec58</sys_ui_section>
-            <element>generation_error</element>
-            <position>14</position>
-            <type>element</type>
-            <sys_id>513be5050fc1df50a5226dd530d1b2de</sys_id>
-        </sys_ui_element>
     </sys_ui_section>
 </record_update>

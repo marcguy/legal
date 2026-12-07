@@ -4,13 +4,13 @@
             <element>.begin_split</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>7334cf7ca206484f9905acd5713f9e58</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>legal_case</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>778e7ee66dec484ebc04d6b994512260</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>task_type</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>20cb53955b644585bc90afd9cf4a403f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>billable</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>847a7325d8004f98a5b3cac9815bb702</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>.split</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>51ba0505cbcc42daa8cd42f56da204b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>estimated_hours</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>79b972bbefed4d22ae708b584063885a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>actual_hours</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>2e6298e1eaea4cf0ae92981237092eb0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>hourly_rate</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>25ddb9474ec445a3b887a827c495fb46</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>.end_split</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>f4dbd84544a24cdcb61146be88d1eba6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -130,13 +130,13 @@
             <element>total_cost</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>f64adfe2cb604bdea40eedff05d9db00</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -144,13 +144,13 @@
             <element>due_date_task</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:32</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:13</sys_created_on>
             <sys_id>20c3a8da314f454fa97d7ba3f7c871e0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Task Details" display_value="Task Details" name="x_2326424_legal_0_task" sys_domain="global" view="Default view">9dc72398eb034d2eb1746c71e9579927</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:32</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -168,9 +168,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_task</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_9dc72398eb034d2eb1746c71e9579927</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:05</sys_updated_on>

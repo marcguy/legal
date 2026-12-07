@@ -1,17 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
     <sys_security_acl action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_onboarding</name>
-        <operation>read</operation>
-        <type>record</type>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <active>true</active>
-        <advanced>true</advanced>
         <admin_overrides>true</admin_overrides>
-        <script>answer = new LegalPractice().canRecord(current, "read");</script>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
         <description>Legal matter and lifecycle access</description>
-        <sys_id>593be5050fc1df50a5226dd530d1b2d7</sys_id>
+        <local_or_existing/>
+        <name>x_2326424_legal_0_onboarding</name>
+        <operation display_value="read">read</operation>
+        <script><![CDATA[answer = new LegalPractice().canRecord(current, "read");]]></script>
+        <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 13:12:15</sys_created_on>
+        <sys_id>593be5050fc1df50a5226dd530d1b2d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2326424_legal_0_onboarding</sys_name>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_security_acl_593be5050fc1df50a5226dd530d1b2d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 13:12:15</sys_updated_on>
+        <type display_value="record">record</type>
     </sys_security_acl>
 </record_update>

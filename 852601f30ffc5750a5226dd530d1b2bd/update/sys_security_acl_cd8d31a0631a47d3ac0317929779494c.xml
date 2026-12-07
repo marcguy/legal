@@ -3,25 +3,25 @@
         <active>true</active>
         <admin_overrides>true</admin_overrides>
         <advanced>true</advanced>
-        <applies_to />
-        <condition />
-        <controlled_by_refs />
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
         <decision_type>allow</decision_type>
         <description>Legal matter and lifecycle access</description>
         <local_or_existing>Existing</local_or_existing>
         <name>x_2326424_legal_0_invoice</name>
         <operation display_value="delete">delete</operation>
-        <script>answer = new LegalPractice().canRecord(current, "delete");</script>
-        <security_attribute />
+        <script><![CDATA[answer = new LegalPractice().canRecord(current, "delete");]]></script>
+        <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-03 13:04:57</sys_created_on>
         <sys_id>cd8d31a0631a47d3ac0317929779494c</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>x_2326424_legal_0_invoice</sys_name>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <sys_policy />
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_security_acl_cd8d31a0631a47d3ac0317929779494c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:04:57</sys_updated_on>

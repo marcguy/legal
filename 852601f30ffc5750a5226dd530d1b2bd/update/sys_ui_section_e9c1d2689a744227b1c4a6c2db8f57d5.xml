@@ -4,13 +4,13 @@
             <element>.begin_split</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>3ec86cd4851c47299dde0fa9df4ebb0f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>number</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>ae9b033878ca422a89b8ce1542d22943</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>name</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>b78c96f68eb745e3b12f09744bef95dc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>client_type</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>b130ae79ee82436588c67caa00d80421</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>status</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>3a08843e3d9c4b12b553d358d5a8c128</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>.split</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>e0367c4ff54f480e8038c306a000cd25</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>primary_contact</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>aadd2fc39b0343688bf07435605d8946</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>email</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>cd1f08d414a240589dab85872d8c89d7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>phone</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>b25a41776e514fc2ba3e271e8255ef7a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,13 +130,13 @@
             <element>date_onboarded</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>bc7bd9e928b04154867cadebe9031639</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -144,13 +144,13 @@
             <element>.end_split</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>7916b2c46b864124aa1bffbcaf374c0f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -158,13 +158,13 @@
             <element>company_name</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>c49a87f9c8644c778816a0c21bda7e79</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -172,13 +172,13 @@
             <element>tax_id</element>
             <position>12</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>69981c9cb36648f7b6951c3017c17458</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -186,13 +186,13 @@
             <element>assigned_attorney</element>
             <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:15</sys_created_on>
             <sys_id>1da3edd452084e7daaed36722025bfc9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_2326424_legal_0_client" sys_domain="global" view="Default view">e9c1d2689a744227b1c4a6c2db8f57d5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -210,9 +210,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_client</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_e9c1d2689a744227b1c4a6c2db8f57d5</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:06</sys_updated_on>

@@ -7,11 +7,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>ae3560d34f0e48fa9188455b6ad3eee7</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -21,12 +21,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>98a6822b112c4e22871fc0105af3df67</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>attendee</element>
@@ -35,12 +35,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>d6db782de1c44f9c921ad6fa5901cb0b</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>role_type</element>
@@ -49,12 +49,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>970464c3c5d844bcb14ec4425f22f5c9</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
@@ -63,11 +63,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>e4579d8457a94f19bd0815813386f326</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -77,12 +77,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>6fa5d29b365940da8653ef650ad6fcce</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>request_status</element>
@@ -91,12 +91,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>fe30841055ee44e1b8d0be20a905eccb</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>is_available</element>
@@ -105,12 +105,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>b59822d154a1406a92bbadf98e05c120</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
@@ -119,11 +119,11 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>6dab3a9205264eed913c7e786b8d1324</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
@@ -133,12 +133,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>43ce138b14b44f52bbdfc6cd457ade52</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>notification_sent</element>
@@ -147,12 +147,12 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>fa46914f7217421b862dc5f0e1ad17e4</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>response_date</element>
@@ -161,18 +161,60 @@
             <sys_created_on>2026-12-03 13:43:31</sys_created_on>
             <sys_id>883563b16d4d4887bc33be261aeb5fc5</sys_id>
             <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter />
+            <sys_ui_formatter/>
             <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:31</sys_updated_on>
-            <sys_user />
-            <type />
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>attendance_key</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:22</sys_created_on>
+            <sys_id>d53be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:22</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>availability_details</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:22</sys_created_on>
+            <sys_id>193be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:22</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reminder_for</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:22</sys_created_on>
+            <sys_id>593be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Attendee Information" display_value="Attendee Information" name="x_2326424_legal_0_attendee" sys_domain="global" view="Default view">4626df5280ab4e9395eba680ed814da6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:22</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Attendee Information</caption>
             <header>false</header>
             <name>x_2326424_legal_0_attendee</name>
-            <roles />
+            <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:05:02</sys_created_on>
@@ -181,38 +223,17 @@
             <sys_id>4626df5280ab4e9395eba680ed814da6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_attendee</sys_name>
-            <sys_overrides />
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy />
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_4626df5280ab4e9395eba680ed814da6</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:02</sys_updated_on>
-            <sys_user />
+            <sys_user/>
             <title>false</title>
             <view display_value="Default view" name="NULL">Default view</view>
-            <view_name />
+            <view_name/>
         </sys_ui_section>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>4626df5280ab4e9395eba680ed814da6</sys_ui_section>
-            <element>attendance_key</element>
-            <position>12</position>
-            <type>element</type>
-            <sys_id>d53be5050fc1df50a5226dd530d1b2de</sys_id>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>4626df5280ab4e9395eba680ed814da6</sys_ui_section>
-            <element>availability_details</element>
-            <position>13</position>
-            <type>element</type>
-            <sys_id>193be5050fc1df50a5226dd530d1b2de</sys_id>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>4626df5280ab4e9395eba680ed814da6</sys_ui_section>
-            <element>reminder_for</element>
-            <position>14</position>
-            <type>element</type>
-            <sys_id>593be5050fc1df50a5226dd530d1b2de</sys_id>
-        </sys_ui_element>
     </sys_ui_section>
 </record_update>

@@ -1,43 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="bd33e2d0345d4448b4a0baafe804e31c" label="Cost Estimate" name="x_2326424_legal_0_estimate" type="collection">
-        <element default="javascript:global.getNextObjNumberPadded();" label="Estimate Number" name="number" type="string" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Hourly Rate" name="hourly_rate" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Estimated Hours" name="estimated_hours" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
-        <element default="draft" label="Status" max_length="40" name="status" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+    <element audit="true" db_object_id="bd33e2d0345d4448b4a0baafe804e31c" label="estimate" name="x_2326424_legal_0_estimate" type="collection">
+        <element default="javascript:global.getNextObjNumberPadded();" label="Estimate Number" name="number" type="string"/>
+        <element label="Hourly Rate" name="hourly_rate" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true" label="Client Decision Reference" max_length="2000" name="client_decision_reference" type="string"/>
+        <element label="Estimated Hours" name="estimated_hours" type="decimal"/>
+        <element default="draft" label="Status" max_length="40" name="status" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Approved by Client" sequence="3" value="approved_by_client" />
-                <element inactive_on_update="false" label="Revised" sequence="5" value="revised" />
-                <element inactive_on_update="false" label="Rejected by Client" sequence="4" value="rejected_by_client" />
-                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted" />
-                <element inactive_on_update="false" label="Draft" sequence="1" value="draft" />
+                <element inactive_on_update="false" label="Approved by Client" sequence="3" value="approved_by_client"/>
+                <element inactive_on_update="false" label="Revised" sequence="5" value="revised"/>
+                <element inactive_on_update="false" label="Rejected by Client" sequence="4" value="rejected_by_client"/>
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
             </choice>
         </element>
-        <element label="Estimated Expenses" name="estimated_expenses" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Prepared By" max_length="32" name="prepared_by" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
-        <element display="true" label="Estimate Title" mandatory="true" max_length="200" name="estimate_title" type="string" read_only="false" unique="false" />
-        <element label="Estimate Date" max_length="40" name="estimate_date" type="glide_date" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Total Estimate" name="total_estimate" type="decimal" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Valid Until" max_length="40" name="valid_until" type="glide_date" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference" read_only="false" display="false" unique="false" />
+        <element attributes="edge_encryption_enabled=true" label="Client Decision Recorded On" max_length="40" name="accepted_on" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element label="Estimated Expenses" name="estimated_expenses" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Client Decision Recorded By" max_length="32" name="accepted_by" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element label="Prepared By" max_length="32" name="prepared_by" reference="sys_user" type="reference"/>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element display="true" label="Estimate Title" mandatory="true" max_length="200" name="estimate_title" type="string"/>
+        <element attributes="encode_utf8=false" label="Previous Estimate" max_length="32" name="revision_of" reference="x_2326424_legal_0_estimate" type="reference"/>
+        <element label="Estimate Date" max_length="40" name="estimate_date" type="glide_date"/>
+        <element label="Total Estimate" name="total_estimate" type="decimal"/>
+        <element choice="1" default="gbp" label="billing currency" max_length="40" name="billing_currency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cad" sequence="50" value="cad"/>
+                <element inactive_on_update="false" label="Gbp" sequence="10" value="gbp"/>
+                <element inactive_on_update="false" label="Usd" sequence="20" value="usd"/>
+                <element inactive_on_update="false" label="Eur" sequence="30" value="eur"/>
+                <element inactive_on_update="false" label="Aud" sequence="40" value="aud"/>
+            </choice>
+        </element>
+        <element label="Valid Until" max_length="40" name="valid_until" type="glide_date"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
         <index name="index">
-            <element name="legal_case" />
+            <element name="revision_of"/>
         </index>
         <index name="index2">
-            <element name="prepared_by" />
+            <element name="legal_case"/>
         </index>
-        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
-            <choice>
-                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
-            </choice>
-        </element>
-        <element name="revision_of" type="reference" label="Previous Estimate" reference="x_2326424_legal_0_estimate" />
-        <element name="accepted_by" type="reference" label="Client Decision Recorded By" read_only="true" reference="sys_user" />
-        <element name="accepted_on" type="glide_date_time" label="Client Decision Recorded On" read_only="true" />
-        <element name="client_decision_reference" type="string" label="Client Decision Reference" max_length="2000" />
+        <index name="index3">
+            <element name="prepared_by"/>
+        </index>
+        <index name="index4">
+            <element name="accepted_by"/>
+        </index>
     </element>
 </database>

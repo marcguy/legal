@@ -1,32 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_payment" label="Invoice Payment" type="collection" db_object_id="dd3be5050fc1df50a5226dd530d1b2c5">
-        <element name="invoice" type="reference" label="Invoice" mandatory="true" reference="x_2326424_legal_0_invoice" />
-        <element name="amount" type="decimal" label="Amount" mandatory="true" max_length="20" attributes="scale=2" />
-        <element name="payment_date" type="glide_date" label="Payment Date" mandatory="true" />
-        <element name="payment_reference" type="string" label="Payment Reference" mandatory="true" max_length="255" unique="true" display="true" />
-        <element name="recorded_by" type="reference" label="Recorded By" read_only="true" reference="sys_user" />
-        <element name="status" type="choice" label="status" default="posted">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="dd3be5050fc1df50a5226dd530d1b2c5" label="Invoice Payment" max_length="40" name="x_2326424_legal_0_payment" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Payment Date" mandatory="true" max_length="40" name="payment_date" type="glide_date"/>
+        <element choice="1" default="bank_transfer" label="payment method" max_length="40" name="payment_method" type="choice">
             <choice>
-                <element label="Posted" value="posted" sequence="10" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Bank Transfer" sequence="10" value="bank_transfer"/>
+                <element inactive_on_update="false" label="Other" sequence="50" value="other"/>
+                <element inactive_on_update="false" label="Cash" sequence="20" value="cash"/>
+                <element inactive_on_update="false" label="Check" sequence="30" value="check"/>
+                <element inactive_on_update="false" label="Credit Card" sequence="40" value="credit_card"/>
             </choice>
         </element>
-        <element name="payment_method" type="choice" label="payment method" default="bank_transfer">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Payment Reference" mandatory="true" max_length="255" name="payment_reference" type="string" unique="true"/>
+        <element choice="1" default="gbp" label="billing currency" max_length="40" name="billing_currency" type="choice">
             <choice>
-                <element label="Bank Transfer" value="bank_transfer" sequence="10" inactive_on_update="false" />
-                <element label="Cash" value="cash" sequence="20" inactive_on_update="false" />
-                <element label="Check" value="check" sequence="30" inactive_on_update="false" />
-                <element label="Credit Card" value="credit_card" sequence="40" inactive_on_update="false" />
-                <element label="Other" value="other" sequence="50" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Eur" sequence="30" value="eur"/>
+                <element inactive_on_update="false" label="Aud" sequence="40" value="aud"/>
+                <element inactive_on_update="false" label="Gbp" sequence="10" value="gbp"/>
+                <element inactive_on_update="false" label="Cad" sequence="50" value="cad"/>
+                <element inactive_on_update="false" label="Usd" sequence="20" value="usd"/>
             </choice>
         </element>
-        <element name="billing_currency" type="choice" label="billing currency" default="gbp">
+        <element attributes="encode_utf8=false" label="Invoice" mandatory="true" max_length="32" name="invoice" reference="x_2326424_legal_0_invoice" type="reference"/>
+        <element attributes="encode_utf8=false" label="Recorded By" max_length="32" name="recorded_by" read_only="true" read_only_option="instance_configured" reference="sys_user" type="reference"/>
+        <element attributes="scale=2" label="Amount" mandatory="true" max_length="20" name="amount" type="decimal"/>
+        <element choice="1" default="posted" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="20" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="30" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="40" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="50" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Posted" sequence="10" value="posted"/>
             </choice>
         </element>
+        <index name="index">
+            <element name="invoice"/>
+        </index>
+        <index name="index2" unique="true">
+            <element name="payment_reference"/>
+        </index>
+        <index name="index3">
+            <element name="recorded_by"/>
+        </index>
     </element>
 </database>

@@ -3,7 +3,7 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:11</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>490a4391df5e4c88b783c0bc58e7efb2</sys_id>
@@ -12,12 +12,12 @@
             <sys_ui_form display_value="x_2326424_legal_0_expense" name="x_2326424_legal_0_expense" sys_domain="global" view="Default view">d0eb2adf0e0043c98bdfc46d193c6248</sys_ui_form>
             <sys_ui_section caption="Expense Details" display_value="Expense Details" name="x_2326424_legal_0_expense" sys_domain="global" view="Default view">a05022e628fb4829a4f6ebf52d95a6a0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:11</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:30</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:11</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>2ec4ff2bfb6641e29778c34eb374d4af</sys_id>
@@ -26,7 +26,7 @@
             <sys_ui_form display_value="x_2326424_legal_0_expense" name="x_2326424_legal_0_expense" sys_domain="global" view="Default view">d0eb2adf0e0043c98bdfc46d193c6248</sys_ui_form>
             <sys_ui_section caption="Notes" display_value="Notes" name="x_2326424_legal_0_expense" sys_domain="global" view="Default view">86b11b4123184e3aa18c650ee79e8f24</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:30</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:11</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_2326424_legal_0_expense</name>
@@ -40,9 +40,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_expense</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_form_sections_d0eb2adf0e0043c98bdfc46d193c6248</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:02</sys_updated_on>
