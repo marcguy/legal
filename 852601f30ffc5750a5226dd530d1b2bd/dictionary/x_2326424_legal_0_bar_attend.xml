@@ -1,13 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_bar_attend" label="Counsel Attendance" type="collection" db_object_id="553be5050fc1df50a5226dd530d1b2e6">
-        <element name="booking" type="reference" label="Counsel Booking" mandatory="true" reference="x_2326424_legal_0_counsel_book" unique="true" />
-        <element name="legal_case" type="reference" label="Legal Case" read_only="true" reference="x_2326424_legal_0_case" />
-        <element name="barrister" type="reference" label="Barrister" read_only="true" reference="x_2326424_legal_0_barrister" />
-        <element name="attended" type="boolean" label="Attended" />
-        <element name="check_in" type="glide_date_time" label="Actual Arrival" />
-        <element name="check_out" type="glide_date_time" label="Actual Departure" />
-        <element name="actual_hours" type="decimal" label="Actual Attendance Hours" max_length="20" read_only="true" attributes="scale=2" />
-        <element name="absence_reason" type="string" label="Absence Reason" max_length="4000" />
-        <element name="notes" type="string" label="Attendance Notes" max_length="4000" />
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="553be5050fc1df50a5226dd530d1b2e6" label="Counsel Attendance" max_length="40" name="x_2326424_legal_0_bar_attend" type="collection">
+        <element attributes="encode_utf8=false" label="Barrister" max_length="32" name="barrister" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_barrister" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Absence Reason" max_length="4000" name="absence_reason" type="string"/>
+        <element label="Attended" max_length="40" name="attended" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Attendance Notes" max_length="4000" name="notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Actual Arrival" max_length="40" name="check_in" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Counsel Booking" mandatory="true" max_length="32" name="booking" reference="x_2326424_legal_0_counsel_book" type="reference" unique="true"/>
+        <element attributes="edge_encryption_enabled=true" label="Actual Departure" max_length="40" name="check_out" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Legal Case" max_length="32" name="legal_case" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_case" type="reference"/>
+        <element attributes="scale=2" label="Actual Attendance Hours" max_length="20" name="actual_hours" read_only="true" read_only_option="instance_configured" type="decimal"/>
+        <index name="index">
+            <element name="barrister"/>
+        </index>
+        <index name="index2">
+            <element name="booking"/>
+        </index>
+        <index name="index3">
+            <element name="legal_case"/>
+        </index>
     </element>
 </database>

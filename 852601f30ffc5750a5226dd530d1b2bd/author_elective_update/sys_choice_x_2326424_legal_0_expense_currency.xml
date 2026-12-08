@@ -6,318 +6,115 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:04:53</sys_created_on>
+            <sys_id>142e6c5fae1642cf98487d0a6ae6b966</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>currency</sys_name>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy />
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_choice_x_2326424_legal_0_expense_currency</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:04:53</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>currency</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>USD</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>1</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>9824c6850f85df50a5226dd530d1b29a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>usd</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>currency</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>GBP</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>2</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>5024c6850f85df50a5226dd530d1b29c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>gbp</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>currency</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>EUR</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>3</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>1824c6850f85df50a5226dd530d1b29d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>eur</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>currency</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>CAD</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>4</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>dc24c6850f85df50a5226dd530d1b29e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>cad</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>currency</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>AUD</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>5</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>9424c6850f85df50a5226dd530d1b2a0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>aud</value>
         </sys_choice>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>gbp</value>
-        <language>en</language>
-        <label>Gbp</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>993be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>eur</value>
-        <language>en</language>
-        <label>Eur</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>d93be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>usd</value>
-        <language>en</language>
-        <label>Usd</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>1d3be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>chf</value>
-        <language>en</language>
-        <label>Chf</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>5d3be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>aed</value>
-        <language>en</language>
-        <label>Aed</label>
-        <sequence>50</sequence>
-        <inactive>false</inactive>
-        <sys_id>9d3be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>sar</value>
-        <language>en</language>
-        <label>Sar</label>
-        <sequence>60</sequence>
-        <inactive>false</inactive>
-        <sys_id>dd3be5050fc1df50a5226dd530d1b2f8</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>qar</value>
-        <language>en</language>
-        <label>Qar</label>
-        <sequence>70</sequence>
-        <inactive>false</inactive>
-        <sys_id>113be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>zar</value>
-        <language>en</language>
-        <label>Zar</label>
-        <sequence>80</sequence>
-        <inactive>false</inactive>
-        <sys_id>513be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>sek</value>
-        <language>en</language>
-        <label>Sek</label>
-        <sequence>90</sequence>
-        <inactive>false</inactive>
-        <sys_id>913be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>nok</value>
-        <language>en</language>
-        <label>Nok</label>
-        <sequence>100</sequence>
-        <inactive>false</inactive>
-        <sys_id>d13be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>dkk</value>
-        <language>en</language>
-        <label>Dkk</label>
-        <sequence>110</sequence>
-        <inactive>false</inactive>
-        <sys_id>153be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>pln</value>
-        <language>en</language>
-        <label>Pln</label>
-        <sequence>120</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>czk</value>
-        <language>en</language>
-        <label>Czk</label>
-        <sequence>130</sequence>
-        <inactive>false</inactive>
-        <sys_id>953be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>huf</value>
-        <language>en</language>
-        <label>Huf</label>
-        <sequence>140</sequence>
-        <inactive>false</inactive>
-        <sys_id>d53be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>ron</value>
-        <language>en</language>
-        <label>Ron</label>
-        <sequence>150</sequence>
-        <inactive>false</inactive>
-        <sys_id>193be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>try</value>
-        <language>en</language>
-        <label>Try</label>
-        <sequence>160</sequence>
-        <inactive>false</inactive>
-        <sys_id>593be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>ils</value>
-        <language>en</language>
-        <label>Ils</label>
-        <sequence>170</sequence>
-        <inactive>false</inactive>
-        <sys_id>993be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>aud</value>
-        <language>en</language>
-        <label>Aud</label>
-        <sequence>180</sequence>
-        <inactive>false</inactive>
-        <sys_id>d93be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>currency</element>
-        <value>cad</value>
-        <language>en</language>
-        <label>Cad</label>
-        <sequence>190</sequence>
-        <inactive>false</inactive>
-        <sys_id>1d3be5050fc1df50a5226dd530d1b2f9</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
     </sys_choice>
 </record_update>

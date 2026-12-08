@@ -1,46 +1,100 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_counsel_book</name>
-        <element>status</element>
-        <value>provisional</value>
-        <language>en</language>
-        <label>Provisional</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>d13be5050fc1df50a5226dd530d1b2ee</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_counsel_book</name>
-        <element>status</element>
-        <value>confirmed</value>
-        <language>en</language>
-        <label>Confirmed</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>153be5050fc1df50a5226dd530d1b2ee</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_counsel_book</name>
-        <element>status</element>
-        <value>cancelled</value>
-        <language>en</language>
-        <label>Cancelled</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2ee</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_counsel_book</name>
-        <element>status</element>
-        <value>completed</value>
-        <language>en</language>
-        <label>Completed</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>953be5050fc1df50a5226dd530d1b2ee</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="status" table="x_2326424_legal_0_counsel_book" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:49</sys_created_on>
+            <sys_id>0bf386050f85df50a5226dd530d1b2c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>status</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_counsel_book_status</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:49</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Provisional</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8ff386050f85df50a5226dd530d1b2c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:49</sys_updated_on>
+            <value>provisional</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Confirmed</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cff386050f85df50a5226dd530d1b2c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:49</sys_updated_on>
+            <value>confirmed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cancelled</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>03f386050f85df50a5226dd530d1b2c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:49</sys_updated_on>
+            <value>cancelled</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>43f386050f85df50a5226dd530d1b2c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:49</sys_updated_on>
+            <value>completed</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

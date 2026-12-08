@@ -1,19 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_form_sections form_id="d13be5050fc1df50a5226dd530d1b2e5" sys_domain="global" table="x_2326424_legal_0_approval_log" version="3">
         <sys_ui_form_section action="INSERT_OR_UPDATE">
-            <sys_id>153be5050fc1df50a5226dd530d1b2e5</sys_id>
-            <sys_ui_form>d13be5050fc1df50a5226dd530d1b2e5</sys_ui_form>
-            <sys_ui_section>d13be5050fc1df50a5226dd530d1b2e3</sys_ui_section>
             <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>153be5050fc1df50a5226dd530d1b2e5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2326424_legal_0_approval_log" name="x_2326424_legal_0_approval_log" sys_domain="global" view="Default view">d13be5050fc1df50a5226dd530d1b2e5</sys_ui_form>
+            <sys_ui_section caption="Approval History" display_value="Approval History" name="x_2326424_legal_0_approval_log" sys_domain="global" view="Default view">d13be5050fc1df50a5226dd530d1b2e3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:22</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
-            <sys_id>d13be5050fc1df50a5226dd530d1b2e5</sys_id>
             <name>x_2326424_legal_0_approval_log</name>
-            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <roles/>
             <sys_class_name>sys_ui_form</sys_class_name>
-            <view>Default view</view>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:12:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d13be5050fc1df50a5226dd530d1b2e5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_approval_log</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_form_sections_d13be5050fc1df50a5226dd530d1b2e5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:12:22</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
         </sys_ui_form>
     </sys_ui_form_sections>
 </record_update>

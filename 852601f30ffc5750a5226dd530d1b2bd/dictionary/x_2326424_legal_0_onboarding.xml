@@ -1,18 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_onboarding" label="Client Onboarding Task" type="collection" db_object_id="913be5050fc1df50a5226dd530d1b2c6">
-        <element name="client" type="reference" label="Client" mandatory="true" reference="x_2326424_legal_0_client" />
-        <element name="title" type="string" label="Checklist Item" mandatory="true" max_length="255" display="true" />
-        <element name="assigned_to" type="reference" label="Assigned To" mandatory="true" reference="sys_user" />
-        <element name="due_date" type="glide_date" label="Due Date" />
-        <element name="checklist_key" type="string" label="Checklist Key" max_length="255" unique="true" />
-        <element name="attachment_required" type="boolean" label="Attachment Required" />
-        <element name="completed_on" type="glide_date_time" label="Completed On" read_only="true" />
-        <element name="notes" type="string" label="Notes" max_length="4000" />
-        <element name="status" type="choice" label="status" default="open">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="913be5050fc1df50a5226dd530d1b2c6" label="Client Onboarding Task" max_length="40" name="x_2326424_legal_0_onboarding" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Checklist Item" mandatory="true" max_length="255" name="title" type="string"/>
+        <element label="Attachment Required" max_length="40" name="attachment_required" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Assigned To" mandatory="true" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Completed On" max_length="40" name="completed_on" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Due Date" max_length="40" name="due_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="4000" name="notes" type="string"/>
+        <element choice="1" default="open" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Open" value="open" sequence="10" inactive_on_update="false" />
-                <element label="Completed" value="completed" sequence="20" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Open" sequence="10" value="open"/>
+                <element inactive_on_update="false" label="Completed" sequence="20" value="completed"/>
             </choice>
         </element>
+        <element attributes="encode_utf8=false" label="Client" mandatory="true" max_length="32" name="client" reference="x_2326424_legal_0_client" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Checklist Key" max_length="255" name="checklist_key" type="string" unique="true"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2" unique="true">
+            <element name="checklist_key"/>
+        </index>
+        <index name="index3">
+            <element name="client"/>
+        </index>
     </element>
 </database>

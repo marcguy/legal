@@ -1,20 +1,59 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action">
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
     <sys_ui_action action="INSERT_OR_UPDATE">
-        <table>x_2326424_legal_0_invoice</table>
         <action_name>legal_generateInvoice</action_name>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <name>Generate Invoice Lines</name>
         <active>true</active>
         <client>false</client>
-        <form_button>true</form_button>
-        <show_insert>false</show_insert>
-        <show_update>true</show_update>
-        <order>200</order>
+        <client_script_v2/>
+        <comments/>
         <condition>current.canWrite() &amp;&amp; current.getValue("status")==="draft"</condition>
-        <script>try { var legal=new LegalPractice(); var id=legal.generateInvoice(current); if("generateInvoice"==="reviseEstimate" &amp;&amp; id &amp;&amp; id!==current.getUniqueValue()) action.setRedirectURL("x_2326424_legal_0_invoice.do?sys_id="+id); else action.setRedirectURL(current); gs.addInfoMessage("Generate Invoice Lines completed."); } catch(e){gs.addErrorMessage(String(e.message||e));action.setRedirectURL(current);}</script>
-        <sys_id>913be5050fc1df50a5226dd530d1b2db</sys_id>
+        <form_action>false</form_action>
+        <form_button>true</form_button>
+        <form_button_icon/>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_button_icon/>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Generate Invoice Lines</name>
+        <onclick/>
+        <order>200</order>
+        <script><![CDATA[try { var legal=new LegalPractice(); var id=legal.generateInvoice(current); if("generateInvoice"==="reviseEstimate" && id && id!==current.getUniqueValue()) action.setRedirectURL("x_2326424_legal_0_invoice.do?sys_id="+id); else action.setRedirectURL(current); gs.addInfoMessage("Generate Invoice Lines completed."); } catch(e){gs.addErrorMessage(String(e.message||e));action.setRedirectURL(current);}]]></script>
+        <show_form_icon_only>false</show_form_icon_only>
+        <show_insert>false</show_insert>
+        <show_list_icon_only>false</show_list_icon_only>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
         <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 13:12:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>913be5050fc1df50a5226dd530d1b2db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Generate Invoice Lines</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_ui_action_913be5050fc1df50a5226dd530d1b2db</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 13:12:21</sys_updated_on>
+        <table>x_2326424_legal_0_invoice</table>
+        <ui11_compatible>false</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
     </sys_ui_action>
 </record_update>

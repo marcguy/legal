@@ -1,19 +1,75 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_action">
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
     <sysevent_email_action action="INSERT_OR_UPDATE">
-        <name>Legal: Hearing reminder</name>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
         <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category/>
         <collection>x_2326424_legal_0_attendee</collection>
-        <generation_type>event</generation_type>
-        <event_name>x_2326424_legal_0.hearing_reminder</event_name>
-        <recipient_fields />
-        <event_parm_1>true</event_parm_1>
+        <condition/>
         <content_type>text/html</content_type>
+        <default_digest>false</default_digest>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html/>
+        <digest_separator_text/>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digest_type/>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>x_2326424_legal_0.hearing_reminder</event_name>
+        <event_parm_1>true</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>event</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item/>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<p>Your hearing is due within 24 hours. Review its current time and location.</p><p>${URI_REF}</p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Legal: Hearing reminder</name>
+        <omit_watermark>false</omit_watermark>
+        <order/>
+        <push_message_only>false</push_message_only>
+        <recipient_fields/>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>false</send_self>
+        <sms_alternate/>
+        <style/>
         <subject>Hearing reminder: ${hearing.hearing_title}</subject>
-        <message_html>&lt;p&gt;Your hearing is due within 24 hours. Review its current time and location.&lt;/p&gt;&lt;p&gt;${URI_REF}&lt;/p&gt;</message_html>
-        <sys_id>113be5050fc1df50a5226dd530d1b2e4</sys_id>
+        <subscribable>false</subscribable>
         <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 13:12:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>113be5050fc1df50a5226dd530d1b2e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Legal: Hearing reminder</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sysevent_email_action_113be5050fc1df50a5226dd530d1b2e4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 13:12:24</sys_updated_on>
+        <sys_version/>
+        <template/>
+        <type/>
+        <weight/>
     </sysevent_email_action>
 </record_update>

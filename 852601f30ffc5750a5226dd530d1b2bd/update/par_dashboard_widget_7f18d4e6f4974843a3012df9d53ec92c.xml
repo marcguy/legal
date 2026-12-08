@@ -5,7 +5,7 @@
         <component_props>{"headerTitle":"New Cases Trend","dataSources":[{"sourceType":"table","tableOrViewName":"x_2326424_legal_0_case","filterQuery":"","id":"ds_1"}],"metrics":[{"dataSource":"ds_1","aggregateFunction":"COUNT","axisId":"primary","id":"metric_1"}],"trendBy":{"trendByFrequency":"date","trendByFields":[{"field":"sys_created_on","metric":"metric_1"}]}}</component_props>
         <h>16</h>
         <name/>
-        <required_translations/>
+        <required_translations>[{"comment":"","message":"New Cases Trend","code":"PAR_DASHBOARD.203d1edacafd4880bb39708e02ea6a50.7f18d4e6f4974843a3012df9d53ec92c"}]</required_translations>
         <stored_component/>
         <sys_class_name>par_dashboard_widget</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -16,9 +16,9 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>par_dashboard_widget_7f18d4e6f4974843a3012df9d53ec92c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:43:19</sys_updated_on>
