@@ -175,8 +175,18 @@ LegalPractice.prototype = {
         if (!log.insert()) this.fail('Approval history could not be recorded.');
     },
     sum: function (table, field, query) {
-        var a = new GlideAggregate(this.table(table)); a.addEncodedQuery(query); a.addAggregate('SUM', field); a.query();
+        var a = new GlideAggregate(this.table(table)); a.addEncodedQuery(query); a.addAggregate('SUM', field); a.setGroup(false); a.query();
         return a.next() ? Number(a.getAggregate('SUM', field) || 0) : 0;
+    },
+    refreshInvoice: function (invoiceId) {
+        var r=this.record('invoice',invoiceId);if(!r)return;
+        this.validateInvoice(r,this.record('invoice',invoiceId));
+        if(!r.update())this.fail('Invoice totals could not be refreshed.');
+    },
+    refreshEstimate: function (estimateId) {
+        var r=this.record('estimate',estimateId);if(!r)return;
+        this.validateEstimate(r,this.record('estimate',estimateId));
+        if(!r.update())this.fail('Estimate total could not be refreshed.');
     },
     rollup: function (caseId, taskId) {
         var c = this.record('case', caseId); if (!c) return;
@@ -268,7 +278,8 @@ LegalPractice.prototype = {
                 }
             }
         } catch(e) {r.setValue('generation_error',String(e.message||e));r.update();throw e;}
-        r.update();return r.getUniqueValue();
+        this.validateInvoice(r,this.record('invoice',r.getUniqueValue()));
+        if(!r.update())this.fail('Invoice totals could not be saved.');return r.getUniqueValue();
     },
     validateInvoiceLine: function(r,previous){
         var inv=this.record('invoice',this.value(r,'invoice'));

@@ -11,7 +11,7 @@
         <action_insert>true</action_insert>
         <action_update>true</action_update>
         <action_delete>true</action_delete>
-        <script>(function(current){var e=new LegalPractice().record("estimate",current.getValue("estimate"));if(e)e.update();})(current);</script>
+        <script>(function(current){new LegalPractice().refreshEstimate(current.getValue("estimate"));})(current);</script>
         <sys_id>9d3be5050fc1df50a5226dd530d1b2d1</sys_id>
         <sys_class_name>sys_script</sys_class_name>
         <sys_update_name>sys_script_9d3be5050fc1df50a5226dd530d1b2d1</sys_update_name>

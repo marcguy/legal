@@ -100,12 +100,12 @@
     });
     rule('estimate','Calculate and protect estimate',guarded('legal.validateEstimate(current,previous);'),'before',true,true);
     rule('est_line','Calculate estimate line',guarded('var e=legal.record("estimate",legal.value(current,"estimate"));if(!e || legal.value(e,"status")!=="draft" || !legal.canCase(legal.value(e,"legal_case")))legal.fail("Only draft estimates can be edited by their case team.");if(previous && previous.getValue("estimate")!==current.getValue("estimate"))legal.fail("Cannot move estimate lines.");current.setValue("line_amount",legal.money(legal.number(legal.value(current,"quantity"),"Quantity")*legal.number(legal.value(current,"unit_rate"),"Rate")));'),'before',true,true,true);
-    rule('est_line','Refresh estimate total','(function(current){var e=new LegalPractice().record("estimate",current.getValue("estimate"));if(e)e.update();})(current);','after',true,true,true);
+    rule('est_line','Refresh estimate total','(function(current){new LegalPractice().refreshEstimate(current.getValue("estimate"));})(current);','after',true,true,true);
     rule('invoice_line','Validate invoice source',guarded('legal.validateInvoiceLine(current,previous);'),'before',true,true);
-    rule('invoice_line','Lock invoiced source','(function(current){var legal=new LegalPractice();legal.linkInvoiceSource(current);var i=legal.record("invoice",current.getValue("invoice"));if(i)i.update();})(current);','after',true,false);
+    rule('invoice_line','Lock invoiced source','(function(current){var legal=new LegalPractice();legal.linkInvoiceSource(current);legal.refreshInvoice(current.getValue("invoice"));})(current);','after',true,false);
     rule('invoice_line','Retain invoice lines',guarded('legal.fail("Invoice lines are immutable.");'),'before',false,false,true);
     rule('payment','Validate payment',guarded('legal.validatePayment(current,previous);'),'before',true,true);
-    rule('payment','Refresh invoice balance','(function(current){var i=new LegalPractice().record("invoice",current.getValue("invoice"));if(i)i.update();})(current);','after',true,false);
+    rule('payment','Refresh invoice balance','(function(current){new LegalPractice().refreshInvoice(current.getValue("invoice"));})(current);','after',true,false);
     ['invoice','payment','approval_log','doc_version'].forEach(function(t){rule(t,'Retain audit record',guarded('legal.fail("Audit and financial records cannot be deleted.");'),'before',false,false,true);});
     rule('invoice','Refresh case finance','(function(current){new LegalPractice().rollup(current.getValue("legal_case"));})(current);','after',true,true);
     rule('hearing','Validate hearing',guarded('legal.validateHearing(current,previous);'),'before',true,true);

@@ -31,6 +31,7 @@ class Record {
     isValidField(){return true;}operation(){return 'update';}
 }
 class Aggregate extends Record{
+    setGroup(v){this.group=v;}
     addAggregate(op,f){this.aggregate=[op,f];}
     query(){super.query();const rows=this.rows;const [op,f]=this.aggregate;this.result=op==='MAX'?Math.max(0,...rows.map(x=>Number(x[f]||0))):rows.reduce((n,x)=>n+Number(x[f]||0),0);this.rows=[{}];this.position=-1;}
     getAggregate(){return value(this.result);}
@@ -185,4 +186,16 @@ test('client-charge conversion is repeatable and uses sell price, never counsel 
 test('jurisdiction and deadline changes require renewed review',()=>{
     const {c,i}=counselMatter();i.setValue('status','accepted');i.update();const prev=clone(c);c.setValue('jurisdiction_ref','new-jurisdiction');assert.throws(()=>counsel.validateMatterContext(c,prev),/active counsel/);
     const d=row('deadline',{legal_case:prev.getUniqueValue(),due_date:'2026-12-10 10:00:00',deadline_source:'Human-reviewed source',verification_status:'verified',verified_by:'reviewer'}),p=clone(d);d.setValue('due_date','2026-12-11 10:00:00');counsel.validateDeadline(d,p);assert.equal(d.getValue('verification_status'),'unverified');assert.equal(d.getValue('verified_by'),'');
+});
+
+test('parent refresh persists multiple line totals and payment balances without a parent edit',()=>{
+    roles.add('x_2326424_legal_0.legal_finance');const c=matter();
+    const e=row('estimate',{legal_case:c.getUniqueValue(),status:'draft',billing_currency:'gbp',total_estimate:'0'});
+    row('est_line',{estimate:e.getUniqueValue(),line_amount:'150'});row('est_line',{estimate:e.getUniqueValue(),line_amount:'275'});
+    legal.refreshEstimate(e.getUniqueValue());e.get(e.getUniqueValue());assert.equal(e.getValue('total_estimate'),'425.00');
+    const i=row('invoice',{legal_case:c.getUniqueValue(),client:'client1',status:'draft',billing_currency:'gbp',tax_rate:'0',total_amount:'0',invoice_number:'DEMO-1'});
+    row('invoice_line',{invoice:i.getUniqueValue(),line_type:'time',line_amount:'150'});row('invoice_line',{invoice:i.getUniqueValue(),line_type:'time',line_amount:'275'});
+    legal.refreshInvoice(i.getUniqueValue());i.get(i.getUniqueValue());assert.equal(i.getValue('total_amount'),'425.00');
+    i.setValue('status','sent');i.update();row('payment',{invoice:i.getUniqueValue(),amount:'125',status:'posted'});
+    legal.refreshInvoice(i.getUniqueValue());i.get(i.getUniqueValue());assert.equal(i.getValue('balance_due'),'300.00');assert.equal(i.getValue('status'),'partially_paid');
 });
