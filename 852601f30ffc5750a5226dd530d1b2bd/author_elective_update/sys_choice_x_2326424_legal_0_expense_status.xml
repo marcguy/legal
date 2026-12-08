@@ -6,187 +6,115 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:04:54</sys_created_on>
+            <sys_id>af96efefe1ad4f9fbde539dfae1bf616</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>status</sys_name>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
-            <sys_policy />
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_choice_x_2326424_legal_0_expense_status</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:04:54</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>status</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>Draft</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>1</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>d8240a850f85df50a5226dd530d1b22b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>draft</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>status</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>Submitted</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>2</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>90240a850f85df50a5226dd530d1b22d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>submitted</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>status</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>Approved</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>3</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>58240a850f85df50a5226dd530d1b22e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>approved</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>status</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>Rejected</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>4</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>10240a850f85df50a5226dd530d1b230</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>rejected</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value />
+            <dependent_value/>
             <element>status</element>
-            <hint />
+            <hint/>
             <inactive>false</inactive>
             <label>Paid</label>
             <language>en</language>
             <name>x_2326424_legal_0_expense</name>
             <sequence>5</sequence>
-            <synonyms />
+            <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-03 13:43:24</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>d4240a850f85df50a5226dd530d1b231</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:43:24</sys_updated_on>
             <value>paid</value>
         </sys_choice>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>draft</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Draft</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>513be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>submitted</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Submitted</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>913be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>approved</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Approved</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>d13be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>rejected</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Rejected</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>153be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>paid</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Paid</label>
-        <sequence>50</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_expense</name>
-        <element>status</element>
-        <value>invoiced</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Invoiced</label>
-        <sequence>60</sequence>
-        <inactive>false</inactive>
-        <sys_id>953be5050fc1df50a5226dd530d1b2cf</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
     </sys_choice>
 </record_update>

@@ -1,54 +1,100 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_client</name>
-        <element>conflict_status</element>
-        <value>not_reviewed</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Not Reviewed</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>593be5050fc1df50a5226dd530d1b2d0</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_client</name>
-        <element>conflict_status</element>
-        <value>in_review</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>In Review</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>993be5050fc1df50a5226dd530d1b2d0</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_client</name>
-        <element>conflict_status</element>
-        <value>cleared</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Cleared</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>d93be5050fc1df50a5226dd530d1b2d0</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_client</name>
-        <element>conflict_status</element>
-        <value>conflict_identified</value>
-        <language>en</language>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <label>Conflict Identified</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>1d3be5050fc1df50a5226dd530d1b2d0</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="conflict_status" table="x_2326424_legal_0_client" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>conflict_status</element>
+            <name>x_2326424_legal_0_client</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:55</sys_created_on>
+            <sys_id>ab80b58d0fc1df50a5226dd530d1b274</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>conflict_status</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_client_conflict_status</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:55</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Not Reviewed</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_client</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2380b58d0fc1df50a5226dd530d1b274</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:55</sys_updated_on>
+            <value>not_reviewed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>In Review</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_client</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6380b58d0fc1df50a5226dd530d1b274</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:55</sys_updated_on>
+            <value>in_review</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cleared</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_client</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a380b58d0fc1df50a5226dd530d1b274</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:55</sys_updated_on>
+            <value>cleared</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Conflict Identified</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_client</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:11:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e380b58d0fc1df50a5226dd530d1b274</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:11:55</sys_updated_on>
+            <value>conflict_identified</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

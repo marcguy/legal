@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_case_member" label="Matter Member" type="collection" db_object_id="d93be5050fc1df50a5226dd530d1b2c5">
-        <element name="legal_case" type="reference" label="Legal Case" mandatory="true" reference="x_2326424_legal_0_case" />
-        <element name="member" type="reference" label="Member" mandatory="true" reference="sys_user" display="true" />
-        <element name="active" type="boolean" label="Active" default="true" />
-        <element name="membership_key" type="string" label="Membership Key" max_length="255" read_only="true" unique="true" />
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="d93be5050fc1df50a5226dd530d1b2c5" label="Matter Member" max_length="40" name="x_2326424_legal_0_case_member" type="collection">
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Membership Key" max_length="255" name="membership_key" read_only="true" read_only_option="instance_configured" type="string" unique="true"/>
+        <element attributes="encode_utf8=false" label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element attributes="encode_utf8=false" display="true" label="Member" mandatory="true" max_length="32" name="member" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="legal_case"/>
+        </index>
+        <index name="index2">
+            <element name="member"/>
+        </index>
+        <index name="index3" unique="true">
+            <element name="membership_key"/>
+        </index>
     </element>
 </database>

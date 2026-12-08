@@ -1,77 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="770a931a4a134f99a8a77a3dc43a9327" label="Case Expense" name="x_2326424_legal_0_expense" type="collection">
-        <element default="draft" label="status" max_length="40" name="status" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+    <element audit="true" db_object_id="770a931a4a134f99a8a77a3dc43a9327" label="expense" name="x_2326424_legal_0_expense" type="collection">
+        <element choice="1" default="draft" label="status" max_length="40" name="status" type="choice">
             <choice>
-                <element label="Draft" value="draft" sequence="10" inactive_on_update="false" />
-                <element label="Submitted" value="submitted" sequence="20" inactive_on_update="false" />
-                <element label="Approved" value="approved" sequence="30" inactive_on_update="false" />
-                <element label="Rejected" value="rejected" sequence="40" inactive_on_update="false" />
-                <element label="Paid" value="paid" sequence="50" inactive_on_update="false" />
-                <element label="Invoiced" value="invoiced" sequence="60" inactive_on_update="false" />
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
+                <element inactive_on_update="false" label="Paid" sequence="5" value="paid"/>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
             </choice>
         </element>
-        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Approval Date" max_length="40" name="approval_date" type="glide_date" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Expense Type" max_length="40" name="expense_type" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element default="true" label="Receipt Required" max_length="40" name="receipt_required" type="boolean"/>
+        <element label="Approval Date" max_length="40" name="approval_date" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Source Counsel Client Charge" max_length="32" name="counsel_fee" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_counsel_fee" type="reference" unique="true"/>
+        <element label="Expense Type" max_length="40" name="expense_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Other" sequence="11" value="other" />
-                <element inactive_on_update="false" label="Copying/Printing" sequence="7" value="copying" />
-                <element inactive_on_update="false" label="Consultancy" sequence="2" value="consultancy" />
-                <element inactive_on_update="false" label="Courier/Delivery" sequence="8" value="courier" />
-                <element inactive_on_update="false" label="Travel" sequence="1" value="travel" />
-                <element inactive_on_update="false" label="Research" sequence="6" value="research" />
-                <element inactive_on_update="false" label="Meals &amp; Entertainment" sequence="9" value="meals" />
-                <element inactive_on_update="false" label="Expert Witness" sequence="5" value="expert_witness" />
-                <element inactive_on_update="false" label="Accommodation" sequence="10" value="accommodation" />
-                <element inactive_on_update="false" label="Court Fees" sequence="3" value="court_fees" />
-                <element inactive_on_update="false" label="Filing Fees" sequence="4" value="filing_fees" />
+                <element inactive_on_update="false" label="Consultancy" sequence="2" value="consultancy"/>
+                <element inactive_on_update="false" label="Meals &amp; Entertainment" sequence="9" value="meals"/>
+                <element inactive_on_update="false" label="Courier/Delivery" sequence="8" value="courier"/>
+                <element inactive_on_update="false" label="Expert Witness" sequence="5" value="expert_witness"/>
+                <element inactive_on_update="false" label="Travel" sequence="1" value="travel"/>
+                <element inactive_on_update="false" label="Filing Fees" sequence="4" value="filing_fees"/>
+                <element inactive_on_update="false" label="Other" sequence="11" value="other"/>
+                <element inactive_on_update="false" label="Copying/Printing" sequence="7" value="copying"/>
+                <element inactive_on_update="false" label="Accommodation" sequence="10" value="accommodation"/>
+                <element inactive_on_update="false" label="Research" sequence="6" value="research"/>
+                <element inactive_on_update="false" label="Court Fees" sequence="3" value="court_fees"/>
             </choice>
         </element>
-        <element default="gbp" label="currency" max_length="40" name="currency" type="choice" mandatory="false" read_only="false" display="false" unique="false">
+        <element choice="1" default="gbp" label="currency" max_length="40" name="currency" type="choice">
             <choice>
-                <element label="Gbp" value="gbp" sequence="10" inactive_on_update="false" />
-                <element label="Eur" value="eur" sequence="20" inactive_on_update="false" />
-                <element label="Usd" value="usd" sequence="30" inactive_on_update="false" />
-                <element label="Chf" value="chf" sequence="40" inactive_on_update="false" />
-                <element label="Aed" value="aed" sequence="50" inactive_on_update="false" />
-                <element label="Sar" value="sar" sequence="60" inactive_on_update="false" />
-                <element label="Qar" value="qar" sequence="70" inactive_on_update="false" />
-                <element label="Zar" value="zar" sequence="80" inactive_on_update="false" />
-                <element label="Sek" value="sek" sequence="90" inactive_on_update="false" />
-                <element label="Nok" value="nok" sequence="100" inactive_on_update="false" />
-                <element label="Dkk" value="dkk" sequence="110" inactive_on_update="false" />
-                <element label="Pln" value="pln" sequence="120" inactive_on_update="false" />
-                <element label="Czk" value="czk" sequence="130" inactive_on_update="false" />
-                <element label="Huf" value="huf" sequence="140" inactive_on_update="false" />
-                <element label="Ron" value="ron" sequence="150" inactive_on_update="false" />
-                <element label="Try" value="try" sequence="160" inactive_on_update="false" />
-                <element label="Ils" value="ils" sequence="170" inactive_on_update="false" />
-                <element label="Aud" value="aud" sequence="180" inactive_on_update="false" />
-                <element label="Cad" value="cad" sequence="190" inactive_on_update="false" />
+                <element inactive_on_update="false" label="EUR" sequence="3" value="eur"/>
+                <element inactive_on_update="false" label="GBP" sequence="2" value="gbp"/>
+                <element inactive_on_update="false" label="AUD" sequence="5" value="aud"/>
+                <element inactive_on_update="false" label="USD" sequence="1" value="usd"/>
+                <element inactive_on_update="false" label="CAD" sequence="4" value="cad"/>
             </choice>
         </element>
-        <element label="Amount" mandatory="true" name="amount" type="decimal" read_only="false" display="false" unique="false" />
-        <element display="true" label="Description" mandatory="true" max_length="300" name="description" type="string" read_only="false" unique="false" />
-        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Receipt Attached" name="receipt_attached" type="boolean" mandatory="false" read_only="false" default="false" display="false" unique="false" />
-        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference" read_only="false" display="false" unique="false" />
-        <element label="Incurred By" max_length="32" name="incurred_by" reference="sys_user" type="reference" mandatory="false" read_only="false" display="false" unique="false" />
-        <element default="javascript:global.getNextObjNumberPadded();" label="Expense Number" name="number" type="string" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Expense Date" mandatory="true" max_length="40" name="expense_date" type="glide_date" read_only="false" display="false" unique="false" />
+        <element attributes="edge_encryption_enabled=true" label="Decision Date" max_length="40" name="approved_on" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Invoice" max_length="32" name="invoice" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_invoice" type="reference"/>
+        <element label="Amount" mandatory="true" name="amount" type="decimal"/>
+        <element display="true" label="Description" mandatory="true" max_length="300" name="description" type="string"/>
+        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
+        <element label="Receipt Attached" name="receipt_attached" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Rejection Reason" max_length="2000" name="rejection_reason" type="string"/>
+        <element label="Legal Case" mandatory="true" max_length="32" name="legal_case" reference="x_2326424_legal_0_case" type="reference"/>
+        <element default="true" label="Billable" max_length="40" name="billable" type="boolean"/>
+        <element label="Incurred By" max_length="32" name="incurred_by" reference="sys_user" type="reference"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Expense Number" name="number" type="string"/>
+        <element label="Expense Date" mandatory="true" max_length="40" name="expense_date" type="glide_date"/>
         <index name="index">
-            <element name="approved_by" />
+            <element name="approved_by"/>
         </index>
-        <index name="index2">
-            <element name="incurred_by" />
+        <index name="index2" unique="true">
+            <element name="counsel_fee"/>
         </index>
         <index name="index3">
-            <element name="legal_case" />
+            <element name="incurred_by"/>
         </index>
-        <element name="invoice" type="reference" label="Invoice" read_only="true" reference="x_2326424_legal_0_invoice" />
-        <element name="approved_on" type="glide_date_time" label="Decision Date" read_only="true" />
-        <element name="rejection_reason" type="string" label="Rejection Reason" max_length="2000" />
-        <element name="billable" type="boolean" label="Billable" default="true" />
-        <element name="receipt_required" type="boolean" label="Receipt Required" default="true" />
-        <element name="counsel_fee" type="reference" label="Source Counsel Client Charge" read_only="true" reference="x_2326424_legal_0_counsel_fee" unique="true" />
+        <index name="index4">
+            <element name="legal_case"/>
+        </index>
+        <index name="index5">
+            <element name="invoice"/>
+        </index>
     </element>
 </database>

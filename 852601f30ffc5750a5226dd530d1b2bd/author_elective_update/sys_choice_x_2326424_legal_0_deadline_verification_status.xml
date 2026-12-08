@@ -1,24 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_deadline</name>
-        <element>verification_status</element>
-        <value>unverified</value>
-        <language>en</language>
-        <label>Unverified</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>153be5050fc1df50a5226dd530d1b2fb</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_deadline</name>
-        <element>verification_status</element>
-        <value>verified</value>
-        <language>en</language>
-        <label>Verified</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2fb</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="verification_status" table="x_2326424_legal_0_deadline" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>verification_status</element>
+            <name>x_2326424_legal_0_deadline</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:54</sys_created_on>
+            <sys_id>98048a050f85df50a5226dd530d1b266</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>verification_status</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_deadline_verification_status</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:54</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Unverified</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_deadline</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>90048a050f85df50a5226dd530d1b266</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:54</sys_updated_on>
+            <value>unverified</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>verification_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Verified</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_deadline</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d0048a050f85df50a5226dd530d1b266</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:54</sys_updated_on>
+            <value>verified</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

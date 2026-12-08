@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="b88eca07d47e4ca58eae6d20b6bf752a" label="Attendance Log" name="x_2326424_legal_0_att_log" type="collection">
-        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Attended" name="attended" type="boolean" mandatory="false" read_only="false" default="false" display="false" unique="false" />
-        <element label="Check-In Time" max_length="40" name="check_in_time" type="glide_date_time" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Attendee" mandatory="true" max_length="32" name="attendee" reference="sys_user" type="reference" read_only="false" display="false" unique="false" />
-        <element label="Check-Out Time" max_length="40" name="check_out_time" type="glide_date_time" mandatory="false" read_only="false" display="false" unique="false" />
-        <element label="Hearing" mandatory="true" max_length="32" name="hearing" reference="x_2326424_legal_0_hearing" type="reference" read_only="false" display="false" unique="false" />
-        <element label="Absence Reason" max_length="1000" name="absence_reason" type="multi_two_lines" mandatory="false" read_only="false" display="false" unique="false" />
+    <element audit="true" db_object_id="b88eca07d47e4ca58eae6d20b6bf752a" label="att_log" name="x_2326424_legal_0_att_log" type="collection">
+        <element label="Notes" max_length="2000" name="notes" type="multi_two_lines"/>
+        <element label="Attended" name="attended" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Attendance Key" max_length="255" name="attendance_key" read_only="true" read_only_option="instance_configured" type="string" unique="true"/>
+        <element attributes="encode_utf8=false" label="Accepted Invitation" max_length="32" name="invitation" read_only="true" read_only_option="instance_configured" reference="x_2326424_legal_0_attendee" type="reference"/>
+        <element label="Check-In Time" max_length="40" name="check_in_time" type="glide_date_time"/>
+        <element attributes="scale=2" label="Actual Attendance Hours" max_length="20" name="duration_hours" read_only="true" read_only_option="instance_configured" type="decimal"/>
+        <element label="Attendee" mandatory="true" max_length="32" name="attendee" reference="sys_user" type="reference"/>
+        <element label="Check-Out Time" max_length="40" name="check_out_time" type="glide_date_time"/>
+        <element label="Hearing" mandatory="true" max_length="32" name="hearing" reference="x_2326424_legal_0_hearing" type="reference"/>
+        <element label="Absence Reason" max_length="1000" name="absence_reason" type="multi_two_lines"/>
         <index name="index">
-            <element name="attendee" />
+            <element name="attendee"/>
         </index>
         <index name="index2">
-            <element name="hearing" />
+            <element name="invitation"/>
         </index>
-        <element name="attendance_key" type="string" label="Attendance Key" max_length="255" read_only="true" unique="true" />
-        <element name="invitation" type="reference" label="Accepted Invitation" read_only="true" reference="x_2326424_legal_0_attendee" />
-        <element name="duration_hours" type="decimal" label="Actual Attendance Hours" max_length="20" read_only="true" attributes="scale=2" />
+        <index name="index3">
+            <element name="hearing"/>
+        </index>
+        <index name="index4" unique="true">
+            <element name="attendance_key"/>
+        </index>
     </element>
 </database>

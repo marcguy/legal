@@ -1,35 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_case_need</name>
-        <element>minimum_level</element>
-        <value>developing</value>
-        <language>en</language>
-        <label>Developing</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>d13be5050fc1df50a5226dd530d1b2eb</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_case_need</name>
-        <element>minimum_level</element>
-        <value>experienced</value>
-        <language>en</language>
-        <label>Experienced</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>153be5050fc1df50a5226dd530d1b2eb</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_case_need</name>
-        <element>minimum_level</element>
-        <value>specialist</value>
-        <language>en</language>
-        <label>Specialist</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2eb</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="minimum_level" table="x_2326424_legal_0_case_need" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>minimum_level</element>
+            <name>x_2326424_legal_0_case_need</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:46</sys_created_on>
+            <sys_id>52f306050f85df50a5226dd530d1b2fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>minimum_level</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_case_need_minimum_level</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:46</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>minimum_level</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Developing</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_case_need</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1af306050f85df50a5226dd530d1b2fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:46</sys_updated_on>
+            <value>developing</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>minimum_level</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Experienced</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_case_need</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5af306050f85df50a5226dd530d1b2fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:46</sys_updated_on>
+            <value>experienced</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>minimum_level</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Specialist</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_case_need</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9af306050f85df50a5226dd530d1b2fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:46</sys_updated_on>
+            <value>specialist</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

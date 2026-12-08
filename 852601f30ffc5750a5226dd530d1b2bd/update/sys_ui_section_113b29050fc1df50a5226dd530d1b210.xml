@@ -1,86 +1,169 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Counsel Booking" section_id="113b29050fc1df50a5226dd530d1b210" sys_domain="global" table="x_2326424_legal_0_counsel_book" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>instruction</element>
             <position>1</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>513b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>legal_case</element>
             <position>2</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>913b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>barrister</element>
             <position>3</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>d13b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>hearing</element>
             <position>4</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>153b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>starts_at</element>
             <position>5</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>553b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>ends_at</element>
             <position>6</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>953b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>time_zone</element>
             <position>7</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>529f710d0f45df50a5226dd530d1b2cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>notes</element>
             <position>8</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>929f710d0f45df50a5226dd530d1b2cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>booking_key</element>
             <position>9</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>d29f710d0f45df50a5226dd530d1b2cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>113b29050fc1df50a5226dd530d1b210</sys_ui_section>
             <element>status</element>
             <position>10</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_id>169f710d0f45df50a5226dd530d1b2cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Booking" display_value="Counsel Booking" name="x_2326424_legal_0_counsel_book" sys_domain="global" view="Default view">113b29050fc1df50a5226dd530d1b210</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
-            <sys_id>113b29050fc1df50a5226dd530d1b210</sys_id>
-            <name>x_2326424_legal_0_counsel_book</name>
             <caption>Counsel Booking</caption>
-            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <header>false</header>
+            <name>x_2326424_legal_0_counsel_book</name>
+            <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
-            <sys_update_name>sys_ui_section_113b29050fc1df50a5226dd530d1b210</sys_update_name>
-            <view>Default view</view>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>113b29050fc1df50a5226dd530d1b210</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_counsel_book</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_section_113b29050fc1df50a5226dd530d1b210</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:21</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
         </sys_ui_section>
     </sys_ui_section>
 </record_update>

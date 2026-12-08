@@ -1,19 +1,50 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
     <sys_script action="INSERT_OR_UPDATE">
-        <collection>x_2326424_legal_0_case</collection>
-        <name>Legal: Protect financial summary</name>
-        <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-        <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
-        <active>true</active>
-        <advanced>true</advanced>
-        <when>before</when>
-        <order>50</order>
-        <action_insert>true</action_insert>
-        <action_update>true</action_update>
+        <abort_action>false</abort_action>
+        <access/>
         <action_delete>false</action_delete>
-        <script>(function(current, previous){if(current.operation()==="insert")previous=null;try { var legal = new LegalPractice(); if(!previous &amp;&amp; !legal.value(current,"date_opened"))current.setValue("date_opened",new GlideDateTime().getValue().slice(0,10));if(legal.value(current,"status")==="closed"){if(!legal.value(current,"outcome"))legal.fail("Record the case outcome before closure.");if(!legal.value(current,"date_closed"))current.setValue("date_closed",new GlideDateTime().getValue().slice(0,10));}if(previous &amp;&amp; legal.value(previous,"billing_currency") &amp;&amp; legal.changed(current,previous,["billing_currency"]))legal.fail("Case currency is fixed after creation; create a separate matter for another currency.");if(!previous &amp;&amp; !legal.value(current,"lead_attorney"))current.setValue("lead_attorney",gs.getUserID());if(previous &amp;&amp; legal.changed(current,previous,["lead_attorney","assigned_team","confidentiality"]) &amp;&amp; !legal.isAdmin() &amp;&amp; previous.getValue("lead_attorney")!==gs.getUserID())legal.fail("Only the case lead or administrator may change matter access.");if(previous &amp;&amp; legal.changed(current,previous,["budget_amount"]) &amp;&amp; !legal.isFinance())legal.fail("Finance permission is required to change the case budget.");legal.number(legal.value(current,"budget_amount")||"0","Budget");current.setValue("budget_remaining",legal.money(Number(current.getValue("budget_amount")||0)-Number(current.getValue("approved_fees")||0)-Number(current.getValue("approved_expenses")||0))); } catch(e){ gs.addErrorMessage(String(e.message || e)); current.setAbortAction(true); }})(current, previous);</script>
-        <sys_id>153be5050fc1df50a5226dd530d1b2d3</sys_id>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2326424_legal_0_case</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Legal: Protect financial summary</name>
+        <order>50</order>
+        <priority/>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function(current, previous){if(current.operation()==="insert")previous=null;try { var legal = new LegalPractice(); if(!previous && !legal.value(current,"date_opened"))current.setValue("date_opened",new GlideDateTime().getValue().slice(0,10));if(legal.value(current,"status")==="closed"){if(!legal.value(current,"outcome"))legal.fail("Record the case outcome before closure.");if(!legal.value(current,"date_closed"))current.setValue("date_closed",new GlideDateTime().getValue().slice(0,10));}if(previous && legal.value(previous,"billing_currency") && legal.changed(current,previous,["billing_currency"]))legal.fail("Case currency is fixed after creation; create a separate matter for another currency.");if(!previous && !legal.value(current,"lead_attorney"))current.setValue("lead_attorney",gs.getUserID());if(previous && legal.changed(current,previous,["lead_attorney","assigned_team","confidentiality"]) && !legal.isAdmin() && previous.getValue("lead_attorney")!==gs.getUserID())legal.fail("Only the case lead or administrator may change matter access.");if(previous && legal.changed(current,previous,["budget_amount"]) && !legal.isFinance())legal.fail("Finance permission is required to change the case budget.");legal.number(legal.value(current,"budget_amount")||"0","Budget");current.setValue("budget_remaining",legal.money(Number(current.getValue("budget_amount")||0)-Number(current.getValue("approved_fees")||0)-Number(current.getValue("approved_expenses")||0))); } catch(e){ gs.addErrorMessage(String(e.message || e)); current.setAbortAction(true); }})(current, previous);]]></script>
         <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 13:12:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>153be5050fc1df50a5226dd530d1b2d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Legal: Protect financial summary</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>sys_script_153be5050fc1df50a5226dd530d1b2d3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 13:12:12</sys_updated_on>
+        <template/>
+        <when>before</when>
     </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=153be5050fc1df50a5226dd530d1b2d3"/>
 </record_update>

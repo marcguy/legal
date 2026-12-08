@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element name="x_2326424_legal_0_barrister" label="Barrister Roster" type="collection" db_object_id="993be5050fc1df50a5226dd530d1b2e5">
-        <element name="name" type="string" label="Barrister Name" mandatory="true" max_length="255" display="true" />
-        <element name="chambers" type="reference" label="Chambers" reference="x_2326424_legal_0_chambers" />
-        <element name="email" type="email" label="Professional Email" />
-        <element name="phone" type="string" label="Professional Phone" max_length="255" />
-        <element name="linked_user" type="reference" label="Optional ServiceNow User" reference="sys_user" />
-        <element name="professional_ref" type="string" label="Professional Registration Reference" max_length="255" />
-        <element name="languages" type="string" label="Language Codes (e.g. en,fr,de)" max_length="255" />
-        <element name="profile_notes" type="string" label="Professional Experience" max_length="4000" />
-        <element name="active" type="boolean" label="Active on Roster" default="true" />
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="993be5050fc1df50a5226dd530d1b2e5" label="Barrister Roster" max_length="40" name="x_2326424_legal_0_barrister" type="collection">
+        <element label="Professional Email" max_length="40" name="email" type="email"/>
+        <element attributes="edge_encryption_enabled=true" label="Professional Experience" max_length="4000" name="profile_notes" type="string"/>
+        <element attributes="encode_utf8=false" label="Optional ServiceNow User" max_length="32" name="linked_user" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Professional Phone" max_length="255" name="phone" type="string"/>
+        <element default="true" label="Active on Roster" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Barrister Name" mandatory="true" max_length="255" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Professional Registration Reference" max_length="255" name="professional_ref" type="string"/>
+        <element attributes="encode_utf8=false" label="Chambers" max_length="32" name="chambers" reference="x_2326424_legal_0_chambers" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Language Codes (e.g. en,fr,de)" max_length="255" name="languages" type="string"/>
+        <index name="index">
+            <element name="chambers"/>
+        </index>
+        <index name="index2">
+            <element name="linked_user"/>
+        </index>
     </element>
 </database>

@@ -1,44 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Matter Member" section_id="5d3be5050fc1df50a5226dd530d1b2de" sys_domain="global" table="x_2326424_legal_0_case_member" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
             <element>legal_case</element>
             <position>1</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:15:50</sys_created_on>
             <sys_id>9d3be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Matter Member" display_value="Matter Member" name="x_2326424_legal_0_case_member" sys_domain="global" view="Default view">5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:15:50</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
             <element>member</element>
             <position>2</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:15:50</sys_created_on>
             <sys_id>dd3be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Matter Member" display_value="Matter Member" name="x_2326424_legal_0_case_member" sys_domain="global" view="Default view">5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:15:50</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
             <element>active</element>
             <position>3</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:15:50</sys_created_on>
             <sys_id>113be5050fc1df50a5226dd530d1b2df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Matter Member" display_value="Matter Member" name="x_2326424_legal_0_case_member" sys_domain="global" view="Default view">5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:15:50</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
             <element>membership_key</element>
             <position>4</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:15:50</sys_created_on>
             <sys_id>513be5050fc1df50a5226dd530d1b2df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Matter Member" display_value="Matter Member" name="x_2326424_legal_0_case_member" sys_domain="global" view="Default view">5d3be5050fc1df50a5226dd530d1b2de</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:15:50</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
-            <sys_id>5d3be5050fc1df50a5226dd530d1b2de</sys_id>
-            <name>x_2326424_legal_0_case_member</name>
             <caption>Matter Member</caption>
-            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <header>false</header>
+            <name>x_2326424_legal_0_case_member</name>
+            <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
-            <sys_update_name>sys_ui_section_5d3be5050fc1df50a5226dd530d1b2de</sys_update_name>
-            <view>Default view</view>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 13:15:50</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>5d3be5050fc1df50a5226dd530d1b2de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_case_member</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_section_5d3be5050fc1df50a5226dd530d1b2de</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 13:15:50</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
         </sys_ui_section>
     </sys_ui_section>
 </record_update>

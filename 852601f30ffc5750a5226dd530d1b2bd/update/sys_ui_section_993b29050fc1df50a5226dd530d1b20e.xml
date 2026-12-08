@@ -1,163 +1,323 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Counsel Instruction" section_id="993b29050fc1df50a5226dd530d1b20e" sys_domain="global" table="x_2326424_legal_0_instruction" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>title</element>
             <position>1</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>d93b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>legal_case</element>
             <position>2</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>1d3b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>barrister</element>
             <position>3</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>5d3b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>hearing</element>
             <position>4</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>9d3b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>specialism</element>
             <position>5</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>dd3b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>language_required</element>
             <position>6</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>113b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>requested_start</element>
             <position>7</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>513b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>requested_end</element>
             <position>8</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>913b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>jurisdiction</element>
             <position>9</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>d13b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>time_zone</element>
             <position>10</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>153b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>brief_document</element>
             <position>11</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>553b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>details</element>
             <position>12</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>953b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>conflict_reference</element>
             <position>13</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>d53b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>response_reference</element>
             <position>14</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>193b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>decision_notes</element>
             <position>15</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>593b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>decision_by</element>
             <position>16</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>993b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>decision_on</element>
             <position>17</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>d93b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>replaces</element>
             <position>18</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>1d3b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>instruction_type</element>
             <position>19</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>5d3b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>status</element>
             <position>20</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>9d3b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <sys_ui_section>993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
             <element>conflict_status</element>
             <position>21</position>
-            <type>element</type>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_id>dd3b29050fc1df50a5226dd530d1b20f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Counsel Instruction" display_value="Counsel Instruction" name="x_2326424_legal_0_instruction" sys_domain="global" view="Default view">993b29050fc1df50a5226dd530d1b20e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
-            <sys_id>993b29050fc1df50a5226dd530d1b20e</sys_id>
-            <name>x_2326424_legal_0_instruction</name>
             <caption>Counsel Instruction</caption>
-            <sys_scope>852601f30ffc5750a5226dd530d1b2bd</sys_scope>
-            <sys_package>852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <header>false</header>
+            <name>x_2326424_legal_0_instruction</name>
+            <roles/>
             <sys_class_name>sys_ui_section</sys_class_name>
-            <sys_update_name>sys_ui_section_993b29050fc1df50a5226dd530d1b20e</sys_update_name>
-            <view>Default view</view>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:37:23</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_id>993b29050fc1df50a5226dd530d1b20e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2326424_legal_0_instruction</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_ui_section_993b29050fc1df50a5226dd530d1b20e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:37:23</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
         </sys_ui_section>
     </sys_ui_section>
 </record_update>

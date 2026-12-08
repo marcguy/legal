@@ -5,7 +5,7 @@
         <component_props>{"listTitle":"Critical &amp; High Priority Cases","table":"x_2326424_legal_0_case","query":"priorityINcritical,high^status!=closed^status!=settled^ORDERBYDESCpriority","columns":"number,case_title,client,priority,status,lead_attorney,date_opened","limit":20}</component_props>
         <h>14</h>
         <name/>
-        <required_translations/>
+        <required_translations>[]</required_translations>
         <stored_component/>
         <sys_class_name>par_dashboard_widget</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -16,9 +16,9 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
-        <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+        <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+        <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
         <sys_update_name>par_dashboard_widget_932e7159c3de4f868f1c45997fa12a35</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-03 13:43:19</sys_updated_on>

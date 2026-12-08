@@ -1,46 +1,100 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_choice">
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_instruction</name>
-        <element>conflict_status</element>
-        <value>not_checked</value>
-        <language>en</language>
-        <label>Not Checked</label>
-        <sequence>10</sequence>
-        <inactive>false</inactive>
-        <sys_id>553be5050fc1df50a5226dd530d1b2ed</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_instruction</name>
-        <element>conflict_status</element>
-        <value>requested</value>
-        <language>en</language>
-        <label>Requested</label>
-        <sequence>20</sequence>
-        <inactive>false</inactive>
-        <sys_id>953be5050fc1df50a5226dd530d1b2ed</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_instruction</name>
-        <element>conflict_status</element>
-        <value>cleared</value>
-        <language>en</language>
-        <label>Cleared</label>
-        <sequence>30</sequence>
-        <inactive>false</inactive>
-        <sys_id>d53be5050fc1df50a5226dd530d1b2ed</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
-    </sys_choice>
-    <sys_choice action="INSERT_OR_UPDATE">
-        <name>x_2326424_legal_0_instruction</name>
-        <element>conflict_status</element>
-        <value>declined</value>
-        <language>en</language>
-        <label>Declined</label>
-        <sequence>40</sequence>
-        <inactive>false</inactive>
-        <sys_id>193be5050fc1df50a5226dd530d1b2ed</sys_id>
-        <sys_class_name>sys_choice</sys_class_name>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="conflict_status" table="x_2326424_legal_0_instruction" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>conflict_status</element>
+            <name>x_2326424_legal_0_instruction</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:45</sys_created_on>
+            <sys_id>0af306050f85df50a5226dd530d1b2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>conflict_status</sys_name>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_update_name>sys_choice_x_2326424_legal_0_instruction_conflict_status</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:45</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Not Checked</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_instruction</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8ef306050f85df50a5226dd530d1b2b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:45</sys_updated_on>
+            <value>not_checked</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Requested</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_instruction</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cef306050f85df50a5226dd530d1b2b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:45</sys_updated_on>
+            <value>requested</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cleared</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_instruction</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>02f306050f85df50a5226dd530d1b2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:45</sys_updated_on>
+            <value>cleared</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>conflict_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Declined</label>
+            <language>en</language>
+            <name>x_2326424_legal_0_instruction</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-07 14:36:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>42f306050f85df50a5226dd530d1b2b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 14:36:45</sys_updated_on>
+            <value>declined</value>
+        </sys_choice>
     </sys_choice>
 </record_update>

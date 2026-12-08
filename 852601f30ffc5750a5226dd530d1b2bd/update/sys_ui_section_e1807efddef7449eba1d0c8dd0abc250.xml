@@ -4,13 +4,13 @@
             <element>description</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>d3f0d4d4755c435da2600bd59caba23c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Description &amp; Notes" display_value="Description &amp; Notes" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">e1807efddef7449eba1d0c8dd0abc250</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>document_notes</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>9db7eb1a018742bca2e0ab0109c9cbfa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Description &amp; Notes" display_value="Description &amp; Notes" name="x_2326424_legal_0_document" sys_domain="global" view="Default view">e1807efddef7449eba1d0c8dd0abc250</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -42,9 +42,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_document</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_e1807efddef7449eba1d0c8dd0abc250</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:06</sys_updated_on>

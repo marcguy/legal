@@ -4,13 +4,13 @@
             <element>.begin_split</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>069e05ef00bb4b34b7a1b42db953057d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>number</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>f6d9eae33f324c7da7220f61ec3afcc1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>case_title</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>06a43ca79fa74967800ca3e9730e3a8a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>client</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>cadbb2417eea44008fc6227f46520fb3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>case_type</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>ab69621587ae46fc8c9ec7699b1202ba</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>status</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>507b676a32cf42bc869670bb78bf1aea</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>.split</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>c03a475cb36b434684916506db114157</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>priority</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>ddee7da77ef143f99112db522ed39e09</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>confidentiality</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>127811aa5c1444bab7bbd92b6e329396</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,13 +130,13 @@
             <element>date_opened</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>aad8e5bdf47743a9b62ed07cb5cdeb3d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -144,13 +144,13 @@
             <element>date_closed</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>fffe1003d1ea4892bb45d3a70f2158b8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -158,13 +158,13 @@
             <element>lead_attorney</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>0bd710508d404d21a7e3e28f9f938fec</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -172,13 +172,13 @@
             <element>.end_split</element>
             <position>12</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>835ac7ffd3534c7ab9383a95c1ba66ab</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
@@ -186,13 +186,13 @@
             <element>assigned_team</element>
             <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>1419df99eaea474db8bddc244b9a866f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -200,13 +200,13 @@
             <element>description</element>
             <position>14</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-03 13:43:34</sys_created_on>
+            <sys_created_on>2026-12-07 11:44:14</sys_created_on>
             <sys_id>e468fd390f554674a12ece610a39ea03</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Case Information" display_value="Case Information" name="x_2326424_legal_0_case" sys_domain="global" view="Default view">b5a5cf215f104851846deecde1eacadc</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-03 13:43:34</sys_updated_on>
+            <sys_updated_on>2026-12-07 11:44:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -224,9 +224,9 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2326424_legal_0_case</sys_name>
             <sys_overrides/>
-            <sys_package display_value="Legal Case Management" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
+            <sys_package display_value="Legal" source="x_2326424_legal_0">852601f30ffc5750a5226dd530d1b2bd</sys_package>
             <sys_policy/>
-            <sys_scope display_value="Legal Case Management">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
+            <sys_scope display_value="Legal">852601f30ffc5750a5226dd530d1b2bd</sys_scope>
             <sys_update_name>sys_ui_section_b5a5cf215f104851846deecde1eacadc</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-03 13:05:06</sys_updated_on>
